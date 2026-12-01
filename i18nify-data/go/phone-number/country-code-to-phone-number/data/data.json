@@ -1262,43 +1262,43 @@
     },
     "BQ-BO": {
       "dial_code": "+599",
-      "format": "",
-      "regex": ""
+      "format": "xxx xxxx",
+      "regex": "(?:[34]1|7\\d)\\d{5}"
     },
     "BQ-SA": {
       "dial_code": "+599",
-      "format": "",
-      "regex": ""
+      "format": "xxx xxxx",
+      "regex": "(?:[34]1|7\\d)\\d{5}"
     },
     "BQ-SE": {
       "dial_code": "+599",
-      "format": "",
-      "regex": ""
+      "format": "xxx xxxx",
+      "regex": "(?:[34]1|7\\d)\\d{5}"
     },
     "GB-ENG": {
       "dial_code": "+44",
-      "format": "",
-      "regex": ""
+      "format": "xxxx xxx xxx",
+      "regex": "[1-357-9]\\d{9}|[18]\\d{8}|8\\d{6}"
     },
     "GB-NIR": {
       "dial_code": "+44",
-      "format": "",
-      "regex": ""
+      "format": "xxxx xxx xxx",
+      "regex": "[1-357-9]\\d{9}|[18]\\d{8}|8\\d{6}"
     },
     "GB-SCT": {
       "dial_code": "+44",
-      "format": "",
-      "regex": ""
+      "format": "xxxx xxx xxx",
+      "regex": "[1-357-9]\\d{9}|[18]\\d{8}|8\\d{6}"
     },
     "GB-UKM": {
       "dial_code": "+44",
-      "format": "",
-      "regex": ""
+      "format": "xxxx xxx xxx",
+      "regex": "[1-357-9]\\d{9}|[18]\\d{8}|8\\d{6}"
     },
     "GB-WLS": {
       "dial_code": "+44",
-      "format": "",
-      "regex": ""
+      "format": "xxxx xxx xxx",
+      "regex": "[1-357-9]\\d{9}|[18]\\d{8}|8\\d{6}"
     }
   }
 }

@@ -35,6 +35,32 @@ describe('isValidPhoneNumber', () => {
       });
     });
 
+    // Subdivision codes share their parent country's numbering plan.
+    const subdivisionTestDataSet = [
+      { countryCode: 'GB-ENG', parent: 'GB', phoneNumber: '7396499086' },
+      { countryCode: 'GB-NIR', parent: 'GB', phoneNumber: '7396499086' },
+      { countryCode: 'GB-SCT', parent: 'GB', phoneNumber: '7396499086' },
+      { countryCode: 'GB-UKM', parent: 'GB', phoneNumber: '7396499086' },
+      { countryCode: 'GB-WLS', parent: 'GB', phoneNumber: '7396499086' },
+      { countryCode: 'BQ-BO', parent: 'BQ', phoneNumber: '7151234' },
+      { countryCode: 'BQ-SA', parent: 'BQ', phoneNumber: '7151234' },
+      { countryCode: 'BQ-SE', parent: 'BQ', phoneNumber: '7151234' },
+    ];
+
+    subdivisionTestDataSet.forEach((dataset) => {
+      it(`should validate ${dataset.countryCode} numbers with the ${dataset.parent} rules`, () => {
+        expect(
+          isValidPhoneNumber(dataset.phoneNumber, dataset.parent as any),
+        ).toBe(true);
+        expect(
+          isValidPhoneNumber(dataset.phoneNumber, dataset.countryCode as any),
+        ).toBe(true);
+        expect(isValidPhoneNumber('12', dataset.countryCode as any)).toBe(
+          false,
+        );
+      });
+    });
+
     it('should handle a invalid country code and detect it from phone number to validate it', () => {
       const phoneNumber = '1234567890';
       const countryCode = 'XYZ';
