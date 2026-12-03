@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package person_name;
+
+// PersonNameData holds the person-name validation rules of each supported country.
+// Data files: data.json
+message PersonNameData {
+  map<string, PersonNameRules> country_name_rules = 1;
+}
+
+// PersonNameRules describes which names a country accepts.
+message PersonNameRules {
+  // Regular expression the whole name must match. ASCII letters only (A-Za-z).
+  string allowed_pattern = 1;
+  // Inclusive length range, counted in characters of the name as given (no trimming).
+  int32 min_length = 2;
+  int32 max_length = 3;
+  // Human-readable summary of the rule, suitable for an error message.
+  string description = 4;
+}

@@ -22,6 +22,7 @@ i18nify-data/go/
 ├── country/
 │   ├── metadata/                       # Country metadata data package
 │   └── subdivisions/                   # Country subdivisions data package
+├── person-name/                        # Person name rules data package
 └── phone-number/
     └── country-code-to-phone-number/   # Phone number data package
 ```
@@ -125,6 +126,17 @@ fmt.Println(info.Format)   // xxxx xxxxxx
 fmt.Println(info.Regex)    // (?:000800|[2-9]\d\d)\d{7}|1\d{7,12}
 ```
 
+### 3a. Person Names
+- Per-country allowed characters and length range (currently MY)
+
+```go
+import "github.com/razorpay/i18nify/packages/i18nify-go/modules/personname"
+
+err := personname.ValidateName("MY", "Muthu a/l Rajan") // nil
+err = personname.ValidateName("MY", "Al")               // errors.Is(err, personname.ErrInvalidName)
+rules, _ := personname.GetNameRules("MY")               // 3-60 characters
+```
+
 ### 4. Country Subdivisions
 - State/province names and codes
 - City information with timezones and district names
@@ -181,6 +193,7 @@ packages/i18nify-go/
 ├── modules/
 │   ├── bankcodes/            # Bank code validation and information
 │   ├── currency/             # Currency information and formatting
+│   ├── personname/           # Person name validation rules per country
 │   ├── phonenumber/          # Phone number formats and dial codes
 │   ├── country_metadata/     # Country metadata (dial code, flag, locale, etc.)
 │   └── country_subdivisions/ # States, cities, and postal codes
@@ -193,6 +206,7 @@ i18nify-data/go/              # Externalized data packages (auto-generated)
 ├── country/
 │   ├── metadata/
 │   └── subdivisions/
+├── person-name/
 └── phone-number/
     └── country-code-to-phone-number/
 ```
@@ -209,6 +223,7 @@ i18nify-data/go/              # Externalized data packages (auto-generated)
 | Country Metadata | 249 countries | ISO 3166-1 |
 | Bank Codes | IN, MY, SG, US | Country-specific banking registries |
 | Phone Numbers | 260 countries | ITU-T E.164 |
+| Person Names | MY | Malaysia bulk-upload beneficiary name rule |
 
 ## Contributing
 
