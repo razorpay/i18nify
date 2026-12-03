@@ -82,6 +82,7 @@ func TestGetNameRules(t *testing.T) {
 	assert.Equal(t, 60, rules.MaxLength)
 	assert.NotEmpty(t, rules.AllowedPattern)
 	assert.NotEmpty(t, rules.Description)
+	assert.True(t, rules.RequireNonWhitespace)
 
 	_, err = GetNameRules("XX")
 	assert.True(t, errors.Is(err, ErrUnsupportedCountry))

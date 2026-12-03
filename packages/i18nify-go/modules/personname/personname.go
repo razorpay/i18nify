@@ -29,6 +29,8 @@ type Rules struct {
 	MaxLength int
 	// Description is a human-readable summary of the rule, suitable for an error message.
 	Description string
+	// RequireNonWhitespace rejects a name with no non-whitespace character.
+	RequireNonWhitespace bool
 }
 
 type compiledRules struct {
@@ -58,10 +60,11 @@ func loadRules() (map[string]*compiledRules, error) {
 			}
 			out[strings.ToUpper(code)] = &compiledRules{
 				Rules: Rules{
-					AllowedPattern: r.GetAllowedPattern(),
-					MinLength:      int(r.GetMinLength()),
-					MaxLength:      int(r.GetMaxLength()),
-					Description:    r.GetDescription(),
+					AllowedPattern:       r.GetAllowedPattern(),
+					MinLength:            int(r.GetMinLength()),
+					MaxLength:            int(r.GetMaxLength()),
+					Description:          r.GetDescription(),
+					RequireNonWhitespace: r.GetRequireNonWhitespace(),
 				},
 				re: re,
 			}
@@ -94,7 +97,8 @@ func GetNameRules(countryCode string) (Rules, error) {
 }
 
 // ValidateName checks a name against the country's rules. The name is checked as
-// given, with no trimming. A name with no non-whitespace character is rejected.
+// given, with no trimming. When the country's rules set RequireNonWhitespace, a name with
+// no non-whitespace character is rejected.
 // Failures wrap ErrInvalidName (or ErrUnsupportedCountry for an unknown country);
 // the error text never includes the name itself.
 func ValidateName(countryCode, name string) error {
@@ -105,7 +109,7 @@ func ValidateName(countryCode, name string) error {
 	if n := utf8.RuneCountInString(name); n < r.MinLength || n > r.MaxLength {
 		return fmt.Errorf("%w: %s", ErrInvalidName, r.Description)
 	}
-	if !r.re.MatchString(name) || strings.TrimSpace(name) == "" {
+	if !r.re.MatchString(name) || (r.RequireNonWhitespace && strings.TrimSpace(name) == "") {
 		return fmt.Errorf("%w: %s", ErrInvalidName, r.Description)
 	}
 	return nil

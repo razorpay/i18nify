@@ -17,4 +17,7 @@ message PersonNameRules {
   int32 max_length = 3;
   // Human-readable summary of the rule, suitable for an error message.
   string description = 4;
+  // When true, a name must contain at least one non-whitespace character, even if it
+  // satisfies the length range and allowed_pattern (e.g. a name of only spaces).
+  bool require_non_whitespace = 5;
 }

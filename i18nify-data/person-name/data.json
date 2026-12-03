@@ -4,6 +4,7 @@
       "allowed_pattern": "^[A-Za-z0-9\\s\\x0B./@'-]*$",
       "min_length": 3,
       "max_length": 60,
+      "require_non_whitespace": true,
       "description": "should be 3-60 characters: letters, digits, spaces and . / @ ' - only"
     }
   }
