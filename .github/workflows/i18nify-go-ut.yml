@@ -9,9 +9,14 @@ jobs:
     outputs:
       modified: ${{ steps.filter.outputs.src }}
     steps:
+      - name: Checkout Codebase
+        uses: actions/checkout@v3
       - uses: dorny/paths-filter@v3
         id: filter
         with:
+          # Empty token => detect changes with git diff instead of the PR files API,
+          # which the org IP allow list blocks for GitHub-hosted runners (HTTP 403).
+          token: ''
           filters: |
             src:
               - 'packages/i18nify-go/**'
