@@ -1512,3 +1512,45 @@ async function fetchBanks() {
 
 fetchBanks();
 ```
+
+### Module 06: Identity Types
+
+Identity document types per country, with a validator for identity numbers. Each type has a `code` (e.g. `nric`, `passport`), `name`, `holder` (`individual` or `business`), `format`, `regex` and a dummy `example`. Data is bundled with the package, so both functions are synchronous. Malaysia has six types (`nric`, `old_nric`, `passport`, `business_registration`, `army_number`, `police_number`); every other country has `passport`. AQ, BV, GS, HM, TF and UM have no identity types.
+
+```javascript
+import { getIdentityTypes, isValidIdentityNumber } from '@razorpay/i18nify-js/identityTypes';
+```
+
+#### getIdentityTypes(countryCode)
+
+Returns the identity types for an ISO 3166-1 alpha-2 country code. The country code is case-insensitive. Returns `[]` when the country has no identity types or is unknown.
+
+##### Examples
+
+```javascript
+getIdentityTypes('MY');
+/* [
+  { code: 'nric', name: 'MyKad number (NRIC)', holder: 'individual', format: '12 digits', regex: '^\\d{12}$', example: '900101145678' },
+  { code: 'old_nric', ... }, { code: 'passport', ... }, { code: 'business_registration', ... },
+  { code: 'army_number', ... }, { code: 'police_number', ... }
+] */
+
+getIdentityTypes('sg'); // [{ code: 'passport', name: 'Passport', holder: 'individual', format: 'E or K + 7 digits + letter', regex: '^[EK]\\d{7}[A-Z]$', example: 'K1234567A' }]
+getIdentityTypes('AQ'); // []
+```
+
+#### isValidIdentityNumber(countryCode, identityType, value)
+
+Returns `true` when the identity type exists for the country and the value matches its regex. When the regex is `null` (format not published), any non-empty value is valid. Unknown country, unknown type or an empty value returns `false`. Country and type codes are case-insensitive; surrounding spaces in the value are ignored and the value is upper-cased before the match.
+
+##### Examples
+
+```javascript
+isValidIdentityNumber('MY', 'nric', '900101145678'); // true
+isValidIdentityNumber('MY', 'police_number', 'RF/123456'); // true
+isValidIdentityNumber('SG', 'passport', 'K1234567A'); // true
+isValidIdentityNumber('SG', 'passport', '12345'); // false
+isValidIdentityNumber('AD', 'passport', 'X123'); // true (no published format)
+isValidIdentityNumber('SG', 'nric', 'S1234567D'); // false (type not listed for SG)
+isValidIdentityNumber('AQ', 'passport', 'A1234567'); // false
+```

@@ -52,6 +52,11 @@ export const PACKAGE_CONFIGS: Record<string, ProtoConfig> = {
     dataPattern: 'single',
     rootMessageName: 'BusinessEntityData',
   },
+  identity_types: {
+    protoPath: 'i18nify-data/identity_types/proto/identity_types.proto',
+    dataPattern: 'single',
+    rootMessageName: 'IdentityTypesData',
+  },
 };
 
 export function fileExists(filePath: string): boolean {

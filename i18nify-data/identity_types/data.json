@@ -1,0 +1,2960 @@
+{
+  "country_identity_types": {
+    "AD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "AE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters or digits (letters only from C,F,G,H,J,K,L,M,N,P,R,T,V,W,X,Y,Z; not all digits)",
+          "regex": "^[0-9CFGHJKLMNPRTVWXYZ]{9}$",
+          "example": "P12345678"
+        }
+      ]
+    },
+    "AF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "AG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "AI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: one letter or digit, then 8 digits",
+          "regex": "^[A-Z0-9][0-9]{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "AL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "AM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "AO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": null,
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "AR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Argentine passport",
+          "holder": "individual",
+          "format": "Alphanumeric, pseudo-randomly assigned since the 2012 e-passport (older passports used a 9-digit number); up to 9 characters",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "AS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "US passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "AT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, optional space, 7 digits",
+          "regex": "^[A-Z] ?\\d{7}$",
+          "example": "P1234567"
+        }
+      ]
+    },
+    "AU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Australian passport",
+          "holder": "individual",
+          "format": "1 letter (N, E, D, F, A, C, U, X) or 2 letters (PA-PZ series; R-series passports from 2023 use 2 letters) followed by 7 digits",
+          "regex": "^[A-Z]{1,2}\\d{7}$",
+          "example": "PA1234567"
+        }
+      ]
+    },
+    "AW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters or digits, no spaces",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "AX": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "XP1234567"
+        }
+      ]
+    },
+    "AZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "BB": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 6 digits",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "AB123456"
+        }
+      ]
+    },
+    "BF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, 7 digits",
+          "regex": "^[A-Z]\\d{7}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "BH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters and 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "OP1234567"
+        }
+      ]
+    },
+    "BJ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letters and digits as printed on the passport data page",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "BL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "BM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: one letter or digit, then 8 digits",
+          "regex": "^[A-Z0-9][0-9]{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "BN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Bolivian passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "BQ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters or digits, no spaces",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "BR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Brazilian passport",
+          "holder": "individual",
+          "format": "2 letters followed by 6 digits, no check digit",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "AB123456"
+        }
+      ]
+    },
+    "BS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "BW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters and 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "BN0123456"
+        }
+      ]
+    },
+    "BY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "BZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "CA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters + 6 digits (older) or 1 letter + 6 digits + 2 letters (since May 2023)",
+          "regex": "^([A-Z]{2}\\d{6}|[A-Z]\\d{6}[A-Z]{2})$",
+          "example": "AB123456"
+        }
+      ]
+    },
+    "CC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter (N, E, D, F, A, C, U, X) + 7 digits, or 2 letters (PA-PZ series) + 7 digits",
+          "regex": "^([NEDFACUX]\\d{7}|P[A-FUWXZ]\\d{7})$",
+          "example": "N1234567"
+        }
+      ]
+    },
+    "CD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters and 7 digits, or 9 digits",
+          "regex": "^([A-Z]{2}\\d{7}|\\d{9})$",
+          "example": "OP1234567"
+        }
+      ]
+    },
+    "CF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "6 to 11 letters or digits (generic pattern in bank list)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "CG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters and 7 digits, or 9 digits",
+          "regex": "^([A-Z]{2}\\d{7}|\\d{9})$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "CH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "CI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "CK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "New Zealand passport",
+          "holder": "individual",
+          "format": "2 letters and 6 digits (current) or 1 letter and 7 digits (older)",
+          "regex": "^([A-Z]{2}\\d{6}|[A-Z]\\d{7})$",
+          "example": "LA123456"
+        }
+      ]
+    },
+    "CL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Chilean passport",
+          "holder": "individual",
+          "format": "Alphanumeric number unique to the booklet since September 2013 (before that the RUN was the passport number); up to 9 characters",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "CM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "7 or 8 digits",
+          "regex": "^\\d{7,8}$",
+          "example": "1234567"
+        }
+      ]
+    },
+    "CN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: E + 8 digits (before 2017) or E + 1 letter (not I or O) + 7 digits",
+          "regex": "^E([0-9]{8}|[A-HJ-NP-Z][0-9]{7})$",
+          "example": "EA1234567"
+        }
+      ]
+    },
+    "CO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Colombian passport",
+          "holder": "individual",
+          "format": "Letters and digits, variable length; up to 9 characters in the MRZ",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "CR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "CU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "CV": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "A123456"
+        }
+      ]
+    },
+    "CW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters or digits, no spaces",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "CX": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Australian passport",
+          "holder": "individual",
+          "format": "1 letter (N, E, D, F, A, C, U, X) or 2 letters (PA-PZ series; R-series passports from 2023 use 2 letters) followed by 7 digits",
+          "regex": "^[A-Z]{1,2}\\d{7}$",
+          "example": "PA1234567"
+        }
+      ]
+    },
+    "CY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, then 6 to 8 digits",
+          "regex": "^[A-Z]\\d{6,8}$",
+          "example": "K12345678"
+        }
+      ]
+    },
+    "CZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "8 digits",
+          "regex": "^\\d{8}$",
+          "example": "12345678"
+        }
+      ]
+    },
+    "DE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters and digits, first a letter (C, F, G, H, J, K); letters from C F G H J K L M N P R T V W X Y Z and digits",
+          "regex": "^[CFGHJK][CFGHJKLMNPRTVWXYZ0-9]{8}$",
+          "example": "C3JJ4789L"
+        }
+      ]
+    },
+    "DJ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "DK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "DM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "DO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "DZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "EC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Ecuadorian passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "EE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, then 7 digits",
+          "regex": "^[A-Z]\\d{7}$",
+          "example": "K1234567"
+        }
+      ]
+    },
+    "EG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Not published; letters and digits",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "EH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Biometric passport: commonly 2 letters followed by 7 digits (not officially published)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "ER": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter followed by 7 digits",
+          "regex": "^[A-Z]\\d{7}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "ES": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "8 or 9 letters and digits: 2 letters or digits, optional third letter or digit, 6 digits",
+          "regex": "^[A-Z0-9]{2}[A-Z0-9]?\\d{6}$",
+          "example": "PAA123456"
+        }
+      ]
+    },
+    "ET": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters followed by 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "EP1234567"
+        }
+      ]
+    },
+    "FI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "XP1234567"
+        }
+      ]
+    },
+    "FJ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Fijian passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "FK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Falkland Islands (British) passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "FM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Micronesian passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "FO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits",
+          "regex": null,
+          "example": "123456789"
+        }
+      ]
+    },
+    "FR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "GA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 1 digit, 2 letters, 6 digits; or 2 digits, 2 letters, 5 digits",
+          "regex": "^(\\d[A-Z]{2}\\d{6}|\\d{2}[A-Z]{2}\\d{5})$",
+          "example": "1AB123456"
+        }
+      ]
+    },
+    "GB": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits (Microsoft pattern also allows 1 letter + 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "GD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "GE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "GF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "French passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "GG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "GH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter and 7 digits, or 2 letters and 6 digits",
+          "regex": "^([A-Z]\\d{7}|[A-Z]{2}\\d{6})$",
+          "example": "G1234567"
+        }
+      ]
+    },
+    "GI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "GL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "GM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, 6 digits",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "PA123456"
+        }
+      ]
+    },
+    "GN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "15 digits per bank KYC list (date of birth embedded)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "GP": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "GQ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "6 to 11 letters or digits (generic pattern in bank list)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "GR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "GT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "GU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "US passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "GW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letters and digits as printed on the passport data page",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "GY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Guyanese passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "HK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "HN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "HR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "HT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "HU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 6 or 7 digits",
+          "regex": "^[A-Z]{2}\\d{6,7}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "ID": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 or 2 letters + 6 or 7 digits",
+          "regex": "^[A-Z]{1,2}\\d{6,7}$",
+          "example": "X1234567"
+        }
+      ]
+    },
+    "IE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters or digits, then 7 digits",
+          "regex": "^[A-Z0-9]{2}\\d{7}$",
+          "example": "PA1234567"
+        }
+      ]
+    },
+    "IL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "IM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "IN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter + 7 digits",
+          "regex": "^[A-Z]\\d{7}$",
+          "example": "J1234567"
+        }
+      ]
+    },
+    "IO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": null,
+          "example": "A1234567"
+        }
+      ]
+    },
+    "IQ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "IR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "IS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "IT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters or digits, then 7 digits",
+          "regex": "^[A-Z0-9]{2}\\d{7}$",
+          "example": "YA1234567"
+        }
+      ]
+    },
+    "JE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "JM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "JO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "JP": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters + 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "TK1234567"
+        }
+      ]
+    },
+    "KE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter and 6 digits, or 2 letters and 7 digits",
+          "regex": "^([A-Z]\\d{6}|[A-Z]{2}\\d{7})$",
+          "example": "AK1234567"
+        }
+      ]
+    },
+    "KG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "KH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter + 7 digits",
+          "regex": null,
+          "example": "N1234567"
+        }
+      ]
+    },
+    "KI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Kiribati passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "KM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "3 letters and 6 digits",
+          "regex": "^[A-Z]{3}\\d{6}$",
+          "example": "ABC123456"
+        }
+      ]
+    },
+    "KN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "KP": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": null,
+          "example": "A1234567"
+        }
+      ]
+    },
+    "KR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: M, S, R, O or D + 8 digits, or that letter + 3 digits + 1 letter + 4 digits",
+          "regex": "^[MSROD](\\d{8}|\\d{3}[A-Z]\\d{4})$",
+          "example": "M12345678"
+        }
+      ]
+    },
+    "KW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "KY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: one letter or digit, then 8 digits",
+          "regex": "^[A-Z0-9][0-9]{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "KZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "LA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "LB": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "LC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "LI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "LK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "LR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "D123456"
+        }
+      ]
+    },
+    "LS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": null,
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "LT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "8 letters or digits",
+          "regex": "^[A-Z0-9]{8}$",
+          "example": "12345678"
+        }
+      ]
+    },
+    "LU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "LV": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters or digits, then 7 digits",
+          "regex": "^[A-Z0-9]{2}\\d{7}$",
+          "example": "LV1234567"
+        }
+      ]
+    },
+    "LY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter then 6 digits, or 1 letter then 7 letters or digits",
+          "regex": "^[A-Z](\\d{6}|[A-Z0-9]{7})$",
+          "example": "A123456"
+        }
+      ]
+    },
+    "MA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Biometric passport: commonly 2 letters followed by 7 digits (not officially published)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "ME": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "MG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: letter, 2 digits, letter, 5 digits",
+          "regex": "^[A-Z]\\d{2}[A-Z]\\d{5}$",
+          "example": "A12B34567"
+        }
+      ]
+    },
+    "MH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Marshallese passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "ML": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letters and digits as printed on the passport data page",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "MN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "MO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "MP": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "US passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MQ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "MR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Not published; letters and digits",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: one letter or digit, then 8 digits",
+          "regex": "^[A-Z0-9][0-9]{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "MT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "7 digits",
+          "regex": "^\\d{7}$",
+          "example": "1234567"
+        }
+      ]
+    },
+    "MU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": null,
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MV": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "MW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": null,
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "MX": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "MY": {
+      "identity_types": [
+        {
+          "code": "nric",
+          "name": "MyKad number (NRIC)",
+          "holder": "individual",
+          "format": "12 digits",
+          "regex": "^\\d{12}$",
+          "example": "900101145678"
+        },
+        {
+          "code": "old_nric",
+          "name": "Old identity card number",
+          "holder": "individual",
+          "format": "1 letter, 7 digits",
+          "regex": "^[A-Za-z]\\d{7}$",
+          "example": "A1234567"
+        },
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 to 18 letters or digits",
+          "regex": "^[A-Za-z0-9]{1,18}$",
+          "example": "A12345678"
+        },
+        {
+          "code": "business_registration",
+          "name": "SSM registration number",
+          "holder": "business",
+          "format": "1 to 18 letters or digits",
+          "regex": "^[A-Za-z0-9]{1,18}$",
+          "example": "201901012345"
+        },
+        {
+          "code": "army_number",
+          "name": "Armed forces service number",
+          "holder": "individual",
+          "format": "1 to 18 digits",
+          "regex": "^\\d{1,18}$",
+          "example": "123456"
+        },
+        {
+          "code": "police_number",
+          "name": "Royal Malaysia Police number",
+          "holder": "individual",
+          "format": "1 to 18 letters, digits or /",
+          "regex": "^[A-Za-z0-9/]{1,18}$",
+          "example": "RF/123456"
+        }
+      ]
+    },
+    "MZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "NA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letter followed by digits (bank list gives X99999999)",
+          "regex": "^[A-Z]\\d{8}$",
+          "example": "P01234567"
+        }
+      ]
+    },
+    "NC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "French passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "NE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "NF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Australian passport",
+          "holder": "individual",
+          "format": "1 letter (N, E, D, F, A, C, U, X) or 2 letters (PA-PZ series; R-series passports from 2023 use 2 letters) followed by 7 digits",
+          "regex": "^[A-Z]{1,2}\\d{7}$",
+          "example": "PA1234567"
+        }
+      ]
+    },
+    "NG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letters and digits as printed on the passport data page",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "NI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "NL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters or digits",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "NP1234567"
+        }
+      ]
+    },
+    "NO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "NP": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "NR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Nauruan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "NU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "New Zealand passport",
+          "holder": "individual",
+          "format": "2 letters and 6 digits (current) or 1 letter and 7 digits (older)",
+          "regex": "^([A-Z]{2}\\d{6}|[A-Z]\\d{7})$",
+          "example": "LA123456"
+        }
+      ]
+    },
+    "NZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "New Zealand passport",
+          "holder": "individual",
+          "format": "2 letters and 6 digits (current) or 1 letter and 7 digits (older)",
+          "regex": "^([A-Z]{2}\\d{6}|[A-Z]\\d{7})$",
+          "example": "LA123456"
+        }
+      ]
+    },
+    "OM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "PA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "PE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Peruvian passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "PF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "French passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "PG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Papua New Guinean passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "PH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter + 7 digits, newer e-passports 1 letter + 7 digits + 1 letter (e.g. P1234567A)",
+          "regex": "^[A-Z]{1,2}\\d{6,7}[A-Z]?$",
+          "example": "P1234567A"
+        }
+      ]
+    },
+    "PK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "PL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "PM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "PN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Pitcairn (British) passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "PR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 9 digits, or 1 letter then 8 digits",
+          "regex": "^([0-9]{9}|[A-Z][0-9]{8})$",
+          "example": "A12345678"
+        }
+      ]
+    },
+    "PS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "PT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter, then 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "P123456"
+        }
+      ]
+    },
+    "PW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Palauan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "PY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Paraguayan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "QA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "RE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "RO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "8 or 9 digits",
+          "regex": "^\\d{8,9}$",
+          "example": "12345678"
+        }
+      ]
+    },
+    "RS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "RU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "RW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters and 6 digits",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "PC123456"
+        }
+      ]
+    },
+    "SA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "SB": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Solomon Islands passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": null,
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter and 8 digits, or 2 letters and 7 digits",
+          "regex": "^([A-Z]\\d{8}|[A-Z]{2}\\d{7})$",
+          "example": "P12345678"
+        }
+      ]
+    },
+    "SE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "8 digits",
+          "regex": "^\\d{8}$",
+          "example": "12345678"
+        }
+      ]
+    },
+    "SG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "E or K + 7 digits + letter",
+          "regex": "^[EK]\\d{7}[A-Z]$",
+          "example": "K1234567A"
+        }
+      ]
+    },
+    "SH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport (British Overseas Territories citizen, Saint Helena)",
+          "holder": "individual",
+          "format": "6 to 11 letters or digits (generic pattern in bank list)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "P, 1 letter, 7 digits",
+          "regex": "^P[A-Z]\\d{7}$",
+          "example": "PB1234567"
+        }
+      ]
+    },
+    "SJ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter and 7 digits, or 2 letters and 6 or 7 digits",
+          "regex": "^([A-Z]\\d{7}|[A-Z]{2}\\d{6,7})$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "SL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letters and digits as printed on the passport data page",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Letters and digits as printed on the passport data page",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter followed by 7 or 8 digits",
+          "regex": "^[A-Z]\\d{7,8}$",
+          "example": "P1234567"
+        }
+      ]
+    },
+    "SR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Surinamese passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter followed by 8 digits",
+          "regex": "^[A-Z]\\d{8}$",
+          "example": "R12345678"
+        }
+      ]
+    },
+    "ST": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "6 to 11 letters or digits (generic pattern in bank list)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "SV": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "SX": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 letters or digits, no spaces",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "AB1234567"
+        }
+      ]
+    },
+    "SY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "SZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "6 to 11 letters or digits (generic pattern in bank list)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "TC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: one letter or digit, then 8 digits",
+          "regex": "^[A-Z0-9][0-9]{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "TD": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "6 to 11 letters or digits (generic pattern in bank list)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "TG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, 6 digits",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "AB123456"
+        }
+      ]
+    },
+    "TH": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "TJ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "TK": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "New Zealand passport",
+          "holder": "individual",
+          "format": "2 letters and 6 digits (current) or 1 letter and 7 digits (older)",
+          "regex": "^([A-Z]{2}\\d{6}|[A-Z]\\d{7})$",
+          "example": "LA123456"
+        }
+      ]
+    },
+    "TL": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Timor-Leste passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "TM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "TN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter followed by 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "A123456"
+        }
+      ]
+    },
+    "TO": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Tongan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "TR": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "TT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "TV": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Tuvaluan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "TW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 digits (biometric passports start with 3)",
+          "regex": "^\\d{9}$",
+          "example": "312345678"
+        }
+      ]
+    },
+    "TZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 or 3 letters and 6 digits",
+          "regex": "^[A-Z]{2,3}\\d{6}$",
+          "example": "AB123456"
+        }
+      ]
+    },
+    "UA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "UG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "1 letter and 7 digits, 2 letters and 6 digits, or 1 letter and 8 digits",
+          "regex": "^([A-Z]\\d{7}|[A-Z]{2}\\d{6}|[A-Z]\\d{8})$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "US": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 9 digits, or 1 letter then 8 digits",
+          "regex": "^([0-9]{9}|[A-Z][0-9]{8})$",
+          "example": "A12345678"
+        }
+      ]
+    },
+    "UY": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Uruguayan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "UZ": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "VA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "VC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO Doc 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "VE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Venezuelan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "VG": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: one letter or digit, then 8 digits",
+          "regex": "^[A-Z0-9][0-9]{8}$",
+          "example": "123456789"
+        }
+      ]
+    },
+    "VI": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 9 digits, or 1 letter then 8 digits",
+          "regex": "^([0-9]{9}|[A-Z][0-9]{8})$",
+          "example": "A12345678"
+        }
+      ]
+    },
+    "VN": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "VU": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Vanuatu passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "WF": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "French passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "WS": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Samoan passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "YE": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
+        }
+      ]
+    },
+    "YT": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: 2 digits, 2 letters, 5 digits",
+          "regex": "^\\d{2}[A-Z]{2}\\d{5}$",
+          "example": "12AB34567"
+        }
+      ]
+    },
+    "ZA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "9 characters: a letter (A, M or E on current passports) and 8 digits, or 9 digits",
+          "regex": "^([A-Z]\\d{8}|\\d{9})$",
+          "example": "A01234567"
+        }
+      ]
+    },
+    "ZM": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters and 6 digits",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "ZN123456"
+        }
+      ]
+    },
+    "ZW": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": null,
+          "regex": null,
+          "example": null
+        }
+      ]
+    }
+  }
+}
