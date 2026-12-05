@@ -96,9 +96,9 @@ func TestIsValidIdentityNumber_Malaysia(t *testing.T) {
 
 func TestIsValidIdentityNumber_PassportWithRegex(t *testing.T) {
 	assert.True(t, IsValidIdentityNumber("SG", "passport", "K1234567A"))
-	assert.True(t, IsValidIdentityNumber("SG", "passport", " K1234567A "), "surrounding spaces are ignored")
+	assert.False(t, IsValidIdentityNumber("SG", "passport", " K1234567A "), "the value is matched as given, spaces included")
 	assert.False(t, IsValidIdentityNumber("SG", "passport", "12345"))
-	assert.True(t, IsValidIdentityNumber("SG", "passport", "k1234567a"), "value is upper-cased before the match")
+	assert.False(t, IsValidIdentityNumber("SG", "passport", "k1234567a"), "the value is matched as given, case included")
 
 	assert.True(t, IsValidIdentityNumber("IN", "passport", "J1234567"))
 	assert.False(t, IsValidIdentityNumber("IN", "passport", "J12345678"))
@@ -116,7 +116,6 @@ func TestIsValidIdentityNumber_PassportWithoutRegex(t *testing.T) {
 
 	assert.True(t, IsValidIdentityNumber("AD", "passport", "anything-123"))
 	assert.False(t, IsValidIdentityNumber("AD", "passport", ""))
-	assert.False(t, IsValidIdentityNumber("AD", "passport", "   "))
 }
 
 func TestIsValidIdentityNumber_UnknownCountryOrType(t *testing.T) {

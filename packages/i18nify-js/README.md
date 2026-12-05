@@ -1541,7 +1541,7 @@ getIdentityTypes('AQ'); // []
 
 #### isValidIdentityNumber(countryCode, identityType, value)
 
-Returns `true` when the identity type exists for the country and the value matches its regex. When the regex is `null` (format not published), any non-empty value is valid. Unknown country, unknown type or an empty value returns `false`. Country and type codes are case-insensitive; surrounding spaces in the value are ignored and the value is upper-cased before the match.
+Returns `true` when the identity type exists for the country and the value matches its regex. When the regex is `null` (format not published), any non-empty value is valid. Unknown country, unknown type or an empty value returns `false`. Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change.
 
 ##### Examples
 

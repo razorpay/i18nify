@@ -89,8 +89,8 @@ func GetIdentityTypes(countryCode string) []IdentityType {
 // identity type code (e.g. "passport") in the given country. It returns false
 // when the country or the type is unknown, or when value is empty. When the
 // type has no regex (format not known), any non-empty value is valid.
-// Surrounding spaces in value are ignored and value is upper-cased before the
-// match, so lowercase letters are accepted.
+// value is matched exactly as given, with no trimming or case change, so it is
+// valid only in the form Customer Management Service stores.
 func IsValidIdentityNumber(countryCode, identityType, value string) bool {
 	types, ok := store[normaliseCountryCode(countryCode)]
 	if !ok {
@@ -100,7 +100,6 @@ func IsValidIdentityNumber(countryCode, identityType, value string) bool {
 	if !ok {
 		return false
 	}
-	value = strings.ToUpper(strings.TrimSpace(value))
 	if value == "" {
 		return false
 	}

@@ -26,9 +26,9 @@ describe('identityTypes - isValidIdentityNumber', () => {
   describe('passport with a regex', () => {
     it('validates Singapore passports', () => {
       expect(isValidIdentityNumber('SG', 'passport', 'K1234567A')).toBe(true);
-      expect(isValidIdentityNumber('SG', 'passport', ' K1234567A ')).toBe(true);
+      expect(isValidIdentityNumber('SG', 'passport', ' K1234567A ')).toBe(false);
       expect(isValidIdentityNumber('SG', 'passport', '12345')).toBe(false);
-      expect(isValidIdentityNumber('SG', 'passport', 'k1234567a')).toBe(true);
+      expect(isValidIdentityNumber('SG', 'passport', 'k1234567a')).toBe(false);
     });
 
     it('validates India and US passports', () => {
@@ -46,7 +46,6 @@ describe('identityTypes - isValidIdentityNumber', () => {
         true,
       );
       expect(isValidIdentityNumber('AD', 'passport', '')).toBe(false);
-      expect(isValidIdentityNumber('AD', 'passport', '   ')).toBe(false);
     });
   });
 

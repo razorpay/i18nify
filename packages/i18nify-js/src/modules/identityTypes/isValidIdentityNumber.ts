@@ -5,8 +5,8 @@ import { getCompiledRegex, getCountryIdentityTypes } from './data';
  * Checks whether a value is a valid number for an identity type of a country.
  *
  * - Country code and identity type code are trimmed and case-insensitive.
- * - Surrounding spaces in the value are ignored and the value is upper-cased
- *   before the match, so lowercase letters are accepted.
+ * - The value is matched exactly as given, with no trimming or case change,
+ *   so it is valid only in the form Customer Management Service stores.
  * - When the type has no regex (format not known), any non-empty value is valid.
  * - Unknown country, unknown type or an empty value returns false.
  *
@@ -33,11 +33,10 @@ const isValidIdentityNumber = (
   );
   if (!match) return false;
 
-  const trimmedValue = value.trim().toUpperCase();
-  if (!trimmedValue) return false;
+  if (!value) return false;
   if (!match.regex) return true;
 
-  return getCompiledRegex(match.regex).test(trimmedValue);
+  return getCompiledRegex(match.regex).test(value);
 };
 
 export default withErrorBoundary<typeof isValidIdentityNumber>(
