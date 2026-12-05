@@ -26,7 +26,9 @@ describe('identityTypes - isValidIdentityNumber', () => {
   describe('passport with a regex', () => {
     it('validates Singapore passports', () => {
       expect(isValidIdentityNumber('SG', 'passport', 'K1234567A')).toBe(true);
-      expect(isValidIdentityNumber('SG', 'passport', ' K1234567A ')).toBe(false);
+      expect(isValidIdentityNumber('SG', 'passport', ' K1234567A ')).toBe(
+        false,
+      );
       expect(isValidIdentityNumber('SG', 'passport', '12345')).toBe(false);
       expect(isValidIdentityNumber('SG', 'passport', 'k1234567a')).toBe(false);
     });
@@ -40,12 +42,14 @@ describe('identityTypes - isValidIdentityNumber', () => {
     });
   });
 
-  describe('passport without a regex', () => {
-    it('accepts any non-empty value', () => {
-      expect(isValidIdentityNumber('AD', 'passport', 'anything-123')).toBe(
-        true,
+  describe('passport with the ICAO fallback regex', () => {
+    it('accepts 1 to 9 uppercase letters or digits only', () => {
+      expect(isValidIdentityNumber('EH', 'passport', 'A1234567')).toBe(true);
+      expect(isValidIdentityNumber('EH', 'passport', 'anything-123')).toBe(
+        false,
       );
-      expect(isValidIdentityNumber('AD', 'passport', '')).toBe(false);
+      expect(isValidIdentityNumber('EH', 'passport', 'A12345678X')).toBe(false);
+      expect(isValidIdentityNumber('EH', 'passport', '')).toBe(false);
     });
   });
 

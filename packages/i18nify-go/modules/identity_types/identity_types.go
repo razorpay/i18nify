@@ -16,14 +16,14 @@ type IdentityType struct {
 	Code    string // Lowercase snake_case code, unique within a country (e.g. "nric", "passport").
 	Name    string // Display name of the document.
 	Holder  string // "individual" or "business".
-	Format  string // Human-readable number format; empty when not known.
-	Regex   string // Pattern the number must match; empty means no format check.
-	Example string // Dummy value that matches Regex; empty when not known.
+	Format  string // Human-readable number format.
+	Regex   string // Pattern the number must match; every type has one.
+	Example string // Dummy value that matches Regex.
 }
 
 type compiledType struct {
 	identityType IdentityType
-	pattern      *regexp.Regexp // nil when the type has no regex
+	pattern      *regexp.Regexp
 }
 
 // store maps country code -> identity type code -> compiled type.
@@ -58,13 +58,12 @@ func buildStore(d *dataSource.IdentityTypesData) (map[string]map[string]compiled
 				Regex:   t.GetRegex(),
 				Example: t.GetExample(),
 			}
-			var re *regexp.Regexp
-			if it.Regex != "" {
-				compiled, err := regexp.Compile("^(?:" + it.Regex + ")$")
-				if err != nil {
-					return nil, nil, fmt.Errorf("invalid regex for %s/%s: %w", cc, it.Code, err)
-				}
-				re = compiled
+			if it.Regex == "" {
+				return nil, nil, fmt.Errorf("missing regex for %s/%s", cc, it.Code)
+			}
+			re, err := regexp.Compile("^(?:" + it.Regex + ")$")
+			if err != nil {
+				return nil, nil, fmt.Errorf("invalid regex for %s/%s: %w", cc, it.Code, err)
 			}
 			types[it.Code] = compiledType{identityType: it, pattern: re}
 			ordered = append(ordered, it)
@@ -87,9 +86,8 @@ func GetIdentityTypes(countryCode string) []IdentityType {
 
 // IsValidIdentityNumber reports whether value is a valid number for the given
 // identity type code (e.g. "passport") in the given country. It returns false
-// when the country or the type is unknown, or when value is empty. When the
-// type has no regex (format not known), any non-empty value is valid.
-// value is matched exactly as given, with no trimming or case change, so it is
+// when the country or the type is unknown, when value is empty, or when value
+// does not match the type's regex. value is matched exactly as given, with no trimming or case change, so it is
 // valid only in the form Customer Management Service stores.
 func IsValidIdentityNumber(countryCode, identityType, value string) bool {
 	types, ok := store[normaliseCountryCode(countryCode)]
@@ -102,9 +100,6 @@ func IsValidIdentityNumber(countryCode, identityType, value string) bool {
 	}
 	if value == "" {
 		return false
-	}
-	if t.pattern == nil {
-		return true
 	}
 	return t.pattern.MatchString(value)
 }

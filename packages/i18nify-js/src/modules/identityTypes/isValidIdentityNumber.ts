@@ -7,8 +7,8 @@ import { getCompiledRegex, getCountryIdentityTypes } from './data';
  * - Country code and identity type code are trimmed and case-insensitive.
  * - The value is matched exactly as given, with no trimming or case change,
  *   so it is valid only in the form Customer Management Service stores.
- * - When the type has no regex (format not known), any non-empty value is valid.
- * - Unknown country, unknown type or an empty value returns false.
+ * - Unknown country, unknown type, an empty value or a value that does not
+ *   match the type's regex returns false.
  *
  * @param {string} countryCode - ISO 3166-1 alpha-2 country code (e.g. "MY")
  * @param {string} identityType - Identity type code (e.g. "nric", "passport")
@@ -34,7 +34,6 @@ const isValidIdentityNumber = (
   if (!match) return false;
 
   if (!value) return false;
-  if (!match.regex) return true;
 
   return getCompiledRegex(match.regex).test(value);
 };

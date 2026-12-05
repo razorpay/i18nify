@@ -6,9 +6,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 optional letter, then 7 digits",
+          "regex": "^[A-Z]?\\d{7}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -66,9 +66,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "AB1234567"
         }
       ]
     },
@@ -90,9 +90,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": null,
-          "regex": null,
-          "example": null
+          "format": "1 or 2 letters, then 7 digits",
+          "regex": "^[A-Z]{1,2}\\d{7}$",
+          "example": "N1234567"
         }
       ]
     },
@@ -102,9 +102,9 @@
           "code": "passport",
           "name": "Argentine passport",
           "holder": "individual",
-          "format": "Alphanumeric, pseudo-randomly assigned since the 2012 e-passport (older passports used a 9-digit number); up to 9 characters",
-          "regex": null,
-          "example": null
+          "format": "3 letters, then 6 digits",
+          "regex": "^[A-Z]{3}\\d{6}$",
+          "example": "AAA123456"
         }
       ]
     },
@@ -114,9 +114,9 @@
           "code": "passport",
           "name": "US passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "US passport: 9 digits, or 1 letter then 8 digits",
+          "regex": "^([0-9]{9}|[A-Z][0-9]{8})$",
+          "example": "123456789"
         }
       ]
     },
@@ -186,9 +186,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 letter and 7 or 8 digits, or 9 digits",
+          "regex": "^([A-Z]\\d{7,8}|\\d{9})$",
+          "example": "B1234567"
         }
       ]
     },
@@ -282,9 +282,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Letters and digits as printed on the passport data page",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -330,9 +330,9 @@
           "code": "passport",
           "name": "Bolivian passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -402,9 +402,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "9 characters",
-          "regex": null,
-          "example": null
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "MP1234567"
         }
       ]
     },
@@ -462,9 +462,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "6 to 11 letters or digits (generic pattern in bank list)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -486,9 +486,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "8 characters: a letter (not I or O), then 7 letters or digits (not I or O)",
+          "regex": "^[A-HJ-NP-Z][0-9A-HJ-NP-Z]{7}$",
+          "example": "X1234567"
         }
       ]
     },
@@ -522,9 +522,9 @@
           "code": "passport",
           "name": "Chilean passport",
           "holder": "individual",
-          "format": "Alphanumeric number unique to the booklet since September 2013 (before that the RUN was the passport number); up to 9 characters",
-          "regex": null,
-          "example": null
+          "format": "9 letters or digits",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "F12345678"
         }
       ]
     },
@@ -558,9 +558,9 @@
           "code": "passport",
           "name": "Colombian passport",
           "holder": "individual",
-          "format": "Letters and digits, variable length; up to 9 characters in the MRZ",
-          "regex": null,
-          "example": null
+          "format": "8 or 9 letters or digits",
+          "regex": "^[A-Z0-9]{8,9}$",
+          "example": "AB1234567"
         }
       ]
     },
@@ -726,9 +726,9 @@
           "code": "passport",
           "name": "Ecuadorian passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "9 letters or digits",
+          "regex": "^[A-Z0-9]{9}$",
+          "example": "A12345678"
         }
       ]
     },
@@ -750,9 +750,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Not published; letters and digits",
-          "regex": null,
-          "example": null
+          "format": "1 letter, then 8 digits",
+          "regex": "^[A-Z]\\d{8}$",
+          "example": "A12345678"
         }
       ]
     },
@@ -762,9 +762,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Biometric passport: commonly 2 letters followed by 7 digits (not officially published)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -822,9 +822,9 @@
           "code": "passport",
           "name": "Fijian passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "6 or 7 digits",
+          "regex": "^\\d{6,7}$",
+          "example": "1234567"
         }
       ]
     },
@@ -834,9 +834,9 @@
           "code": "passport",
           "name": "Falkland Islands (British) passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -846,9 +846,9 @@
           "code": "passport",
           "name": "Micronesian passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -858,8 +858,8 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "9 digits",
-          "regex": null,
+          "format": "Danish passport: 9 digits",
+          "regex": "^\\d{9}$",
           "example": "123456789"
         }
       ]
@@ -942,9 +942,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -966,9 +966,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -1002,9 +1002,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "15 digits per bank KYC list (date of birth embedded)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1026,9 +1026,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "6 to 11 letters or digits (generic pattern in bank list)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1062,9 +1062,9 @@
           "code": "passport",
           "name": "US passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "US passport: 9 digits, or 1 letter then 8 digits",
+          "regex": "^([0-9]{9}|[A-Z][0-9]{8})$",
+          "example": "123456789"
         }
       ]
     },
@@ -1074,9 +1074,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Letters and digits as printed on the passport data page",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1086,9 +1086,9 @@
           "code": "passport",
           "name": "Guyanese passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1194,9 +1194,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -1218,9 +1218,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
-          "regex": null,
-          "example": "A1234567"
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -1254,9 +1254,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1278,9 +1278,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -1350,9 +1350,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "1 letter + 7 digits",
-          "regex": null,
-          "example": "N1234567"
+          "format": "1 letter, then 7 or 8 digits",
+          "regex": "^[A-Z]\\d{7,8}$",
+          "example": "N12345678"
         }
       ]
     },
@@ -1362,9 +1362,9 @@
           "code": "passport",
           "name": "Kiribati passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1398,8 +1398,8 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 MRZ document number field)",
-          "regex": null,
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
           "example": "A1234567"
         }
       ]
@@ -1494,9 +1494,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 letter, then 5 digits",
+          "regex": "^[A-Z]\\d{5}$",
+          "example": "R12345"
         }
       ]
     },
@@ -1530,9 +1530,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": null,
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1554,9 +1554,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "7 or 8 letters or digits",
+          "regex": "^[A-Z0-9]{7,8}$",
+          "example": "AB123456"
         }
       ]
     },
@@ -1590,9 +1590,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Biometric passport: commonly 2 letters followed by 7 digits (not officially published)",
-          "regex": null,
-          "example": null
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "AB1234567"
         }
       ]
     },
@@ -1602,9 +1602,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1614,9 +1614,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1626,9 +1626,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1662,9 +1662,9 @@
           "code": "passport",
           "name": "Marshallese passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1674,9 +1674,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1686,9 +1686,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Letters and digits as printed on the passport data page",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1734,9 +1734,9 @@
           "code": "passport",
           "name": "US passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "US passport: 9 digits, or 1 letter then 8 digits",
+          "regex": "^([0-9]{9}|[A-Z][0-9]{8})$",
+          "example": "123456789"
         }
       ]
     },
@@ -1758,9 +1758,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Not published; letters and digits",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1794,9 +1794,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": null,
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1818,9 +1818,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": null,
-          "regex": null,
-          "example": null
+          "format": "MA, MD or MS and 6 digits, or MWA, MWD, MWS or MWZ and 6 digits",
+          "regex": "^(M[ADS]\\d{6}|MW[ADSZ]\\d{6})$",
+          "example": "MA123456"
         }
       ]
     },
@@ -1954,9 +1954,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Letters and digits as printed on the passport data page",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1990,9 +1990,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "3 letters and 6 digits (from 2020), or 8 digits (older series)",
+          "regex": "^([A-Z]{3}\\d{6}|\\d{8})$",
+          "example": "ABC123456"
         }
       ]
     },
@@ -2014,9 +2014,9 @@
           "code": "passport",
           "name": "Nauruan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2074,9 +2074,9 @@
           "code": "passport",
           "name": "Peruvian passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2098,9 +2098,9 @@
           "code": "passport",
           "name": "Papua New Guinean passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2158,9 +2158,9 @@
           "code": "passport",
           "name": "Pitcairn (British) passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -2206,9 +2206,9 @@
           "code": "passport",
           "name": "Palauan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2218,9 +2218,9 @@
           "code": "passport",
           "name": "Paraguayan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2266,9 +2266,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
         }
       ]
     },
@@ -2278,9 +2278,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "9 digits (2-digit series, then 7-digit number)",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
         }
       ]
     },
@@ -2314,9 +2314,9 @@
           "code": "passport",
           "name": "Solomon Islands passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2326,9 +2326,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": null,
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2374,9 +2374,9 @@
           "code": "passport",
           "name": "Passport (British Overseas Territories citizen, Saint Helena)",
           "holder": "individual",
-          "format": "6 to 11 letters or digits (generic pattern in bank list)",
-          "regex": null,
-          "example": null
+          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
+          "regex": "^[A-Z0-9]\\d{8}$",
+          "example": "123456789"
         }
       ]
     },
@@ -2398,9 +2398,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "Norwegian passport: 3 letters and 6 digits (from 2020), or 8 digits (older series)",
+          "regex": "^([A-Z]{3}\\d{6}|\\d{8})$",
+          "example": "ABC123456"
         }
       ]
     },
@@ -2422,9 +2422,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Letters and digits as printed on the passport data page",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2434,9 +2434,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 letter, then 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "O123456"
         }
       ]
     },
@@ -2446,9 +2446,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Letters and digits as printed on the passport data page",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2470,9 +2470,9 @@
           "code": "passport",
           "name": "Surinamese passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2494,9 +2494,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "6 to 11 letters or digits (generic pattern in bank list)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2542,9 +2542,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "6 to 11 letters or digits (generic pattern in bank list)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2566,9 +2566,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "6 to 11 letters or digits (generic pattern in bank list)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2626,9 +2626,9 @@
           "code": "passport",
           "name": "Timor-Leste passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 letter and 7 digits, or 7 digits and 1 letter",
+          "regex": "^([A-Z]\\d{7}|\\d{7}[A-Z])$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2662,9 +2662,9 @@
           "code": "passport",
           "name": "Tongan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 letter, then 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "A123456"
         }
       ]
     },
@@ -2698,9 +2698,9 @@
           "code": "passport",
           "name": "Tuvaluan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2734,9 +2734,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "2 letters, then 6 digits",
+          "regex": "^[A-Z]{2}\\d{6}$",
+          "example": "AB123456"
         }
       ]
     },
@@ -2770,9 +2770,9 @@
           "code": "passport",
           "name": "Uruguayan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 letter, then 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "A123456"
         }
       ]
     },
@@ -2794,9 +2794,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO Doc 9303 limit)",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2818,9 +2818,9 @@
           "code": "passport",
           "name": "Venezuelan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "9 digits",
+          "regex": "^\\d{9}$",
+          "example": "123456789"
         }
       ]
     },
@@ -2866,9 +2866,9 @@
           "code": "passport",
           "name": "Vanuatu passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2890,9 +2890,9 @@
           "code": "passport",
           "name": "Samoan passport",
           "holder": "individual",
-          "format": "Up to 9 letters or digits (ICAO 9303 passport number field); country-specific pattern not published",
-          "regex": null,
-          "example": null
+          "format": "1 letter, then 6 digits",
+          "regex": "^[A-Z]\\d{6}$",
+          "example": "T123456"
         }
       ]
     },
@@ -2950,9 +2950,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": null,
-          "regex": null,
-          "example": null
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     }

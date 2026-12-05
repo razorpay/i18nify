@@ -1541,7 +1541,7 @@ getIdentityTypes('AQ'); // []
 
 #### isValidIdentityNumber(countryCode, identityType, value)
 
-Returns `true` when the identity type exists for the country and the value matches its regex. When the regex is `null` (format not published), any non-empty value is valid. Unknown country, unknown type or an empty value returns `false`. Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change.
+Returns `true` when the identity type exists for the country and the value matches its regex. Every type has a regex; where no country format is published, the passport regex is the ICAO Doc 9303 document number field (1 to 9 letters or digits). Unknown country, unknown type, an empty value or a value that does not match returns `false`. Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change.
 
 ##### Examples
 
@@ -1550,7 +1550,8 @@ isValidIdentityNumber('MY', 'nric', '900101145678'); // true
 isValidIdentityNumber('MY', 'police_number', 'RF/123456'); // true
 isValidIdentityNumber('SG', 'passport', 'K1234567A'); // true
 isValidIdentityNumber('SG', 'passport', '12345'); // false
-isValidIdentityNumber('AD', 'passport', 'X123'); // true (no published format)
+isValidIdentityNumber('EH', 'passport', 'A1234567'); // true (ICAO Doc 9303 fallback)
+isValidIdentityNumber('EH', 'passport', 'anything-123'); // false
 isValidIdentityNumber('SG', 'nric', 'S1234567D'); // false (type not listed for SG)
 isValidIdentityNumber('AQ', 'passport', 'A1234567'); // false
 ```

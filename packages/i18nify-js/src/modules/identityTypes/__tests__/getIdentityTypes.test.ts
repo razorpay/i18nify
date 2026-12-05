@@ -36,10 +36,11 @@ describe('identityTypes - getIdentityTypes', () => {
     );
   });
 
-  it('returns a passport with a null regex when the format is not known', () => {
+  it('returns a regex and an example for every passport', () => {
     const [passport] = getIdentityTypes('AD');
     expect(passport.code).toBe('passport');
-    expect(passport.regex).toBeNull();
+    expect(passport.regex).toEqual(expect.any(String));
+    expect(passport.example).toEqual(expect.any(String));
   });
 
   it('matches the country code case-insensitively and trims whitespace', () => {

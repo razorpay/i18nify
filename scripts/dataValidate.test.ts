@@ -4,6 +4,7 @@ import {
   getDataFiles,
   validateWithProto,
   getPackagesToValidate,
+  validateDataRules,
   PACKAGE_CONFIGS,
 } from './dataValidate';
 
@@ -157,6 +158,28 @@ describe('dataValidate', () => {
     });
   });
 
+  describe('validateDataRules', () => {
+    test('passes packages without rules', () => {
+      expect(
+        validateDataRules(
+          'currency',
+          path.join(TEST_DIR, 'currency/data.json'),
+        ),
+      ).toEqual({ valid: true });
+    });
+
+    test('fails identity types without a regex', () => {
+      const result = validateDataRules(
+        'identity_types',
+        path.join(FIXTURES_DIR, 'identity_types/missing-regex.json'),
+      );
+      expect(result.valid).toBe(false);
+      expect(result.error).toBe(
+        'XA/passport: regex is required; XB/passport: regex is required',
+      );
+    });
+  });
+
   describe('Integration: Real data validation', () => {
     test('currency/data.json validates', async () => {
       const result = await validateWithProto(
@@ -192,6 +215,14 @@ describe('dataValidate', () => {
         path.join(TEST_DIR, 'identity_types/data.json'),
       );
       expect(result.valid).toBe(true);
+    });
+
+    test('identity_types/data.json has a regex for every type', () => {
+      const result = validateDataRules(
+        'identity_types',
+        path.join(TEST_DIR, 'identity_types/data.json'),
+      );
+      expect(result).toEqual({ valid: true });
     });
   });
 });

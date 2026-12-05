@@ -132,12 +132,11 @@ type IdentityType struct {
 	Name string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`
 	// Who holds the document: "individual" or "business".
 	Holder string `protobuf:"bytes,3,opt,name=holder,proto3" json:"holder,omitempty"`
-	// Human-readable description of the number format. May be null.
+	// Human-readable description of the number format.
 	Format string `protobuf:"bytes,4,opt,name=format,proto3" json:"format,omitempty"`
-	// Regular expression the number must match. null means the format is not
-	// known and no format check applies.
+	// Regular expression the number must match. Required for every type.
 	Regex string `protobuf:"bytes,5,opt,name=regex,proto3" json:"regex,omitempty"`
-	// Dummy example that matches regex when regex is set. May be null.
+	// Dummy example that matches regex.
 	Example string `protobuf:"bytes,6,opt,name=example,proto3" json:"example,omitempty"`
 }
 

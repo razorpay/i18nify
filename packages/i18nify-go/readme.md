@@ -188,7 +188,7 @@ identity_types.IsValidIdentityNumber("SG", "passport", "12345")     // false
 identity_types.GetIdentityTypes("AQ")                               // [] (no identity types)
 ```
 
-Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change. When a type has no regex (format not published), any non-empty value is valid. Unknown country or type returns false.
+Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change. Every type has a regex. Unknown country, unknown type, an empty value or a value that does not match the regex returns false.
 
 **Supported countries:** 243 countries. MY has six types; every other country has `passport` only. AQ, BV, GS, HM, TF and UM have no identity types.
 

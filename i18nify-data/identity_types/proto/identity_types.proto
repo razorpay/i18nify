@@ -26,11 +26,10 @@ message IdentityType {
   string name    = 2;
   // Who holds the document: "individual" or "business".
   string holder  = 3;
-  // Human-readable description of the number format. May be null.
+  // Human-readable description of the number format.
   string format  = 4;
-  // Regular expression the number must match. null means the format is not
-  // known and no format check applies.
+  // Regular expression the number must match. Required for every type.
   string regex   = 5;
-  // Dummy example that matches regex when regex is set. May be null.
+  // Dummy example that matches regex.
   string example = 6;
 }

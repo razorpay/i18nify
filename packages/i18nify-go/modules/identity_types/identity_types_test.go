@@ -108,14 +108,22 @@ func TestIsValidIdentityNumber_PassportWithRegex(t *testing.T) {
 	assert.False(t, IsValidIdentityNumber("US", "passport", "AB1234567"))
 }
 
-func TestIsValidIdentityNumber_PassportWithoutRegex(t *testing.T) {
-	// AD passport has no published format: any non-empty value is accepted.
-	types := GetIdentityTypes("AD")
-	require.Len(t, types, 1)
-	require.Empty(t, types[0].Regex)
+func TestIsValidIdentityNumber_PassportIcaoFallback(t *testing.T) {
+	assert.True(t, IsValidIdentityNumber("EH", "passport", "A1234567"))
+	assert.False(t, IsValidIdentityNumber("EH", "passport", "anything-123"))
+	assert.False(t, IsValidIdentityNumber("EH", "passport", "A12345678X"))
+	assert.False(t, IsValidIdentityNumber("EH", "passport", ""))
+}
 
-	assert.True(t, IsValidIdentityNumber("AD", "passport", "anything-123"))
-	assert.False(t, IsValidIdentityNumber("AD", "passport", ""))
+func TestBuildStore_RejectsMissingRegex(t *testing.T) {
+	d := &dataSource.IdentityTypesData{
+		CountryIdentityTypes: map[string]*dataSource.CountryIdentityTypes{
+			"ZZ": {IdentityTypes: []*dataSource.IdentityType{{Code: "passport", Name: "Passport", Holder: "individual"}}},
+		},
+	}
+	_, _, err := buildStore(d)
+	require.Error(t, err)
+	assert.Contains(t, err.Error(), "missing regex for ZZ/passport")
 }
 
 func TestIsValidIdentityNumber_UnknownCountryOrType(t *testing.T) {
@@ -138,8 +146,8 @@ func TestIsValidIdentityNumber_EmptyValue(t *testing.T) {
 
 // ---- Data checks ----
 
-// Every example must match its regex, every regex must compile in Go (RE2),
-// and a type without a regex must accept its example when one is given.
+// Every type must have a regex that compiles in Go (RE2) and an example that
+// matches it.
 func TestData_ExamplesMatchRegex(t *testing.T) {
 	d, err := dataSource.GetIdentityTypesData()
 	require.NoError(t, err)
@@ -153,12 +161,10 @@ func TestData_ExamplesMatchRegex(t *testing.T) {
 			seen[it.GetCode()] = true
 			assert.Contains(t, []string{"individual", "business"}, it.GetHolder(), "%s/%s holder", cc, it.GetCode())
 
-			if it.GetRegex() == "" {
-				continue
-			}
+			require.NotEmpty(t, it.GetRegex(), "%s/%s has no regex", cc, it.GetCode())
 			re, err := regexp.Compile("^(?:" + it.GetRegex() + ")$")
 			require.NoError(t, err, "%s/%s regex must compile", cc, it.GetCode())
-			assert.NotEmpty(t, it.GetExample(), "%s/%s has a regex but no example", cc, it.GetCode())
+			assert.NotEmpty(t, it.GetExample(), "%s/%s has no example", cc, it.GetCode())
 			assert.True(t, re.MatchString(it.GetExample()), "%s/%s example %q must match %q", cc, it.GetCode(), it.GetExample(), it.GetRegex())
 			assert.True(t, IsValidIdentityNumber(cc, it.GetCode(), it.GetExample()), "%s/%s example must validate", cc, it.GetCode())
 		}

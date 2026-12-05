@@ -7,9 +7,9 @@ export interface IdentityType {
   code: string; // Lowercase snake_case code, unique within a country
   name: string; // Display name of the document
   holder: IdentityHolderType;
-  format: string | null; // Human-readable number format, null when not known
-  regex: string | null; // Pattern the number must match; null means no format check
-  example: string | null; // Dummy value that matches regex, null when not known
+  format: string; // Human-readable number format
+  regex: string; // Pattern the number must match; every type has one
+  example: string; // Dummy value that matches regex
 }
 
 // Raw shape of i18nify-data/identity_types/data.json.

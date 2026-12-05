@@ -27,16 +27,14 @@ describe('identityTypes - data', () => {
     });
   });
 
-  it.each(allTypes.filter(({ type }) => type.regex !== null))(
-    '$cc/$type.code example matches its regex',
+  it.each(allTypes)(
+    '$cc/$type.code has a regex and an example that matches it',
     ({ cc, type }) => {
+      expect(type.regex).toEqual(expect.any(String));
+      expect(type.regex).not.toBe('');
       expect(type.example).toEqual(expect.any(String));
-      expect(
-        new RegExp(`^(?:${type.regex})$`).test(type.example as string),
-      ).toBe(true);
-      expect(isValidIdentityNumber(cc, type.code, type.example as string)).toBe(
-        true,
-      );
+      expect(new RegExp(`^(?:${type.regex})$`).test(type.example)).toBe(true);
+      expect(isValidIdentityNumber(cc, type.code, type.example)).toBe(true);
     },
   );
 });
