@@ -9,6 +9,7 @@ import (
 	business_entity "github.com/razorpay/i18nify/packages/i18nify-go/modules/business_entity"
 	"github.com/razorpay/i18nify/packages/i18nify-go/modules/country_metadata"
 	"github.com/razorpay/i18nify/packages/i18nify-go/modules/currency"
+	identity_types "github.com/razorpay/i18nify/packages/i18nify-go/modules/identity_types"
 	"github.com/razorpay/i18nify/packages/i18nify-go/modules/phonenumber"
 )
 
@@ -292,6 +293,14 @@ func main() {
 			fmt.Printf("  %s (%s) — %s\n", e.Name, e.Abbreviation, e.Code)
 		}
 	}
+
+	// Identity Types
+	// List identity document types for a country
+	for _, it := range identity_types.GetIdentityTypes("MY") {
+		fmt.Printf("  %s (%s) — %s\n", it.Name, it.Holder, it.Code) // MyKad number (NRIC) (individual) — nric ...
+	}
+	fmt.Println(identity_types.IsValidIdentityNumber("MY", "nric", "900101145678")) // true
+	fmt.Println(identity_types.IsValidIdentityNumber("SG", "passport", "12345"))    // false
 
 	// Multiple Countries
 	// United States

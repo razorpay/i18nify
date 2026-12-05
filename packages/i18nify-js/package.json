@@ -26,6 +26,7 @@
     "core.js",
     "currency.js",
     "businessEntity.js",
+    "identityTypes.js",
     "names.js",
     "phoneNumber.js",
     "types.js"
@@ -59,6 +60,10 @@
       "require": "./lib/cjs/index.js",
       "import": "./lib/esm/businessEntity/index.js"
     },
+    "./identityTypes": {
+      "require": "./lib/cjs/index.js",
+      "import": "./lib/esm/identityTypes/index.js"
+    },
     "./names": {
       "require": "./lib/cjs/index.js",
       "import": "./lib/esm/names/index.js"
@@ -87,6 +92,9 @@
       ],
       "businessEntity": [
         "./lib/esm/businessEntity/index.d.ts"
+      ],
+      "identityTypes": [
+        "./lib/esm/identityTypes/index.d.ts"
       ],
       "names": [
         "./lib/esm/names/index.d.ts"
