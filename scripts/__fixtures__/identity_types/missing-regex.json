@@ -1,0 +1,40 @@
+{
+  "country_identity_types": {
+    "XA": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Unknown",
+          "regex": null,
+          "example": null
+        }
+      ]
+    },
+    "XB": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "Unknown",
+          "regex": "",
+          "example": "A1"
+        }
+      ]
+    },
+    "XC": {
+      "identity_types": [
+        {
+          "code": "passport",
+          "name": "Passport",
+          "holder": "individual",
+          "format": "2 letters, then 7 digits",
+          "regex": "^[A-Z]{2}\\d{7}$",
+          "example": "AB1234567"
+        }
+      ]
+    }
+  }
+}
