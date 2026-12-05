@@ -90,9 +90,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "1 or 2 letters, then 7 digits",
-          "regex": "^[A-Z]{1,2}\\d{7}$",
-          "example": "N1234567"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -186,9 +186,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "1 letter and 7 or 8 digits, or 9 digits",
-          "regex": "^([A-Z]\\d{7,8}|\\d{9})$",
-          "example": "B1234567"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -822,9 +822,9 @@
           "code": "passport",
           "name": "Fijian passport",
           "holder": "individual",
-          "format": "6 or 7 digits",
-          "regex": "^\\d{6,7}$",
-          "example": "1234567"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1350,9 +1350,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "1 letter, then 7 or 8 digits",
-          "regex": "^[A-Z]\\d{7,8}$",
-          "example": "N12345678"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1494,9 +1494,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "1 letter, then 5 digits",
-          "regex": "^[A-Z]\\d{5}$",
-          "example": "R12345"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -1554,9 +1554,9 @@
           "code": "passport",
           "name": "Passport",
           "holder": "individual",
-          "format": "7 or 8 letters or digits",
-          "regex": "^[A-Z0-9]{7,8}$",
-          "example": "AB123456"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2374,9 +2374,9 @@
           "code": "passport",
           "name": "Passport (British Overseas Territories citizen, Saint Helena)",
           "holder": "individual",
-          "format": "British passport: 9 digits (1 letter or digit, then 8 digits)",
-          "regex": "^[A-Z0-9]\\d{8}$",
-          "example": "123456789"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2626,8 +2626,8 @@
           "code": "passport",
           "name": "Timor-Leste passport",
           "holder": "individual",
-          "format": "1 letter and 7 digits, or 7 digits and 1 letter",
-          "regex": "^([A-Z]\\d{7}|\\d{7}[A-Z])$",
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
           "example": "A1234567"
         }
       ]
@@ -2662,9 +2662,9 @@
           "code": "passport",
           "name": "Tongan passport",
           "holder": "individual",
-          "format": "1 letter, then 6 digits",
-          "regex": "^[A-Z]\\d{6}$",
-          "example": "A123456"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
@@ -2818,9 +2818,9 @@
           "code": "passport",
           "name": "Venezuelan passport",
           "holder": "individual",
-          "format": "9 digits",
-          "regex": "^\\d{9}$",
-          "example": "123456789"
+          "format": "1 to 9 letters or digits (ICAO 9303)",
+          "regex": "^[A-Z0-9]{1,9}$",
+          "example": "A1234567"
         }
       ]
     },
