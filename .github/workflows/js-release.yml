@@ -10,14 +10,17 @@ on:
       - 'i18nify-data/**'
       - '.changeset/**'
 
+# Releases make no GitHub API calls: the razorpay org IP allow list rejects API calls from
+# GitHub-hosted runners (403 since 12 Nov 2026), and security asked that public repos not
+# use our self-hosted runners. So changesets/action (which lists/opens the "update version"
+# PR, creates GitHub Releases and pushes tags) is gone. Instead:
+#   1. Bump versions in a normal PR: `yarn changeset version`, commit, merge (see #786).
+#   2. On master, this job publishes @razorpay/i18nify-js if its package.json version is
+#      not on npm yet. npm publish uses OIDC trusted publishing, which is not an API call.
 permissions:
-  id-token: write  # Required for OIDC
-  contents: write  # changesets pushes the version-bump commit / changeset-release branch
-  pull-requests: write  # changesets opens/updates the "update version" release PR
-  packages: write  # publish @razorpay/i18nify-js to GitHub Packages (npm.pkg.github.com)
-
-env:
-  GITHUB_ACCESS_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
+  id-token: write # npm OIDC trusted publishing
+  contents: read
+  packages: write # publish @razorpay/i18nify-js to GitHub Packages (npm.pkg.github.com)
 
 jobs:
   release:
@@ -26,12 +29,6 @@ jobs:
     steps:
       - name: Checkout Codebase
         uses: actions/checkout@v3
-        with:
-          fetch-depth: 0
-          # Use the bot PAT so changesets pushes as CI_BOT_TOKEN (which can write
-          # to protected branches) instead of the default github-actions[bot],
-          # which was getting 403 on `git push ... changeset-release/master`.
-          token: ${{ secrets.CI_BOT_TOKEN }}
       # npm publishes with OIDC trusted publishing (no NPM_TOKEN secret), which
       # needs npm >= 11.5.1. Node 20.3.1 shipped npm 9.x, so every publish since
       # NPM_TOKEN was removed failed with ENEEDAUTH. Node 24 ships npm 11.5.1+.
@@ -40,35 +37,44 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
+      - name: Check for an unpublished version
+        id: version
+        run: |
+          VERSION=$(node -p "require('./packages/i18nify-js/package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if [ "$(npm view "@razorpay/i18nify-js@$VERSION" version --registry https://registry.npmjs.org 2>/dev/null)" = "$VERSION" ]; then
+            echo "unpublished=false" >> "$GITHUB_OUTPUT"
+            echo "@razorpay/i18nify-js@$VERSION is already on npm; nothing to publish."
+          else
+            echo "unpublished=true" >> "$GITHUB_OUTPUT"
+            echo "@razorpay/i18nify-js@$VERSION is not on npm yet; publishing."
+          fi
+          PENDING=$(find .changeset -name '*.md' ! -name 'README.md' | wc -l)
+          if [ "$PENDING" -gt 0 ]; then
+            echo "::notice::$PENDING pending changeset(s). Run 'yarn changeset version' in a PR to release them."
+          fi
       - name: Install dependencies
+        if: steps.version.outputs.unpublished == 'true' || github.event_name == 'workflow_dispatch'
         run: yarn
       - name: Build core package
+        if: steps.version.outputs.unpublished == 'true' || github.event_name == 'workflow_dispatch'
         run: yarn build-js
-      - name: Create Release Pull Request & Publish packages
-        id: changesets
-        uses: changesets/action@v1
-        if: github.event_name != 'workflow_dispatch' # only run on master merges
-        env:
-          GITHUB_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
-        with:
-          publish: yarn release
-          commit: 'build(i18nify): update version'
-          title: 'build(i18nify): update version'
       - name: Publish to public npm registry
-        if: steps.changesets.outputs.published == 'true' || github.event_name == 'workflow_dispatch' # run when the package is published via changeset or if a release is triggered manually.
+        if: steps.version.outputs.unpublished == 'true' || github.event_name == 'workflow_dispatch' # publish when master has an unreleased version, or if a release is triggered manually.
         run: cd packages/i18nify-js; npm publish --registry https://registry.npmjs.org --force
       # Also publish to GitHub Packages. Consumers that install @razorpay/* from
       # npm.pkg.github.com (e.g. razorpay/checkout's .npmrc) were stuck on an old
       # version because the release only ever went to public npm. This step keeps
       # both registries in sync on every release.
       - name: Configure npm auth for GitHub Packages
+        if: steps.version.outputs.unpublished == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/setup-node@v4
         with:
           node-version: 24
           registry-url: https://npm.pkg.github.com
           scope: '@razorpay'
       - name: Publish to GitHub Packages
-        if: steps.changesets.outputs.published == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.version.outputs.unpublished == 'true' || github.event_name == 'workflow_dispatch'
         run: cd packages/i18nify-js; npm publish --registry https://npm.pkg.github.com --force
         env:
           NODE_AUTH_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
