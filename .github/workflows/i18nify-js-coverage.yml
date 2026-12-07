@@ -14,8 +14,8 @@ jobs:
       modified: ${{ steps.filter.outputs.src }}
     steps:
       - name: Checkout Codebase
-        uses: actions/checkout@v3
-      - uses: dorny/paths-filter@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3
         id: filter
         with:
           # Empty token => detect changes with git diff instead of the PR files API,
@@ -34,27 +34,27 @@ jobs:
       !contains(github.event.head_commit.message, '[skip ci]')
     steps:
       - name: Checkout Codebase
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
       - name: Setup Node v20
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@3235b876344d2a9aa001b8d1453c930bba69e610 # v3
         with:
           node-version: 20.3.1
       - name: Setup Cache & Install Dependencies
-        uses: bahmutov/npm-install@v1.10.9
+        uses: bahmutov/npm-install@6bbff949458c1dd99b20e185cee8c4d6fcf1212a # v1.10.9
         with:
           install-command: yarn --frozen-lockfile
       - name: Run Tests
         working-directory: packages/i18nify-js
         run: yarn test
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@b9fd7d16f6d7d1b5d2bec1a2887e65ceed900238 # v4
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           fail_ci_if_error: false
           verbose: true
       - name: Upload Unit Test Results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: Unit Test Results
           path: src/coverage/**/*.xml
@@ -67,7 +67,7 @@ jobs:
     if: (success() || failure()) && ${{ needs.check-if-i18nify-js.outputs.modified == 'true' }}
     steps:
       - name: Download Artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           path: artifacts
 

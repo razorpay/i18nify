@@ -16,16 +16,13 @@ permissions:
   pull-requests: write  # changesets opens/updates the "update version" release PR
   packages: write  # publish @razorpay/i18nify-js to GitHub Packages (npm.pkg.github.com)
 
-env:
-  GITHUB_ACCESS_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
-
 jobs:
   release:
     name: Release
     runs-on: ubuntu-latest # nosemgrep: non-self-hosted-runner
     steps:
       - name: Checkout Codebase
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
         with:
           fetch-depth: 0
           # Use the bot PAT so changesets pushes as CI_BOT_TOKEN (which can write
@@ -36,7 +33,7 @@ jobs:
       # needs npm >= 11.5.1. Node 20.3.1 shipped npm 9.x, so every publish since
       # NPM_TOKEN was removed failed with ENEEDAUTH. Node 24 ships npm 11.5.1+.
       - name: Use Node v24
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
@@ -46,10 +43,14 @@ jobs:
         run: yarn build-js
       - name: Create Release Pull Request & Publish packages
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1
         if: github.event_name != 'workflow_dispatch' # only run on master merges
         env:
           GITHUB_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
+          # `yarn release` writes a root .npmrc that references ${GITHUB_ACCESS_TOKEN}
+          # (scripts/generateGitHubRegistryNpmrc.js). The token is scoped to the steps
+          # that can read that .npmrc instead of the whole workflow.
+          GITHUB_ACCESS_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
         with:
           publish: yarn release
           commit: 'build(i18nify): update version'
@@ -57,12 +58,14 @@ jobs:
       - name: Publish to public npm registry
         if: steps.changesets.outputs.published == 'true' || github.event_name == 'workflow_dispatch' # run when the package is published via changeset or if a release is triggered manually.
         run: cd packages/i18nify-js; npm publish --registry https://registry.npmjs.org --force
+        env:
+          GITHUB_ACCESS_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
       # Also publish to GitHub Packages. Consumers that install @razorpay/* from
       # npm.pkg.github.com (e.g. razorpay/checkout's .npmrc) were stuck on an old
       # version because the release only ever went to public npm. This step keeps
       # both registries in sync on every release.
       - name: Configure npm auth for GitHub Packages
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
           registry-url: https://npm.pkg.github.com
@@ -72,3 +75,4 @@ jobs:
         run: cd packages/i18nify-js; npm publish --registry https://npm.pkg.github.com --force
         env:
           NODE_AUTH_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
+          GITHUB_ACCESS_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
