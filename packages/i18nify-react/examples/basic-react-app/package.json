@@ -30,6 +30,9 @@
       "react-app/jest"
     ]
   },
+  "resolutions": {
+    "webpack-dev-middleware": "^7.4.6"
+  },
   "browserslist": {
     "production": [
       ">0.2%",
