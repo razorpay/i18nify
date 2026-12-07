@@ -21,6 +21,7 @@ const EXPORT_MODULES = [
   'geo',
   'banking',
   'businessEntity',
+  'identityTypes',
   'names',
 ];
 const BUILD_DIRECTORY = 'lib';
