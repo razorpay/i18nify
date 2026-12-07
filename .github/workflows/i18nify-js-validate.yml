@@ -14,8 +14,8 @@ jobs:
       modified: ${{ steps.filter.outputs.src }}
     steps:
       - name: Checkout Codebase
-        uses: actions/checkout@v3
-      - uses: dorny/paths-filter@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+      - uses: dorny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad # v3
         id: filter
         with:
           # Empty token => detect changes with git diff instead of the PR files API,
@@ -31,8 +31,8 @@ jobs:
     needs: check-if-i18nify-js
     if: ${{ needs.check-if-i18nify-js.outputs.modified == 'true' }}
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v2
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+      - uses: actions/setup-node@7c12f8017d5436eb855f1ed4399f037a36fbd9e8 # v2
         with:
           node-version: 20.3.1
       - name: Install dependencies
@@ -48,8 +48,8 @@ jobs:
     needs: check-if-i18nify-js
     if: ${{ needs.check-if-i18nify-js.outputs.modified == 'true' }}
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v2
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+      - uses: actions/setup-node@7c12f8017d5436eb855f1ed4399f037a36fbd9e8 # v2
         with:
           node-version: 20.3.1
       - name: Install dependencies
