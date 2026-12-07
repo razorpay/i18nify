@@ -31,7 +31,7 @@
     ]
   },
   "resolutions": {
-    "webpack-dev-middleware": "^5.3.4"
+    "webpack-dev-middleware": "^7.4.6"
   },
   "browserslist": {
     "production": [
