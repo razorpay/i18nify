@@ -1512,3 +1512,46 @@ async function fetchBanks() {
 
 fetchBanks();
 ```
+
+### Module 06: Identity Types
+
+Identity document types per country, with a validator for identity numbers. Each type has a `code` (e.g. `nric`, `passport`), `name`, `holder` (`individual` or `business`), `format`, `regex` and a dummy `example`. Data is bundled with the package, so both functions are synchronous. Malaysia has six types (`nric`, `old_nric`, `passport`, `business_registration`, `army_number`, `police_number`); every other country has `passport`. AQ, BV, GS, HM, TF and UM have no identity types.
+
+```javascript
+import { getIdentityTypes, isValidIdentityNumber } from '@razorpay/i18nify-js/identityTypes';
+```
+
+#### getIdentityTypes(countryCode)
+
+Returns the identity types for an ISO 3166-1 alpha-2 country code. The country code is case-insensitive. Returns `[]` when the country has no identity types or is unknown.
+
+##### Examples
+
+```javascript
+getIdentityTypes('MY');
+/* [
+  { code: 'nric', name: 'MyKad number (NRIC)', holder: 'individual', format: '12 digits', regex: '^\\d{12}$', example: '900101145678' },
+  { code: 'old_nric', ... }, { code: 'passport', ... }, { code: 'business_registration', ... },
+  { code: 'army_number', ... }, { code: 'police_number', ... }
+] */
+
+getIdentityTypes('sg'); // [{ code: 'passport', name: 'Passport', holder: 'individual', format: 'E or K + 7 digits + letter', regex: '^[EK]\\d{7}[A-Z]$', example: 'K1234567A' }]
+getIdentityTypes('AQ'); // []
+```
+
+#### isValidIdentityNumber(countryCode, identityType, value)
+
+Returns `true` when the identity type exists for the country and the value matches its regex. Every type has a regex; where no country format is published, the passport regex is the ICAO Doc 9303 document number field (1 to 9 letters or digits). Unknown country, unknown type, an empty value or a value that does not match returns `false`. Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change.
+
+##### Examples
+
+```javascript
+isValidIdentityNumber('MY', 'nric', '900101145678'); // true
+isValidIdentityNumber('MY', 'police_number', 'RF/123456'); // true
+isValidIdentityNumber('SG', 'passport', 'K1234567A'); // true
+isValidIdentityNumber('SG', 'passport', '12345'); // false
+isValidIdentityNumber('EH', 'passport', 'A1234567'); // true (ICAO Doc 9303 fallback)
+isValidIdentityNumber('EH', 'passport', 'anything-123'); // false
+isValidIdentityNumber('SG', 'nric', 'S1234567D'); // false (type not listed for SG)
+isValidIdentityNumber('AQ', 'passport', 'A1234567'); // false
+```
