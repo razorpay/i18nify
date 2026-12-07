@@ -172,6 +172,26 @@ banks, _ := bankcodes.GetAllBanksWithShortCodes("IN") // map[shortCode]bankName
 
 **Supported countries:** IN (India), MY (Malaysia), SG (Singapore), US (United States)
 
+### 6. Identity Types
+- Identity document types per country (code, name, holder, format, regex, example)
+- Identity number validation against the type's regex
+
+```go
+import "github.com/razorpay/i18nify/packages/i18nify-go/modules/identity_types"
+
+types := identity_types.GetIdentityTypes("MY") // nric, old_nric, passport, business_registration, army_number, police_number
+fmt.Println(types[0].Code, types[0].Holder)     // nric individual
+
+identity_types.IsValidIdentityNumber("MY", "nric", "900101145678") // true
+identity_types.IsValidIdentityNumber("SG", "passport", "K1234567A") // true
+identity_types.IsValidIdentityNumber("SG", "passport", "12345")     // false
+identity_types.GetIdentityTypes("AQ")                               // [] (no identity types)
+```
+
+Country and type codes are case-insensitive; the value is matched exactly as given, with no trimming or case change. Every type has a regex. Unknown country, unknown type, an empty value or a value that does not match the regex returns false.
+
+**Supported countries:** 243 countries. MY has six types; every other country has `passport` only. AQ, BV, GS, HM, TF and UM have no identity types.
+
 ---
 
 ## Package Structure
@@ -183,6 +203,7 @@ packages/i18nify-go/
 │   ├── currency/             # Currency information and formatting
 │   ├── phonenumber/          # Phone number formats and dial codes
 │   ├── country_metadata/     # Country metadata (dial code, flag, locale, etc.)
+│   ├── identity_types/       # Identity document types and number validation
 │   └── country_subdivisions/ # States, cities, and postal codes
 └── example/
     └── example.go            # Usage examples
@@ -190,6 +211,7 @@ packages/i18nify-go/
 i18nify-data/go/              # Externalized data packages (auto-generated)
 ├── bankcodes/
 ├── currency/
+├── identity_types/
 ├── country/
 │   ├── metadata/
 │   └── subdivisions/
@@ -209,6 +231,7 @@ i18nify-data/go/              # Externalized data packages (auto-generated)
 | Country Metadata | 249 countries | ISO 3166-1 |
 | Bank Codes | IN, MY, SG, US | Country-specific banking registries |
 | Phone Numbers | 260 countries | ITU-T E.164 |
+| Identity Types | 243 countries | Issuing-government sites, ICAO Doc 9303, bank KYC lists |
 
 ## Contributing
 
