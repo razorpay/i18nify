@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest # nosemgrep: non-self-hosted-runner
     steps:
       - name: Checkout Codebase
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
       # npm publishes with OIDC trusted publishing (no NPM_TOKEN secret), which
       # needs npm >= 11.5.1. Node 20.3.1 shipped npm 9.x, so every publish since
       # NPM_TOKEN was removed failed with ENEEDAUTH. Node 24 ships npm 11.5.1+.
@@ -70,7 +70,7 @@ jobs:
       # both registries in sync on every release.
       - name: Configure npm auth for GitHub Packages
         if: steps.version.outputs.unpublished == 'true' || github.event_name == 'workflow_dispatch'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
           registry-url: https://npm.pkg.github.com
