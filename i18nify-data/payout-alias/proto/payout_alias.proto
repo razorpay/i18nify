@@ -2,16 +2,19 @@ syntax = "proto3";
 
 package payout_alias;
 
+option go_package = "github.com/razorpay/i18nify/i18nify-data/go/payout-alias;payout_alias";
+
 // PayoutAliasData holds, per country, the value formats of the aliases a payout can be sent to in place of a bank
-// account (for example DuitNow proxies in Malaysia: NRIC, passport, business registration and army numbers). These
-// are the formats the scheme accepts for outgoing transfers, normalised the way the scheme does. They are not KYC
-// document formats, and a scheme's rules for incoming payments may differ.
+// account (for example DuitNow proxies in Malaysia: mobile, NRIC, passport, business registration and army numbers).
+// These are the formats the scheme accepts for outgoing transfers, normalised the way the scheme does. They are not
+// KYC document formats, and a scheme's rules for incoming payments may differ.
 // Data files: data.json
 message PayoutAliasData {
   map<string, CountryAliasRules> country_alias_rules = 1;
 }
 
-// CountryAliasRules names the country's alias scheme and lists its alias types, keyed by type code (e.g. NRIC).
+// CountryAliasRules names the country's alias scheme and lists every alias type the scheme accepts, keyed by type
+// code (e.g. NRIC).
 message CountryAliasRules {
   // Alias scheme of the country (e.g. "duitnow").
   string scheme = 1;
@@ -28,4 +31,16 @@ message AliasFormat {
   bool trim_whitespace = 3;
   // Human-readable summary of the format, suitable for an error message.
   string description = 4;
+  // Maximum length of the value as given (before trimming and ignored_characters), in characters. 0 means no limit.
+  int32 max_length = 5;
+  // When true, the alias identifies a document that the scheme also needs the issuing country of (e.g. a passport),
+  // sent alongside the value as an ISO 3166-1 alpha-3 code; for every other alias type the scheme rejects an issuing
+  // country. The issuing country itself is not part of this format.
+  bool requires_issuing_country = 6;
+  // Code of the same document in the identity_types data package (e.g. "nric", "passport"), when the alias is an
+  // identity document; empty otherwise (e.g. a mobile number). identity_types holds the document's KYC format, which
+  // can be stricter than the alias format: a scheme accepts the value as people write it (NRIC with dashes and
+  // spaces) and, for passport, business registration and army numbers, accepts the wider character set the scheme's
+  // proxy registry allows rather than the issuer's format.
+  string identity_type = 7;
 }
