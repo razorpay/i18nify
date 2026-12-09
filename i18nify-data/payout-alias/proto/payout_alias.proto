@@ -1,12 +1,13 @@
 syntax = "proto3";
 
-package payment_alias;
+package payout_alias;
 
-// PaymentAliasData holds, per country, the value formats of the aliases a payment can be addressed to in place of
-// a bank account (for example DuitNow proxies in Malaysia: NRIC, passport, business registration and army numbers).
-// These are the formats the payment scheme accepts, normalised the way the scheme does, not KYC document formats.
+// PayoutAliasData holds, per country, the value formats of the aliases a payout can be sent to in place of a bank
+// account (for example DuitNow proxies in Malaysia: NRIC, passport, business registration and army numbers). These
+// are the formats the scheme accepts for outgoing transfers, normalised the way the scheme does. They are not KYC
+// document formats, and a scheme's rules for incoming payments may differ.
 // Data files: data.json
-message PaymentAliasData {
+message PayoutAliasData {
   map<string, CountryAliasRules> country_alias_rules = 1;
 }
 

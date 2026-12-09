@@ -1,4 +1,4 @@
-package paymentalias_test
+package payoutalias_test
 
 import (
 	"errors"
@@ -8,24 +8,24 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/razorpay/i18nify/packages/i18nify-go/modules/paymentalias"
+	"github.com/razorpay/i18nify/packages/i18nify-go/modules/payoutalias"
 )
 
 func TestSupportedTypes(t *testing.T) {
-	got, err := paymentalias.SupportedTypes("MY")
+	got, err := payoutalias.SupportedTypes("MY")
 	require.NoError(t, err)
 	assert.Equal(t, []string{"ARMN", "BREG", "NRIC", "PSPT"}, got)
 
-	got, err = paymentalias.SupportedTypes("my")
+	got, err = payoutalias.SupportedTypes("my")
 	require.NoError(t, err)
 	assert.Len(t, got, 4)
 
-	_, err = paymentalias.SupportedTypes("ZZ")
-	assert.ErrorIs(t, err, paymentalias.ErrUnsupportedCountry)
+	_, err = payoutalias.SupportedTypes("ZZ")
+	assert.ErrorIs(t, err, payoutalias.ErrUnsupportedCountry)
 }
 
 func TestSupportedTypesExcludesUnlistedTypes(t *testing.T) {
-	got, _ := paymentalias.SupportedTypes("MY")
+	got, _ := payoutalias.SupportedTypes("MY")
 	for _, pt := range []string{"MBNO", "mbno", "", "MOBILE", "IFSC"} {
 		assert.NotContains(t, got, pt, pt)
 	}
@@ -60,7 +60,7 @@ func TestValidateAlias(t *testing.T) {
 		{"empty type", "", "880101015555", false},
 	}
 	for _, tc := range cases {
-		err := paymentalias.ValidateAlias("MY", tc.aliasType, tc.value)
+		err := payoutalias.ValidateAlias("MY", tc.aliasType, tc.value)
 		if tc.ok {
 			assert.NoError(t, err, tc.name)
 		} else {
@@ -70,18 +70,18 @@ func TestValidateAlias(t *testing.T) {
 }
 
 func TestValidateAliasCountryCaseInsensitive(t *testing.T) {
-	assert.NoError(t, paymentalias.ValidateAlias("my", "NRIC", "880101015555"))
+	assert.NoError(t, payoutalias.ValidateAlias("my", "NRIC", "880101015555"))
 }
 
 func TestValidateAliasSentinels(t *testing.T) {
-	err := paymentalias.ValidateAlias("ZZ", "NRIC", "880101015555")
-	assert.True(t, errors.Is(err, paymentalias.ErrUnsupportedCountry))
+	err := payoutalias.ValidateAlias("ZZ", "NRIC", "880101015555")
+	assert.True(t, errors.Is(err, payoutalias.ErrUnsupportedCountry))
 
-	err = paymentalias.ValidateAlias("MY", "MBNO", "+60123456789")
-	assert.True(t, errors.Is(err, paymentalias.ErrUnsupportedType))
+	err = payoutalias.ValidateAlias("MY", "MBNO", "+60123456789")
+	assert.True(t, errors.Is(err, payoutalias.ErrUnsupportedType))
 
-	err = paymentalias.ValidateAlias("MY", "NRIC", "123")
-	assert.True(t, errors.Is(err, paymentalias.ErrInvalidAlias))
+	err = payoutalias.ValidateAlias("MY", "NRIC", "123")
+	assert.True(t, errors.Is(err, payoutalias.ErrInvalidAlias))
 }
 
 func TestErrorsNeverContainValue(t *testing.T) {
@@ -91,7 +91,7 @@ func TestErrorsNeverContainValue(t *testing.T) {
 		{"MY", "PSPT", secret},
 		{"MY", secret, secret},
 	} {
-		err := paymentalias.ValidateAlias(args[0], args[1], args[2])
+		err := payoutalias.ValidateAlias(args[0], args[1], args[2])
 		require.Error(t, err)
 		assert.False(t, strings.Contains(err.Error(), secret), err.Error())
 	}

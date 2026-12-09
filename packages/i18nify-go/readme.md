@@ -22,7 +22,7 @@ i18nify-data/go/
 ├── country/
 │   ├── metadata/                       # Country metadata data package
 │   └── subdivisions/                   # Country subdivisions data package
-├── payment-alias/                      # Payment alias (e.g. DuitNow proxy) formats data package
+├── payout-alias/                       # Payout alias (e.g. DuitNow proxy) formats data package
 ├── person-name/                        # Person name rules data package
 └── phone-number/
     └── country-code-to-phone-number/   # Phone number data package
@@ -138,16 +138,16 @@ err = personname.ValidateName("MY", "Al")               // errors.Is(err, person
 rules, _ := personname.GetNameRules("MY")               // 3-60 characters
 ```
 
-### 3b. Payment Aliases
-- Per-country formats of the aliases a payment can be addressed to in place of a bank account, as the payment scheme accepts them (currently MY DuitNow proxies: NRIC, PSPT, BREG, ARMN)
+### 3b. Payout Aliases
+- Per-country formats of the aliases a payout can be sent to in place of a bank account, as the scheme accepts them for outgoing transfers (currently MY DuitNow proxies: NRIC, PSPT, BREG, ARMN). Rules for incoming payments may differ
 - For KYC identity document numbers, use Identity Types (section 6)
 
 ```go
-import "github.com/razorpay/i18nify/packages/i18nify-go/modules/paymentalias"
+import "github.com/razorpay/i18nify/packages/i18nify-go/modules/payoutalias"
 
-err := paymentalias.ValidateAlias("MY", "NRIC", "880101-01-5555") // nil (dashes and spaces are ignored, as DuitNow does)
-err = paymentalias.ValidateAlias("MY", "NRIC", "123")             // errors.Is(err, paymentalias.ErrInvalidAlias)
-types, _ := paymentalias.SupportedTypes("MY")                     // [ARMN BREG NRIC PSPT]
+err := payoutalias.ValidateAlias("MY", "NRIC", "880101-01-5555") // nil (dashes and spaces are ignored, as DuitNow does)
+err = payoutalias.ValidateAlias("MY", "NRIC", "123")             // errors.Is(err, payoutalias.ErrInvalidAlias)
+types, _ := payoutalias.SupportedTypes("MY")                     // [ARMN BREG NRIC PSPT]
 ```
 
 ### 4. Country Subdivisions
@@ -226,7 +226,7 @@ packages/i18nify-go/
 ├── modules/
 │   ├── bankcodes/            # Bank code validation and information
 │   ├── currency/             # Currency information and formatting
-│   ├── paymentalias/         # Payment alias formats per country
+│   ├── payoutalias/          # Payout alias formats per country
 │   ├── personname/           # Person name validation rules per country
 │   ├── phonenumber/          # Phone number formats and dial codes
 │   ├── country_metadata/     # Country metadata (dial code, flag, locale, etc.)
@@ -242,7 +242,7 @@ i18nify-data/go/              # Externalized data packages (auto-generated)
 ├── country/
 │   ├── metadata/
 │   └── subdivisions/
-├── payment-alias/
+├── payout-alias/
 ├── person-name/
 └── phone-number/
     └── country-code-to-phone-number/
@@ -260,7 +260,7 @@ i18nify-data/go/              # Externalized data packages (auto-generated)
 | Country Metadata | 249 countries | ISO 3166-1 |
 | Bank Codes | IN, MY, SG, US | Country-specific banking registries |
 | Phone Numbers | 260 countries | ITU-T E.164 |
-| Payment Aliases | MY | DuitNow proxy formats: NRIC, passport, army and business registration numbers |
+| Payout Aliases | MY | DuitNow proxy formats: NRIC, passport, army and business registration numbers |
 | Person Names | MY | Malaysia bulk-upload beneficiary name rule |
 | Identity Types | 243 countries | Issuing-government sites, ICAO Doc 9303, bank KYC lists |
 

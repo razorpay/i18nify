@@ -1,9 +1,10 @@
-// Package paymentalias validates payment alias values (the identifiers a payment
-// can be addressed to in place of a bank account, e.g. Malaysian DuitNow
-// proxies) against per-country formats held in the i18nify payment-alias data
-// package. The formats are the payment scheme's, normalised as the scheme does;
-// for KYC identity document numbers use the identity_types module.
-package paymentalias
+// Package payoutalias validates payout alias values (the identifiers a payout
+// can be sent to in place of a bank account, e.g. Malaysian DuitNow proxies)
+// against per-country formats held in the i18nify payout-alias data package.
+// The formats are the scheme's rules for outgoing transfers, normalised as the
+// scheme does; rules for incoming payments may differ. For KYC identity
+// document numbers use the identity_types module.
+package payoutalias
 
 import (
 	"errors"
@@ -13,16 +14,16 @@ import (
 	"strings"
 	"sync"
 
-	dataSource "github.com/razorpay/i18nify/i18nify-data/go/payment-alias"
+	dataSource "github.com/razorpay/i18nify/i18nify-data/go/payout-alias"
 )
 
 var (
 	// ErrUnsupportedCountry is returned when no alias formats exist for the country.
-	ErrUnsupportedCountry = errors.New("paymentalias: unsupported country")
+	ErrUnsupportedCountry = errors.New("payoutalias: unsupported country")
 	// ErrUnsupportedType is returned when the country defines no such alias type.
-	ErrUnsupportedType = errors.New("paymentalias: unsupported alias type")
+	ErrUnsupportedType = errors.New("payoutalias: unsupported alias type")
 	// ErrInvalidAlias is returned when a value breaks the alias type's format.
-	ErrInvalidAlias = errors.New("paymentalias: invalid alias value")
+	ErrInvalidAlias = errors.New("payoutalias: invalid alias value")
 )
 
 type format struct {
@@ -45,9 +46,9 @@ var (
 
 func load() (map[string]*country, error) {
 	loadOnce.Do(func() {
-		src, err := dataSource.GetPaymentAliasData()
+		src, err := dataSource.GetPayoutAliasData()
 		if err != nil {
-			loadErr = fmt.Errorf("paymentalias: failed to load payment alias data: %w", err)
+			loadErr = fmt.Errorf("payoutalias: failed to load payout alias data: %w", err)
 			return
 		}
 		out := make(map[string]*country, len(src.GetCountryAliasRules()))
@@ -56,7 +57,7 @@ func load() (map[string]*country, error) {
 			for aliasType, f := range rules.GetAliases() {
 				re, err := regexp.Compile(f.GetPattern())
 				if err != nil {
-					loadErr = fmt.Errorf("paymentalias: bad pattern for %s %s: %w", code, aliasType, err)
+					loadErr = fmt.Errorf("payoutalias: bad pattern for %s %s: %w", code, aliasType, err)
 					return
 				}
 				c.formats[aliasType] = &format{
