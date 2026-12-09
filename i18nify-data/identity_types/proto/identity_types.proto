@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+package identity_types;
+
+option go_package = "github.com/razorpay/i18nify/i18nify-data/go/identity_types;identity_types";
+
+// IdentityTypesData is the single root message for the identity_types package.
+// Data files: data.json
+message IdentityTypesData {
+  // Keyed by ISO 3166-1 alpha-2 country code (e.g. "MY", "SG").
+  map<string, CountryIdentityTypes> country_identity_types = 1 [json_name = "country_identity_types"];
+}
+
+// CountryIdentityTypes wraps the repeated IdentityType list as a map value
+// (proto3 maps cannot hold repeated values directly).
+message CountryIdentityTypes {
+  repeated IdentityType identity_types = 1 [json_name = "identity_types"];
+}
+
+// IdentityType is one identity document a person or a business can use to
+// identify itself in a country (e.g. MY "nric", "passport").
+message IdentityType {
+  // Lowercase snake_case code, unique within a country (e.g. "nric", "passport").
+  string code    = 1;
+  // Display name of the document.
+  string name    = 2;
+  // Who holds the document: "individual" or "business".
+  string holder  = 3;
+  // Human-readable description of the number format.
+  string format  = 4;
+  // Regular expression the number must match. Required for every type.
+  string regex   = 5;
+  // Dummy example that matches regex.
+  string example = 6;
+}

@@ -12,6 +12,7 @@ Source: `packages/i18nify-js/src/modules/`
 | `dateTime` | `@razorpay/i18nify-js/dateTime` | `formatDateTime`, `getRelativeTime`, `getWeekdays`, `parseDateTime` |
 | `geo` | `@razorpay/i18nify-js/geo` | See `agent_docs/geo-banking.md` |
 | `banking` | `@razorpay/i18nify-js/banking` | `getListOfBanks` |
+| `identityTypes` | `@razorpay/i18nify-js/identityTypes` | `getIdentityTypes`, `isValidIdentityNumber` (bundled data from `i18nify-data/identity_types`) |
 | `types` | `@razorpay/i18nify-js/types` | `CountryCodeType`, `CurrencyCodeType`, `GetFlagReturnType` |
 | `.internal` | Not exported | State singleton, locale resolution, Intl helpers |
 

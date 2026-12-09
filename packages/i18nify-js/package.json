@@ -1,6 +1,6 @@
 {
   "name": "@razorpay/i18nify-js",
-  "version": "1.12.11",
+  "version": "1.13.0",
   "author": "tarun khanna <tarun.khanna@razorpay.com>",
   "license": "MIT",
   "contributors": [
@@ -26,6 +26,7 @@
     "core.js",
     "currency.js",
     "businessEntity.js",
+    "identityTypes.js",
     "names.js",
     "phoneNumber.js",
     "types.js"
@@ -59,6 +60,10 @@
       "require": "./lib/cjs/index.js",
       "import": "./lib/esm/businessEntity/index.js"
     },
+    "./identityTypes": {
+      "require": "./lib/cjs/index.js",
+      "import": "./lib/esm/identityTypes/index.js"
+    },
     "./names": {
       "require": "./lib/cjs/index.js",
       "import": "./lib/esm/names/index.js"
@@ -88,6 +93,9 @@
       "businessEntity": [
         "./lib/esm/businessEntity/index.d.ts"
       ],
+      "identityTypes": [
+        "./lib/esm/identityTypes/index.d.ts"
+      ],
       "names": [
         "./lib/esm/names/index.d.ts"
       ],
@@ -112,7 +120,7 @@
     "prebuild": "yarn generate:jsonSubsets"
   },
   "devDependencies": {
-    "@playwright/test": "^1.40.1",
+    "@playwright/test": "^1.55.1",
     "@rollup/plugin-alias": "^5.1.0",
     "@rollup/plugin-babel": "^6.0.4",
     "@rollup/plugin-commonjs": "^25.0.7",

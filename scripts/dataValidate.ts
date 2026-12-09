@@ -52,6 +52,11 @@ export const PACKAGE_CONFIGS: Record<string, ProtoConfig> = {
     dataPattern: 'single',
     rootMessageName: 'BusinessEntityData',
   },
+  identity_types: {
+    protoPath: 'i18nify-data/identity_types/proto/identity_types.proto',
+    dataPattern: 'single',
+    rootMessageName: 'IdentityTypesData',
+  },
 };
 
 export function fileExists(filePath: string): boolean {
@@ -104,6 +109,38 @@ export async function validateWithProto(
       return { valid: false, error: errMsg };
     }
     return { valid: true };
+  } catch (error: any) {
+    return { valid: false, error: error.message };
+  }
+}
+
+// Content rules a proto schema cannot express, keyed by package name.
+export const DATA_RULES: Record<string, (data: any) => string[]> = {
+  identity_types: (data) => {
+    const errors: string[] = [];
+    const countries = data?.country_identity_types ?? {};
+    for (const [cc, entry] of Object.entries<any>(countries)) {
+      for (const type of entry?.identity_types ?? []) {
+        if (typeof type?.regex !== 'string' || type.regex === '') {
+          errors.push(`${cc}/${type?.code}: regex is required`);
+        }
+      }
+    }
+    return errors;
+  },
+};
+
+export function validateDataRules(
+  packageName: string,
+  dataFile: string,
+): { valid: boolean; error?: string } {
+  const rule = DATA_RULES[packageName];
+  if (!rule) return { valid: true };
+  try {
+    const errors = rule(JSON.parse(fs.readFileSync(dataFile, 'utf-8')));
+    return errors.length
+      ? { valid: false, error: errors.join('; ') }
+      : { valid: true };
   } catch (error: any) {
     return { valid: false, error: error.message };
   }
@@ -168,11 +205,14 @@ async function main() {
     }
 
     for (const dataFile of dataFiles) {
-      const result = await validateWithProto(
+      const protoResult = await validateWithProto(
         config.protoPath,
         config.rootMessageName,
         dataFile,
       );
+      const result = protoResult.valid
+        ? validateDataRules(packageName, dataFile)
+        : protoResult;
 
       if (result.valid) {
         console.log(`✅ ${dataFile} validates against ${config.protoPath}`);
