@@ -1,4 +1,4 @@
-package identitydocument_test
+package paymentalias_test
 
 import (
 	"errors"
@@ -8,32 +8,32 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/razorpay/i18nify/packages/i18nify-go/modules/identitydocument"
+	"github.com/razorpay/i18nify/packages/i18nify-go/modules/paymentalias"
 )
 
 func TestSupportedTypes(t *testing.T) {
-	got, err := identitydocument.SupportedTypes("MY")
+	got, err := paymentalias.SupportedTypes("MY")
 	require.NoError(t, err)
 	assert.Equal(t, []string{"ARMN", "BREG", "NRIC", "PSPT"}, got)
 
-	got, err = identitydocument.SupportedTypes("my")
+	got, err = paymentalias.SupportedTypes("my")
 	require.NoError(t, err)
 	assert.Len(t, got, 4)
 
-	_, err = identitydocument.SupportedTypes("ZZ")
-	assert.ErrorIs(t, err, identitydocument.ErrUnsupportedCountry)
+	_, err = paymentalias.SupportedTypes("ZZ")
+	assert.ErrorIs(t, err, paymentalias.ErrUnsupportedCountry)
 }
 
-func TestSupportedTypesExcludesNonDocuments(t *testing.T) {
-	got, _ := identitydocument.SupportedTypes("MY")
+func TestSupportedTypesExcludesUnlistedTypes(t *testing.T) {
+	got, _ := paymentalias.SupportedTypes("MY")
 	for _, pt := range []string{"MBNO", "mbno", "", "MOBILE", "IFSC"} {
 		assert.NotContains(t, got, pt, pt)
 	}
 }
 
-func TestValidateDocument(t *testing.T) {
+func TestValidateAlias(t *testing.T) {
 	cases := []struct {
-		name, docType, value string
+		name, aliasType, value string
 		ok                   bool
 	}{
 		{"nric plain", "NRIC", "880101015555", true},
@@ -60,7 +60,7 @@ func TestValidateDocument(t *testing.T) {
 		{"empty type", "", "880101015555", false},
 	}
 	for _, tc := range cases {
-		err := identitydocument.ValidateDocument("MY", tc.docType, tc.value)
+		err := paymentalias.ValidateAlias("MY", tc.aliasType, tc.value)
 		if tc.ok {
 			assert.NoError(t, err, tc.name)
 		} else {
@@ -69,19 +69,19 @@ func TestValidateDocument(t *testing.T) {
 	}
 }
 
-func TestValidateDocumentCountryCaseInsensitive(t *testing.T) {
-	assert.NoError(t, identitydocument.ValidateDocument("my", "NRIC", "880101015555"))
+func TestValidateAliasCountryCaseInsensitive(t *testing.T) {
+	assert.NoError(t, paymentalias.ValidateAlias("my", "NRIC", "880101015555"))
 }
 
-func TestValidateDocumentSentinels(t *testing.T) {
-	err := identitydocument.ValidateDocument("ZZ", "NRIC", "880101015555")
-	assert.True(t, errors.Is(err, identitydocument.ErrUnsupportedCountry))
+func TestValidateAliasSentinels(t *testing.T) {
+	err := paymentalias.ValidateAlias("ZZ", "NRIC", "880101015555")
+	assert.True(t, errors.Is(err, paymentalias.ErrUnsupportedCountry))
 
-	err = identitydocument.ValidateDocument("MY", "MBNO", "+60123456789")
-	assert.True(t, errors.Is(err, identitydocument.ErrUnsupportedType))
+	err = paymentalias.ValidateAlias("MY", "MBNO", "+60123456789")
+	assert.True(t, errors.Is(err, paymentalias.ErrUnsupportedType))
 
-	err = identitydocument.ValidateDocument("MY", "NRIC", "123")
-	assert.True(t, errors.Is(err, identitydocument.ErrInvalidDocument))
+	err = paymentalias.ValidateAlias("MY", "NRIC", "123")
+	assert.True(t, errors.Is(err, paymentalias.ErrInvalidAlias))
 }
 
 func TestErrorsNeverContainValue(t *testing.T) {
@@ -91,7 +91,7 @@ func TestErrorsNeverContainValue(t *testing.T) {
 		{"MY", "PSPT", secret},
 		{"MY", secret, secret},
 	} {
-		err := identitydocument.ValidateDocument(args[0], args[1], args[2])
+		err := paymentalias.ValidateAlias(args[0], args[1], args[2])
 		require.Error(t, err)
 		assert.False(t, strings.Contains(err.Error(), secret), err.Error())
 	}
