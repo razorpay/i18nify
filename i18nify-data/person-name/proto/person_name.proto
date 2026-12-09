@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package person_name;
+
+option go_package = "github.com/razorpay/i18nify/i18nify-data/go/person-name;person_name";
+
+// PersonNameData holds the person-name validation rules of each supported country.
+// Data files: data.json
+message PersonNameData {
+  map<string, PersonNameRules> country_name_rules = 1;
+}
+
+// PersonNameRules describes which names a country accepts. When trim_whitespace is set, the length and pattern
+// checks apply to the name with leading and trailing whitespace removed.
+message PersonNameRules {
+  // Regular expression the whole name must match. The accepted characters are country data; see description.
+  string allowed_pattern = 1;
+  // Inclusive length range, counted in characters (not bytes) of the checked name.
+  int32 min_length = 2;
+  int32 max_length = 3;
+  // Human-readable summary of the rule, suitable for an error message.
+  string description = 4;
+  // When true, a name must contain at least one non-whitespace character, even if it
+  // satisfies the length range and allowed_pattern (e.g. a name of only spaces).
+  bool require_non_whitespace = 5;
+  // When true, leading and trailing whitespace is removed before the length and pattern checks.
+  bool trim_whitespace = 6;
+}

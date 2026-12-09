@@ -1,0 +1,45 @@
+{
+  "country_alias_rules": {
+    "MY": {
+      "scheme": "duitnow",
+      "aliases": {
+        "MBNO": {
+          "pattern": "^(?:\\+?600?|0)1[0-9]{8,9}$",
+          "ignored_characters": " ",
+          "trim_whitespace": true,
+          "max_length": 255,
+          "description": "DuitNow mobile number proxy: a Malaysian mobile number (0, 60 or +60, then 1 and 8 or 9 digits); spaces allowed"
+        },
+        "NRIC": {
+          "pattern": "^[0-9]{12}$",
+          "ignored_characters": " -",
+          "max_length": 255,
+          "identity_type": "nric",
+          "description": "DuitNow NRIC proxy: 12 digits, dashes and spaces allowed"
+        },
+        "PSPT": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9 @\\\\()._,-]*$",
+          "trim_whitespace": true,
+          "max_length": 255,
+          "requires_issuing_country": true,
+          "identity_type": "passport",
+          "description": "DuitNow passport proxy: up to 255 characters, starts with a letter or digit; letters, digits, spaces and @ \\ ( ) . _ , - only; needs the passport's issuing country"
+        },
+        "BREG": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9 @\\\\()._,-]*$",
+          "trim_whitespace": true,
+          "max_length": 255,
+          "identity_type": "business_registration",
+          "description": "DuitNow business registration proxy: up to 255 characters, starts with a letter or digit; letters, digits, spaces and @ \\ ( ) . _ , - only"
+        },
+        "ARMN": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9 @\\\\()._,-]*$",
+          "trim_whitespace": true,
+          "max_length": 255,
+          "identity_type": "army_number",
+          "description": "DuitNow army number proxy: up to 255 characters, starts with a letter or digit; letters, digits, spaces and @ \\ ( ) . _ , - only"
+        }
+      }
+    }
+  }
+}
