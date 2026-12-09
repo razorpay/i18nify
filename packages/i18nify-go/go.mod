@@ -19,8 +19,8 @@ require (
 	github.com/razorpay/i18nify/i18nify-data/go/country/subdivisions v1.0.12
 	github.com/razorpay/i18nify/i18nify-data/go/currency v1.0.5
 	github.com/razorpay/i18nify/i18nify-data/go/identity_types v1.0.0
-	github.com/razorpay/i18nify/i18nify-data/go/payout-alias v0.0.0-20261209125103-9b954795236c
-	github.com/razorpay/i18nify/i18nify-data/go/person-name v0.0.0-20261209125103-9b954795236c
+	github.com/razorpay/i18nify/i18nify-data/go/payout-alias v1.0.0
+	github.com/razorpay/i18nify/i18nify-data/go/person-name v1.0.0
 	github.com/razorpay/i18nify/i18nify-data/go/phone-number/country-code-to-phone-number v1.0.3
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
