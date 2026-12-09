@@ -14,11 +14,11 @@ import (
 func TestSupportedTypes(t *testing.T) {
 	got, err := payoutalias.SupportedTypes("MY")
 	require.NoError(t, err)
-	assert.Equal(t, []string{"ARMN", "BREG", "NRIC", "PSPT"}, got)
+	assert.Equal(t, []string{"ARMN", "BREG", "MBNO", "NRIC", "PSPT"}, got)
 
 	got, err = payoutalias.SupportedTypes("my")
 	require.NoError(t, err)
-	assert.Len(t, got, 4)
+	assert.Len(t, got, 5)
 
 	_, err = payoutalias.SupportedTypes("ZZ")
 	assert.ErrorIs(t, err, payoutalias.ErrUnsupportedCountry)
@@ -26,7 +26,7 @@ func TestSupportedTypes(t *testing.T) {
 
 func TestSupportedTypesExcludesUnlistedTypes(t *testing.T) {
 	got, _ := payoutalias.SupportedTypes("MY")
-	for _, pt := range []string{"MBNO", "mbno", "", "MOBILE", "IFSC"} {
+	for _, pt := range []string{"mbno", "", "MOBILE", "IFSC"} {
 		assert.NotContains(t, got, pt, pt)
 	}
 }
@@ -34,7 +34,7 @@ func TestSupportedTypesExcludesUnlistedTypes(t *testing.T) {
 func TestValidateAlias(t *testing.T) {
 	cases := []struct {
 		name, aliasType, value string
-		ok                   bool
+		ok                     bool
 	}{
 		{"nric plain", "NRIC", "880101015555", true},
 		{"nric dashes", "NRIC", "880101-01-5555", true},
@@ -55,7 +55,21 @@ func TestValidateAlias(t *testing.T) {
 		{"breg old", "BREG", "123456-X", true},
 		{"armn", "ARMN", "T/1234", false},
 		{"armn ok", "ARMN", "T1234", true},
-		{"unknown type", "MBNO", "+60123456789", false},
+		{"mbno local", "MBNO", "0123456789", true},
+		{"mbno +60", "MBNO", "+60123456789", true},
+		{"mbno 60", "MBNO", "60123456789", true},
+		{"mbno trunk 0 after +60", "MBNO", "+60 0123456789", true},
+		{"mbno spaces", "MBNO", " 012 345 6789 ", true},
+		{"mbno 10 digits after 1", "MBNO", "01234567890", true},
+		{"mbno landline", "MBNO", "0312345678", false},
+		{"mbno no prefix", "MBNO", "123456789", false},
+		{"mbno too short", "MBNO", "012345678", false},
+		{"mbno too long", "MBNO", "012345678901", false},
+		{"mbno other country", "MBNO", "+65123456789", false},
+		{"pspt over 255 chars", "PSPT", "A" + strings.Repeat("1", 255), false},
+		{"pspt 255 chars", "PSPT", "A" + strings.Repeat("1", 254), true},
+		{"breg over 255 chars", "BREG", "A" + strings.Repeat("1", 255), false},
+		{"unknown type", "MOBILE", "+60123456789", false},
 		{"lowercase type", "nric", "880101015555", false},
 		{"empty type", "", "880101015555", false},
 	}
@@ -77,7 +91,7 @@ func TestValidateAliasSentinels(t *testing.T) {
 	err := payoutalias.ValidateAlias("ZZ", "NRIC", "880101015555")
 	assert.True(t, errors.Is(err, payoutalias.ErrUnsupportedCountry))
 
-	err = payoutalias.ValidateAlias("MY", "MBNO", "+60123456789")
+	err = payoutalias.ValidateAlias("MY", "IFSC", "HDFC0001234")
 	assert.True(t, errors.Is(err, payoutalias.ErrUnsupportedType))
 
 	err = payoutalias.ValidateAlias("MY", "NRIC", "123")
@@ -95,4 +109,30 @@ func TestErrorsNeverContainValue(t *testing.T) {
 		require.Error(t, err)
 		assert.False(t, strings.Contains(err.Error(), secret), err.Error())
 	}
+}
+
+func TestGetInfo(t *testing.T) {
+	cases := []struct {
+		aliasType, identityType string
+		issuingCountry          bool
+	}{
+		{"MBNO", "", false},
+		{"NRIC", "nric", false},
+		{"PSPT", "passport", true},
+		{"BREG", "business_registration", false},
+		{"ARMN", "army_number", false},
+	}
+	for _, tc := range cases {
+		info, err := payoutalias.GetInfo("my", tc.aliasType)
+		require.NoError(t, err, tc.aliasType)
+		assert.Equal(t, tc.identityType, info.IdentityType, tc.aliasType)
+		assert.Equal(t, tc.issuingCountry, info.RequiresIssuingCountry, tc.aliasType)
+		assert.Equal(t, 255, info.MaxLength, tc.aliasType)
+		assert.NotEmpty(t, info.Description, tc.aliasType)
+	}
+
+	_, err := payoutalias.GetInfo("ZZ", "NRIC")
+	assert.ErrorIs(t, err, payoutalias.ErrUnsupportedCountry)
+	_, err = payoutalias.GetInfo("MY", "IFSC")
+	assert.ErrorIs(t, err, payoutalias.ErrUnsupportedType)
 }

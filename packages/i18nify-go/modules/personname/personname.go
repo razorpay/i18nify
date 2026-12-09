@@ -24,13 +24,15 @@ var (
 type Rules struct {
 	// AllowedPattern is a regular expression the whole name must match.
 	AllowedPattern string
-	// MinLength and MaxLength are inclusive, counted in characters of the name as given (no trimming).
+	// MinLength and MaxLength are inclusive, counted in characters of the checked name.
 	MinLength int
 	MaxLength int
 	// Description is a human-readable summary of the rule, suitable for an error message.
 	Description string
 	// RequireNonWhitespace rejects a name with no non-whitespace character.
 	RequireNonWhitespace bool
+	// TrimWhitespace removes leading and trailing whitespace before the length and pattern checks.
+	TrimWhitespace bool
 }
 
 type compiledRules struct {
@@ -65,6 +67,7 @@ func loadRules() (map[string]*compiledRules, error) {
 					MaxLength:            int(r.GetMaxLength()),
 					Description:          r.GetDescription(),
 					RequireNonWhitespace: r.GetRequireNonWhitespace(),
+					TrimWhitespace:       r.GetTrimWhitespace(),
 				},
 				re: re,
 			}
@@ -96,15 +99,19 @@ func GetNameRules(countryCode string) (Rules, error) {
 	return r.Rules, nil
 }
 
-// ValidateName checks a name against the country's rules. The name is checked as
-// given, with no trimming. When the country's rules set RequireNonWhitespace, a name with
-// no non-whitespace character is rejected.
+// ValidateName checks a name against the country's rules. When the rules set
+// TrimWhitespace, leading and trailing whitespace is removed first; the length
+// range is counted in characters. When the rules set RequireNonWhitespace, a
+// name with no non-whitespace character is rejected.
 // Failures wrap ErrInvalidName (or ErrUnsupportedCountry for an unknown country);
 // the error text never includes the name itself.
 func ValidateName(countryCode, name string) error {
 	r, err := lookup(countryCode)
 	if err != nil {
 		return err
+	}
+	if r.TrimWhitespace {
+		name = strings.TrimSpace(name)
 	}
 	if n := utf8.RuneCountInString(name); n < r.MinLength || n > r.MaxLength {
 		return fmt.Errorf("%w: %s", ErrInvalidName, r.Description)

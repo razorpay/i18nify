@@ -13,6 +13,7 @@ import (
 	"sort"
 	"strings"
 	"sync"
+	"unicode/utf8"
 
 	dataSource "github.com/razorpay/i18nify/i18nify-data/go/payout-alias"
 )
@@ -26,11 +27,27 @@ var (
 	ErrInvalidAlias = errors.New("payoutalias: invalid alias value")
 )
 
+// Info describes an alias type of a country beyond its value format.
+type Info struct {
+	// IdentityType is the code of the same document in the identity_types module
+	// (e.g. "nric", "passport"), or "" when the alias is not an identity document
+	// (e.g. a mobile number).
+	IdentityType string
+	// RequiresIssuingCountry is true when the scheme also needs the document's
+	// issuing country (ISO 3166-1 alpha-3) with the value, as for a passport; for
+	// every other alias type the scheme rejects an issuing country.
+	RequiresIssuingCountry bool
+	// MaxLength is the longest value accepted, in characters as given; 0 means no limit.
+	MaxLength int
+	// Description is a human-readable summary of the format.
+	Description string
+}
+
 type format struct {
 	re                *regexp.Regexp
 	ignoredCharacters string
 	trimWhitespace    bool
-	description       string
+	info              Info
 }
 
 type country struct {
@@ -64,7 +81,12 @@ func load() (map[string]*country, error) {
 					re:                re,
 					ignoredCharacters: f.GetIgnoredCharacters(),
 					trimWhitespace:    f.GetTrimWhitespace(),
-					description:       f.GetDescription(),
+					info: Info{
+						IdentityType:           f.GetIdentityType(),
+						RequiresIssuingCountry: f.GetRequiresIssuingCountry(),
+						MaxLength:              int(f.GetMaxLength()),
+						Description:            f.GetDescription(),
+					},
 				}
 				c.types = append(c.types, aliasType)
 			}
@@ -99,20 +121,46 @@ func SupportedTypes(countryCode string) ([]string, error) {
 	return append([]string(nil), c.types...), nil
 }
 
-// ValidateAlias checks an alias value against the country's format for the
-// alias type. The country code is case-insensitive; the alias type is
-// case-sensitive. Whitespace trimming and ignored characters (e.g. NRIC dashes)
-// follow the country's data. Failures wrap ErrUnsupportedCountry,
-// ErrUnsupportedType or ErrInvalidAlias; the error text never includes the
-// alias value.
-func ValidateAlias(countryCode, aliasType, value string) error {
+// GetInfo returns what the country's data says about an alias type beyond its
+// value format: the identity_types code it corresponds to, whether the scheme
+// needs an issuing country with it, and its maximum length. The country code is
+// case-insensitive; the alias type is case-sensitive. Failures wrap
+// ErrUnsupportedCountry or ErrUnsupportedType.
+func GetInfo(countryCode, aliasType string) (Info, error) {
+	f, err := lookupFormat(countryCode, aliasType)
+	if err != nil {
+		return Info{}, err
+	}
+	return f.info, nil
+}
+
+func lookupFormat(countryCode, aliasType string) (*format, error) {
 	c, err := lookup(countryCode)
 	if err != nil {
-		return err
+		return nil, err
 	}
 	f, ok := c.formats[aliasType]
 	if !ok {
-		return fmt.Errorf("%w for this country", ErrUnsupportedType)
+		return nil, fmt.Errorf("%w for this country", ErrUnsupportedType)
+	}
+	return f, nil
+}
+
+// ValidateAlias checks an alias value against the country's format for the
+// alias type. The country code is case-insensitive; the alias type is
+// case-sensitive. The maximum length applies to the value as given; whitespace
+// trimming and ignored characters (e.g. NRIC dashes) then follow the country's
+// data. An issuing country, when the alias type needs one, is not checked here
+// (see GetInfo). Failures wrap ErrUnsupportedCountry,
+// ErrUnsupportedType or ErrInvalidAlias; the error text never includes the
+// alias value.
+func ValidateAlias(countryCode, aliasType, value string) error {
+	f, err := lookupFormat(countryCode, aliasType)
+	if err != nil {
+		return err
+	}
+	if m := f.info.MaxLength; m > 0 && utf8.RuneCountInString(value) > m {
+		return fmt.Errorf("%w: %s", ErrInvalidAlias, f.info.Description)
 	}
 	if f.trimWhitespace {
 		value = strings.TrimSpace(value)
@@ -126,7 +174,7 @@ func ValidateAlias(countryCode, aliasType, value string) error {
 		}, value)
 	}
 	if !f.re.MatchString(value) {
-		return fmt.Errorf("%w: %s", ErrInvalidAlias, f.description)
+		return fmt.Errorf("%w: %s", ErrInvalidAlias, f.info.Description)
 	}
 	return nil
 }

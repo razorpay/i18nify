@@ -128,18 +128,20 @@ fmt.Println(info.Regex)    // (?:000800|[2-9]\d\d)\d{7}|1\d{7,12}
 ```
 
 ### 3a. Person Names
-- Per-country allowed characters and length range (currently MY)
+- Per-country allowed characters and length range, optionally on the trimmed name (currently MY, matching what CFA accepts for a beneficiary name)
 
 ```go
 import "github.com/razorpay/i18nify/packages/i18nify-go/modules/personname"
 
 err := personname.ValidateName("MY", "Muthu a/l Rajan") // nil
-err = personname.ValidateName("MY", "Al")               // errors.Is(err, personname.ErrInvalidName)
-rules, _ := personname.GetNameRules("MY")               // 3-60 characters
+err = personname.ValidateName("MY", "Tan, Mei Ling")    // nil
+err = personname.ValidateName("MY", " Al ")             // errors.Is(err, personname.ErrInvalidName): 2 characters once trimmed
+rules, _ := personname.GetNameRules("MY")               // 3-120 characters, trimmed
 ```
 
 ### 3b. Payout Aliases
-- Per-country formats of the aliases a payout can be sent to in place of a bank account, as the scheme accepts them for outgoing transfers (currently MY DuitNow proxies: NRIC, PSPT, BREG, ARMN). Rules for incoming payments may differ
+- Per-country formats of the aliases a payout can be sent to in place of a bank account, as the scheme accepts them for outgoing transfers (currently MY DuitNow proxies: MBNO, NRIC, PSPT, BREG, ARMN). Rules for incoming payments may differ
+- `GetInfo` gives each alias type's `identity_types` code, whether the scheme also needs the document's issuing country (PSPT), and its maximum length
 - For KYC identity document numbers, use Identity Types (section 6)
 
 ```go
@@ -147,7 +149,9 @@ import "github.com/razorpay/i18nify/packages/i18nify-go/modules/payoutalias"
 
 err := payoutalias.ValidateAlias("MY", "NRIC", "880101-01-5555") // nil (dashes and spaces are ignored, as DuitNow does)
 err = payoutalias.ValidateAlias("MY", "NRIC", "123")             // errors.Is(err, payoutalias.ErrInvalidAlias)
-types, _ := payoutalias.SupportedTypes("MY")                     // [ARMN BREG NRIC PSPT]
+err = payoutalias.ValidateAlias("MY", "MBNO", "+60 12-345 6789") // errors.Is(err, payoutalias.ErrInvalidAlias): only spaces are ignored for MBNO
+types, _ := payoutalias.SupportedTypes("MY")                     // [ARMN BREG MBNO NRIC PSPT]
+info, _ := payoutalias.GetInfo("MY", "PSPT")                      // {IdentityType: passport, RequiresIssuingCountry: true, MaxLength: 255}
 ```
 
 ### 4. Country Subdivisions

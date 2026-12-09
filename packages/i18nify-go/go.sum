@@ -17,10 +17,10 @@ github.com/razorpay/i18nify/i18nify-data/go/currency v1.0.5 h1:WdbG4qmKFqr42SOm/
 github.com/razorpay/i18nify/i18nify-data/go/currency v1.0.5/go.mod h1:hVdGzMUMfaZS0AwsHBaHENYxqYWYrfpRnYW7mJeRDB8=
 github.com/razorpay/i18nify/i18nify-data/go/identity_types v1.0.0 h1:RAzp+ehZaf3MSauTdlumk/AZ3rj1q7d3TIK4UWefdWw=
 github.com/razorpay/i18nify/i18nify-data/go/identity_types v1.0.0/go.mod h1:6xjnFZC8uHcn8lDt3uq9a5kS4747LWrgDDwhST7Hqwk=
-github.com/razorpay/i18nify/i18nify-data/go/payout-alias v0.0.0-20261209120923-af8dfeee33f2 h1:ptLWiAUFbBJTf/orYVuf1FhaVboBHdxxWzw3XlvZxbY=
-github.com/razorpay/i18nify/i18nify-data/go/payout-alias v0.0.0-20261209120923-af8dfeee33f2/go.mod h1:Ur1ra9TfBWp1OnohXdpxT+ZP6NILPFCZYOAn+4evujM=
-github.com/razorpay/i18nify/i18nify-data/go/person-name v0.0.0-20261209120923-af8dfeee33f2 h1:Ni56YdqWc8x9kbBMtffYXAozQCjuNZ1378P/6uL6B0A=
-github.com/razorpay/i18nify/i18nify-data/go/person-name v0.0.0-20261209120923-af8dfeee33f2/go.mod h1:7y8HlxFkMjgXHHcvjPd+aiPcFqkORSpxVLE4tW0znss=
+github.com/razorpay/i18nify/i18nify-data/go/payout-alias v0.0.0-20261209125103-9b954795236c h1:M4hGxkPZjlg7xdVv6UYcIYfT4aegOiCpVHI+Mz5bi0w=
+github.com/razorpay/i18nify/i18nify-data/go/payout-alias v0.0.0-20261209125103-9b954795236c/go.mod h1:Ur1ra9TfBWp1OnohXdpxT+ZP6NILPFCZYOAn+4evujM=
+github.com/razorpay/i18nify/i18nify-data/go/person-name v0.0.0-20261209125103-9b954795236c h1:NYjNvOUnAn3ADAD4pVsabaqURFIYt06z9uBa4bJr/wM=
+github.com/razorpay/i18nify/i18nify-data/go/person-name v0.0.0-20261209125103-9b954795236c/go.mod h1:7y8HlxFkMjgXHHcvjPd+aiPcFqkORSpxVLE4tW0znss=
 github.com/razorpay/i18nify/i18nify-data/go/phone-number/country-code-to-phone-number v1.0.3 h1:Ze1O/o5XFgNYpBI1S8oH/RoOic57p57999ee5uvTT2w=
 github.com/razorpay/i18nify/i18nify-data/go/phone-number/country-code-to-phone-number v1.0.3/go.mod h1:HvSOTUZOOOhGddT7h8X6ZrQ7L++aIrOfRLDIGGJqImg=
 github.com/razorpay/i18nify/i18nify-data/go/phone-number/dial-code-to-country v0.0.0-20260626102338-a3da62891c62 h1:bCOmObSZ9k+FlkQYWDr9pVddIxcm+dFDVIUyQEk4tRU=
