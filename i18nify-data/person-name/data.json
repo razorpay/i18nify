@@ -1,0 +1,12 @@
+{
+  "country_name_rules": {
+    "MY": {
+      "allowed_pattern": "^[a-zA-Z0-9][a-zA-Z0-9 @,&'._()\\/\\-–]+$",
+      "min_length": 3,
+      "max_length": 120,
+      "require_non_whitespace": true,
+      "trim_whitespace": true,
+      "description": "should be 3-120 characters, start with a letter or digit, and use only letters, digits, spaces and @ , & ' . _ ( ) / - –"
+    }
+  }
+}
