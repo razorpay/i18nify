@@ -13,11 +13,12 @@ const testBankCountry = "SG"
 // sgProductionBankCodes is the live list of bank codes enabled for Singapore
 // onboarding.
 var sgProductionBankCodes = []string{
-	"BKCH", "BKID", "CIBB", "CITI", "DBSS",
-	"GLDT", "GXSP", "HLBB", "HSBC", "ICBK",
-	"ICIC", "IDIB", "INGP", "IOBA", "MBBE",
-	"OCBC", "PCBC", "RHBB", "SBIN", "SCBL",
-	"SIEI", "SIVF", "SSPI", "TRBU", "UOVB",
+	"ANTP", "BKCH", "BKID", "CIBB", "CITI",
+	"DBSS", "GLDT", "GXSP", "HLBB", "HSBC",
+	"ICBK", "ICIC", "IDIB", "INGP", "IOBA",
+	"MBBE", "OCBC", "PCBC", "RHBB", "SBIN",
+	"SCBL", "SIEI", "SIVF", "SSPI", "TRBU",
+	"UOVB",
 }
 
 func TestGetBanksByBankCodes(t *testing.T) {
@@ -140,6 +141,7 @@ func TestGetBanksByBankCodes_KnownBankCodes(t *testing.T) {
 		"BKCH": "BANK OF CHINA LIMITED",
 		"TRBU": "TRUST BANK SINGAPORE LIMITED",
 		"GXSP": "GXS BANK PTE. LTD.",
+		"ANTP": "ANEXT BANK PTE. LTD.",
 	}
 
 	for bankCode, name := range want {
@@ -204,8 +206,8 @@ func TestGetBanksByBankCodes_SharedBankCodes(t *testing.T) {
 func TestGetBanksByBankCodes_SGProductionList(t *testing.T) {
 	got, err := GetBanksByBankCodes(testBankCountry, sgProductionBankCodes)
 	require.NoError(t, err)
-	// 25 codes, but CITI/HSBC/MBBE/OCBC/SCBL cover more than one bank each.
-	require.Len(t, got, 33)
+	// 26 codes, but CITI/HSBC/MBBE/OCBC/SCBL cover more than one bank each.
+	require.Len(t, got, 34)
 
 	seen := make(map[BankIdentity]struct{}, len(got))
 	codes := make(map[string]struct{}, len(sgProductionBankCodes))
