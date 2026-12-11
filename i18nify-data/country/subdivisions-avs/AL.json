@@ -1,0 +1,146 @@
+{
+  "country_name": "Albania",
+  "states": {
+    "10": {
+      "name": "Shkodër County"
+    },
+    "11": {
+      "name": "Tirana County"
+    },
+    "12": {
+      "name": "Vlorë County"
+    },
+    "01": {
+      "name": "Berat County"
+    },
+    "BR": {
+      "name": "Berat District"
+    },
+    "BU": {
+      "name": "Bulqizë District"
+    },
+    "DL": {
+      "name": "Delvinë District"
+    },
+    "DV": {
+      "name": "Devoll District"
+    },
+    "09": {
+      "name": "Dibër County"
+    },
+    "DI": {
+      "name": "Dibër District"
+    },
+    "02": {
+      "name": "Durrës County"
+    },
+    "DR": {
+      "name": "Durrës District"
+    },
+    "03": {
+      "name": "Elbasan County"
+    },
+    "04": {
+      "name": "Fier County"
+    },
+    "FR": {
+      "name": "Fier District"
+    },
+    "05": {
+      "name": "Gjirokastër County"
+    },
+    "GJ": {
+      "name": "Gjirokastër District"
+    },
+    "GR": {
+      "name": "Gramsh District"
+    },
+    "HA": {
+      "name": "Has District"
+    },
+    "KA": {
+      "name": "Kavajë District"
+    },
+    "ER": {
+      "name": "Kolonjë District"
+    },
+    "06": {
+      "name": "Korçë County"
+    },
+    "KO": {
+      "name": "Korçë District"
+    },
+    "KR": {
+      "name": "Krujë District"
+    },
+    "KC": {
+      "name": "Kuçovë District"
+    },
+    "07": {
+      "name": "Kukës County"
+    },
+    "KU": {
+      "name": "Kukës District"
+    },
+    "KB": {
+      "name": "Kurbin District"
+    },
+    "08": {
+      "name": "Lezhë County"
+    },
+    "LE": {
+      "name": "Lezhë District"
+    },
+    "LB": {
+      "name": "Librazhd District"
+    },
+    "LU": {
+      "name": "Lushnjë District"
+    },
+    "MM": {
+      "name": "Malësi e Madhe District"
+    },
+    "MK": {
+      "name": "Mallakastër District"
+    },
+    "MT": {
+      "name": "Mat District"
+    },
+    "MR": {
+      "name": "Mirditë District"
+    },
+    "PQ": {
+      "name": "Peqin District"
+    },
+    "PR": {
+      "name": "Përmet District"
+    },
+    "PG": {
+      "name": "Pogradec District"
+    },
+    "PU": {
+      "name": "Pukë District"
+    },
+    "SR": {
+      "name": "Sarandë District"
+    },
+    "SH": {
+      "name": "Shkodër District"
+    },
+    "SK": {
+      "name": "Skrapar District"
+    },
+    "TE": {
+      "name": "Tepelenë District"
+    },
+    "TR": {
+      "name": "Tirana District"
+    },
+    "TP": {
+      "name": "Tropojë District"
+    },
+    "VL": {
+      "name": "Vlorë District"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "country_name": "Argentina",
+  "states": {
+    "C": {
+      "name": "Autonomous City Of Buenos Aires"
+    },
+    "B": {
+      "name": "Buenos Aires Province"
+    },
+    "K": {
+      "name": "Catamarca Province"
+    },
+    "H": {
+      "name": "Chaco Province"
+    },
+    "U": {
+      "name": "Chubut Province"
+    },
+    "X": {
+      "name": "Córdoba Province"
+    },
+    "W": {
+      "name": "Corrientes"
+    },
+    "E": {
+      "name": "Entre Ríos Province"
+    },
+    "P": {
+      "name": "Formosa Province"
+    },
+    "Y": {
+      "name": "Jujuy Province"
+    },
+    "L": {
+      "name": "La Pampa"
+    },
+    "F": {
+      "name": "La Rioja Province"
+    },
+    "M": {
+      "name": "Mendoza"
+    },
+    "N": {
+      "name": "Misiones Province"
+    },
+    "Q": {
+      "name": "Neuquén Province"
+    },
+    "R": {
+      "name": "Río Negro Province"
+    },
+    "A": {
+      "name": "Salta Province"
+    },
+    "J": {
+      "name": "San Juan Province"
+    },
+    "D": {
+      "name": "San Luis Province"
+    },
+    "Z": {
+      "name": "Santa Cruz Province"
+    },
+    "S": {
+      "name": "Santa Fe Province"
+    },
+    "G": {
+      "name": "Santiago del Estero Province"
+    },
+    "V": {
+      "name": "Tierra del Fuego Province"
+    },
+    "T": {
+      "name": "Tucumán Province"
+    }
+  }
+}

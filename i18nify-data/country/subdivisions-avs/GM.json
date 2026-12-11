@@ -1,0 +1,23 @@
+{
+  "country_name": "Gambia The",
+  "states": {
+    "B": {
+      "name": "Banjul"
+    },
+    "M": {
+      "name": "Central River Division"
+    },
+    "L": {
+      "name": "Lower River Division"
+    },
+    "N": {
+      "name": "North Bank Division"
+    },
+    "U": {
+      "name": "Upper River Division"
+    },
+    "W": {
+      "name": "West Coast Division"
+    }
+  }
+}

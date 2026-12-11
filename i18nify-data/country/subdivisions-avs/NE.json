@@ -1,0 +1,26 @@
+{
+  "country_name": "Niger",
+  "states": {
+    "1": {
+      "name": "Agadez Region"
+    },
+    "2": {
+      "name": "Diffa Region"
+    },
+    "3": {
+      "name": "Dosso Region"
+    },
+    "4": {
+      "name": "Maradi Region"
+    },
+    "5": {
+      "name": "Tahoua Region"
+    },
+    "6": {
+      "name": "Tillabéri Region"
+    },
+    "7": {
+      "name": "Zinder Region"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "country_name": "Georgia",
+  "states": {
+    "29": {
+      "name": "Khelvachauri Municipality"
+    },
+    "50": {
+      "name": "Senaki Municipality"
+    },
+    "AJ": {
+      "name": "Adjara"
+    },
+    "AB": {
+      "name": "Autonomous Republic of Abkhazia"
+    },
+    "GU": {
+      "name": "Guria"
+    },
+    "IM": {
+      "name": "Imereti"
+    },
+    "KA": {
+      "name": "Kakheti"
+    },
+    "KK": {
+      "name": "Kvemo Kartli"
+    },
+    "MM": {
+      "name": "Mtskheta-Mtianeti"
+    },
+    "RL": {
+      "name": "Racha-Lechkhumi and Kvemo Svaneti"
+    },
+    "SZ": {
+      "name": "Samegrelo-Zemo Svaneti"
+    },
+    "SJ": {
+      "name": "Samtskhe-Javakheti"
+    },
+    "SK": {
+      "name": "Shida Kartli"
+    },
+    "TB": {
+      "name": "Tbilisi"
+    }
+  }
+}

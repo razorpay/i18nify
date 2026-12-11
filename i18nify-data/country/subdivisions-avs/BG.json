@@ -1,0 +1,89 @@
+{
+  "country_name": "Bulgaria",
+  "states": {
+    "10": {
+      "name": "Kyustendil Province"
+    },
+    "11": {
+      "name": "Lovech Province"
+    },
+    "12": {
+      "name": "Montana Province"
+    },
+    "13": {
+      "name": "Pazardzhik Province"
+    },
+    "14": {
+      "name": "Pernik Province"
+    },
+    "15": {
+      "name": "Pleven Province"
+    },
+    "16": {
+      "name": "Plovdiv Province"
+    },
+    "17": {
+      "name": "Razgrad Province"
+    },
+    "18": {
+      "name": "Ruse Province"
+    },
+    "19": {
+      "name": "Silistra Province"
+    },
+    "20": {
+      "name": "Sliven Province"
+    },
+    "21": {
+      "name": "Smolyan Province"
+    },
+    "22": {
+      "name": "Sofia City Province"
+    },
+    "23": {
+      "name": "Sofia Province"
+    },
+    "24": {
+      "name": "Stara Zagora Province"
+    },
+    "25": {
+      "name": "Targovishte Province"
+    },
+    "26": {
+      "name": "Haskovo Province"
+    },
+    "27": {
+      "name": "Shumen"
+    },
+    "28": {
+      "name": "Yambol Province"
+    },
+    "01": {
+      "name": "Blagoevgrad Province"
+    },
+    "02": {
+      "name": "Burgas Province"
+    },
+    "08": {
+      "name": "Dobrich Province"
+    },
+    "07": {
+      "name": "Gabrovo Province"
+    },
+    "09": {
+      "name": "Kardzhali Province"
+    },
+    "03": {
+      "name": "Varna Province"
+    },
+    "04": {
+      "name": "Veliko Tarnovo Province"
+    },
+    "05": {
+      "name": "Vidin Province"
+    },
+    "06": {
+      "name": "Vratsa Province"
+    }
+  }
+}

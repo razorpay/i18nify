@@ -1,0 +1,53 @@
+{
+  "country_name": "Chile",
+  "states": {
+    "AI": {
+      "name": "Aisén del General Carlos Ibañez del Campo"
+    },
+    "AN": {
+      "name": "Antofagasta"
+    },
+    "AP": {
+      "name": "Arica y Parinacota"
+    },
+    "AT": {
+      "name": "Atacama"
+    },
+    "BI": {
+      "name": "Biobío"
+    },
+    "CO": {
+      "name": "Coquimbo"
+    },
+    "AR": {
+      "name": "La Araucanía"
+    },
+    "LI": {
+      "name": "Libertador General Bernardo O'Higgins"
+    },
+    "LL": {
+      "name": "Los Lagos"
+    },
+    "LR": {
+      "name": "Los Ríos"
+    },
+    "MA": {
+      "name": "Magallanes y de la Antártica Chilena"
+    },
+    "ML": {
+      "name": "Maule"
+    },
+    "NB": {
+      "name": "Ñuble"
+    },
+    "RM": {
+      "name": "Región Metropolitana de Santiago"
+    },
+    "TA": {
+      "name": "Tarapacá"
+    },
+    "VS": {
+      "name": "Valparaíso"
+    }
+  }
+}

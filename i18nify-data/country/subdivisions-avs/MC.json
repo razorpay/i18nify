@@ -1,0 +1,14 @@
+{
+  "country_name": "Monaco",
+  "states": {
+    "CL": {
+      "name": "La Colle"
+    },
+    "CO": {
+      "name": "La Condamine"
+    },
+    "MG": {
+      "name": "Moneghetti"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "country_name": "Spain",
+  "states": {
+    "AN": {
+      "name": "Andalusia"
+    },
+    "AR": {
+      "name": "Aragon"
+    },
+    "AS": {
+      "name": "Asturias"
+    },
+    "AV": {
+      "name": "Ávila"
+    },
+    "PM": {
+      "name": "Balearic Islands"
+    },
+    "PV": {
+      "name": "Basque Country"
+    },
+    "BU": {
+      "name": "Burgos Province"
+    },
+    "CN": {
+      "name": "Canary Islands"
+    },
+    "CB": {
+      "name": "Cantabria"
+    },
+    "CL": {
+      "name": "Castile and León"
+    },
+    "CM": {
+      "name": "Castilla La Mancha"
+    },
+    "CT": {
+      "name": "Catalonia"
+    },
+    "CE": {
+      "name": "Ceuta"
+    },
+    "EX": {
+      "name": "Extremadura"
+    },
+    "GA": {
+      "name": "Galicia"
+    },
+    "RI": {
+      "name": "La Rioja"
+    },
+    "LE": {
+      "name": "Léon"
+    },
+    "MD": {
+      "name": "Madrid"
+    },
+    "ML": {
+      "name": "Melilla"
+    },
+    "MC": {
+      "name": "Murcia"
+    },
+    "NC": {
+      "name": "Navarra"
+    },
+    "P": {
+      "name": "Palencia Province"
+    },
+    "SA": {
+      "name": "Salamanca Province"
+    },
+    "SG": {
+      "name": "Segovia Province"
+    },
+    "SO": {
+      "name": "Soria Province"
+    },
+    "VC": {
+      "name": "Valencia"
+    },
+    "VA": {
+      "name": "Valladolid Province"
+    },
+    "ZA": {
+      "name": "Zamora Province"
+    }
+  }
+}

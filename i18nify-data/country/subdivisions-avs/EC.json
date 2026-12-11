@@ -1,0 +1,74 @@
+{
+  "country_name": "Ecuador",
+  "states": {
+    "A": {
+      "name": "Azuay Province"
+    },
+    "B": {
+      "name": "Bolívar Province"
+    },
+    "F": {
+      "name": "Cañar Province"
+    },
+    "C": {
+      "name": "Carchi Province"
+    },
+    "H": {
+      "name": "Chimborazo Province"
+    },
+    "X": {
+      "name": "Cotopaxi Province"
+    },
+    "O": {
+      "name": "El Oro Province"
+    },
+    "E": {
+      "name": "Esmeraldas"
+    },
+    "W": {
+      "name": "Galápagos Province"
+    },
+    "G": {
+      "name": "Guayas Province"
+    },
+    "I": {
+      "name": "Imbabura Province"
+    },
+    "R": {
+      "name": "Los Ríos Province"
+    },
+    "M": {
+      "name": "Manabí Province"
+    },
+    "S": {
+      "name": "Morona-Santiago Province"
+    },
+    "N": {
+      "name": "Napo Province"
+    },
+    "D": {
+      "name": "Orellana Province"
+    },
+    "Y": {
+      "name": "Pastaza Province"
+    },
+    "P": {
+      "name": "Pichincha Province"
+    },
+    "SE": {
+      "name": "Santa Elena Province"
+    },
+    "SD": {
+      "name": "Santo Domingo de los Tsáchilas Province"
+    },
+    "U": {
+      "name": "Sucumbíos Province"
+    },
+    "T": {
+      "name": "Tungurahua Province"
+    },
+    "Z": {
+      "name": "Zamora-Chinchipe Province"
+    }
+  }
+}

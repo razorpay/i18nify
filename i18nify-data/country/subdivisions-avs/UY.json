@@ -1,0 +1,62 @@
+{
+  "country_name": "Uruguay",
+  "states": {
+    "AR": {
+      "name": "Artigas Department"
+    },
+    "CA": {
+      "name": "Canelones Department"
+    },
+    "CL": {
+      "name": "Cerro Largo Department"
+    },
+    "CO": {
+      "name": "Colonia Department"
+    },
+    "DU": {
+      "name": "Durazno Department"
+    },
+    "FS": {
+      "name": "Flores Department"
+    },
+    "FD": {
+      "name": "Florida Department"
+    },
+    "LA": {
+      "name": "Lavalleja Department"
+    },
+    "MA": {
+      "name": "Maldonado Department"
+    },
+    "MO": {
+      "name": "Montevideo Department"
+    },
+    "PA": {
+      "name": "Paysandú Department"
+    },
+    "RN": {
+      "name": "Río Negro Department"
+    },
+    "RV": {
+      "name": "Rivera Department"
+    },
+    "RO": {
+      "name": "Rocha Department"
+    },
+    "SA": {
+      "name": "Salto Department"
+    },
+    "SJ": {
+      "name": "San José Department"
+    },
+    "SO": {
+      "name": "Soriano Department"
+    },
+    "TA": {
+      "name": "Tacuarembó Department"
+    },
+    "TT": {
+      "name": "Treinta y Tres Department"
+    }
+  }
+}

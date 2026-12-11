@@ -1,0 +1,131 @@
+{
+  "country_name": "Hungary",
+  "states": {
+    "BK": {
+      "name": "Bács-Kiskun County"
+    },
+    "BA": {
+      "name": "Baranya County"
+    },
+    "BE": {
+      "name": "Békés County"
+    },
+    "BC": {
+      "name": "Békéscsaba"
+    },
+    "BZ": {
+      "name": "Borsod-Abaúj-Zemplén County"
+    },
+    "BU": {
+      "name": "Budapest"
+    },
+    "CS": {
+      "name": "Csongrád County"
+    },
+    "DE": {
+      "name": "Debrecen"
+    },
+    "DU": {
+      "name": "Dunaújváros"
+    },
+    "EG": {
+      "name": "Eger"
+    },
+    "ER": {
+      "name": "Érd"
+    },
+    "FE": {
+      "name": "Fejér County"
+    },
+    "GY": {
+      "name": "Győr"
+    },
+    "GS": {
+      "name": "Győr-Moson-Sopron County"
+    },
+    "HB": {
+      "name": "Hajdú-Bihar County"
+    },
+    "HE": {
+      "name": "Heves County"
+    },
+    "HV": {
+      "name": "Hódmezővásárhely"
+    },
+    "JN": {
+      "name": "Jász-Nagykun-Szolnok County"
+    },
+    "KV": {
+      "name": "Kaposvár"
+    },
+    "KM": {
+      "name": "Kecskemét"
+    },
+    "MI": {
+      "name": "Miskolc"
+    },
+    "NK": {
+      "name": "Nagykanizsa"
+    },
+    "NO": {
+      "name": "Nógrád County"
+    },
+    "NY": {
+      "name": "Nyíregyháza"
+    },
+    "PS": {
+      "name": "Pécs"
+    },
+    "PE": {
+      "name": "Pest County"
+    },
+    "ST": {
+      "name": "Salgótarján"
+    },
+    "SO": {
+      "name": "Somogy County"
+    },
+    "SN": {
+      "name": "Sopron"
+    },
+    "SZ": {
+      "name": "Szabolcs-Szatmár-Bereg County"
+    },
+    "SD": {
+      "name": "Szeged"
+    },
+    "SF": {
+      "name": "Székesfehérvár"
+    },
+    "SS": {
+      "name": "Szekszárd"
+    },
+    "SK": {
+      "name": "Szolnok"
+    },
+    "SH": {
+      "name": "Szombathely"
+    },
+    "TB": {
+      "name": "Tatabánya"
+    },
+    "TO": {
+      "name": "Tolna County"
+    },
+    "VA": {
+      "name": "Vas County"
+    },
+    "VM": {
+      "name": "Veszprém"
+    },
+    "VE": {
+      "name": "Veszprém County"
+    },
+    "ZA": {
+      "name": "Zala County"
+    },
+    "ZE": {
+      "name": "Zalaegerszeg"
+    }
+  }
+}

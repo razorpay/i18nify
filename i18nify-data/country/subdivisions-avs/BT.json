@@ -1,0 +1,62 @@
+{
+  "country_name": "Bhutan",
+  "states": {
+    "11": {
+      "name": "Paro District"
+    },
+    "12": {
+      "name": "Chukha District"
+    },
+    "13": {
+      "name": "Haa District"
+    },
+    "14": {
+      "name": "Samtse District"
+    },
+    "15": {
+      "name": "Thimphu District"
+    },
+    "21": {
+      "name": "Tsirang District"
+    },
+    "22": {
+      "name": "Dagana District"
+    },
+    "23": {
+      "name": "Punakha District"
+    },
+    "24": {
+      "name": "Wangdue Phodrang District"
+    },
+    "31": {
+      "name": "Sarpang District"
+    },
+    "32": {
+      "name": "Trongsa District"
+    },
+    "33": {
+      "name": "Bumthang District"
+    },
+    "34": {
+      "name": "Zhemgang District"
+    },
+    "41": {
+      "name": "Trashigang District"
+    },
+    "42": {
+      "name": "Mongar District"
+    },
+    "43": {
+      "name": "Pemagatshel District"
+    },
+    "44": {
+      "name": "Lhuntse District"
+    },
+    "45": {
+      "name": "Samdrup Jongkhar District"
+    },
+    "GA": {
+      "name": "Gasa District"
+    }
+  }
+}

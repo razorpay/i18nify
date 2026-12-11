@@ -1,0 +1,56 @@
+{
+  "country_name": "Mauritius",
+  "states": {
+    "AG": {
+      "name": "Agaléga"
+    },
+    "BR": {
+      "name": "Beau Bassin-Rose Hill"
+    },
+    "CC": {
+      "name": "Cargados Carajos"
+    },
+    "CU": {
+      "name": "Curepipe"
+    },
+    "FL": {
+      "name": "Flacq District"
+    },
+    "GP": {
+      "name": "Grand Port District"
+    },
+    "MO": {
+      "name": "Moka District"
+    },
+    "PA": {
+      "name": "Pamplemousses District"
+    },
+    "PW": {
+      "name": "Plaines Wilhems District"
+    },
+    "PU": {
+      "name": "Port Louis"
+    },
+    "PL": {
+      "name": "Port Louis District"
+    },
+    "QB": {
+      "name": "Quatre Bornes"
+    },
+    "RR": {
+      "name": "Rivière du Rempart District"
+    },
+    "BL": {
+      "name": "Rivière Noire District"
+    },
+    "RO": {
+      "name": "Rodrigues"
+    },
+    "SA": {
+      "name": "Savanne District"
+    },
+    "VP": {
+      "name": "Vacoas-Phoenix"
+    }
+  }
+}

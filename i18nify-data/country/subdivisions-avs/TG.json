@@ -1,0 +1,20 @@
+{
+  "country_name": "Togo",
+  "states": {
+    "C": {
+      "name": "Centrale Region"
+    },
+    "K": {
+      "name": "Kara Region"
+    },
+    "M": {
+      "name": "Maritime"
+    },
+    "P": {
+      "name": "Plateaux Region"
+    },
+    "S": {
+      "name": "Savanes Region"
+    }
+  }
+}

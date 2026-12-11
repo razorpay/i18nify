@@ -1,0 +1,41 @@
+{
+  "country_name": "Jordan",
+  "states": {
+    "AJ": {
+      "name": "Ajloun Governorate"
+    },
+    "AM": {
+      "name": "Amman Governorate"
+    },
+    "AQ": {
+      "name": "Aqaba Governorate"
+    },
+    "BA": {
+      "name": "Balqa Governorate"
+    },
+    "IR": {
+      "name": "Irbid Governorate"
+    },
+    "JA": {
+      "name": "Jerash Governorate"
+    },
+    "KA": {
+      "name": "Karak Governorate"
+    },
+    "MN": {
+      "name": "Ma'an Governorate"
+    },
+    "MD": {
+      "name": "Madaba Governorate"
+    },
+    "MA": {
+      "name": "Mafraq Governorate"
+    },
+    "AT": {
+      "name": "Tafilah Governorate"
+    },
+    "AZ": {
+      "name": "Zarqa Governorate"
+    }
+  }
+}

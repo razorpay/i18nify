@@ -1,0 +1,23 @@
+{
+  "country_name": "Saint Vincent And The Grenadines",
+  "states": {
+    "01": {
+      "name": "Charlotte Parish"
+    },
+    "06": {
+      "name": "Grenadines Parish"
+    },
+    "02": {
+      "name": "Saint Andrew Parish"
+    },
+    "03": {
+      "name": "Saint David Parish"
+    },
+    "04": {
+      "name": "Saint George Parish"
+    },
+    "05": {
+      "name": "Saint Patrick Parish"
+    }
+  }
+}

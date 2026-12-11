@@ -1,0 +1,17 @@
+{
+  "country_name": "Sierra Leone",
+  "states": {
+    "E": {
+      "name": "Eastern Province"
+    },
+    "N": {
+      "name": "Northern Province"
+    },
+    "S": {
+      "name": "Southern Province"
+    },
+    "W": {
+      "name": "Western Area"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "country_name": "Mongolia",
+  "states": {
+    "073": {
+      "name": "Arkhangai Province"
+    },
+    "071": {
+      "name": "Bayan-Ölgii Province"
+    },
+    "069": {
+      "name": "Bayankhongor Province"
+    },
+    "067": {
+      "name": "Bulgan Province"
+    },
+    "037": {
+      "name": "Darkhan-Uul Province"
+    },
+    "061": {
+      "name": "Dornod Province"
+    },
+    "063": {
+      "name": "Dornogovi Province"
+    },
+    "059": {
+      "name": "Dundgovi Province"
+    },
+    "065": {
+      "name": "Govi-Altai Province"
+    },
+    "064": {
+      "name": "Govisümber Province"
+    },
+    "039": {
+      "name": "Khentii Province"
+    },
+    "043": {
+      "name": "Khovd Province"
+    },
+    "041": {
+      "name": "Khövsgöl Province"
+    },
+    "053": {
+      "name": "Ömnögovi Province"
+    },
+    "035": {
+      "name": "Orkhon Province"
+    },
+    "055": {
+      "name": "Övörkhangai Province"
+    },
+    "049": {
+      "name": "Selenge Province"
+    },
+    "051": {
+      "name": "Sükhbaatar Province"
+    },
+    "047": {
+      "name": "Töv Province"
+    },
+    "046": {
+      "name": "Uvs Province"
+    },
+    "057": {
+      "name": "Zavkhan Province"
+    }
+  }
+}

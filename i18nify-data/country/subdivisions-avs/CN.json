@@ -1,0 +1,107 @@
+{
+  "country_name": "China",
+  "states": {
+    "AH": {
+      "name": "Anhui"
+    },
+    "BJ": {
+      "name": "Beijing"
+    },
+    "CQ": {
+      "name": "Chongqing"
+    },
+    "FJ": {
+      "name": "Fujian"
+    },
+    "GS": {
+      "name": "Gansu"
+    },
+    "GD": {
+      "name": "Guangdong"
+    },
+    "GX": {
+      "name": "Guangxi Zhuang"
+    },
+    "GZ": {
+      "name": "Guizhou"
+    },
+    "HI": {
+      "name": "Hainan"
+    },
+    "HE": {
+      "name": "Hebei"
+    },
+    "HL": {
+      "name": "Heilongjiang"
+    },
+    "HA": {
+      "name": "Henan"
+    },
+    "HK": {
+      "name": "Hong Kong SAR"
+    },
+    "HB": {
+      "name": "Hubei"
+    },
+    "HN": {
+      "name": "Hunan"
+    },
+    "NM": {
+      "name": "Inner Mongolia"
+    },
+    "JS": {
+      "name": "Jiangsu"
+    },
+    "JX": {
+      "name": "Jiangxi"
+    },
+    "JL": {
+      "name": "Jilin"
+    },
+    "LN": {
+      "name": "Liaoning"
+    },
+    "MO": {
+      "name": "Macau SAR"
+    },
+    "NX": {
+      "name": "Ningxia Huizu"
+    },
+    "QH": {
+      "name": "Qinghai"
+    },
+    "SN": {
+      "name": "Shaanxi"
+    },
+    "SD": {
+      "name": "Shandong"
+    },
+    "SH": {
+      "name": "Shanghai"
+    },
+    "SX": {
+      "name": "Shanxi"
+    },
+    "SC": {
+      "name": "Sichuan"
+    },
+    "TW": {
+      "name": "Taiwan"
+    },
+    "TJ": {
+      "name": "Tianjin"
+    },
+    "XJ": {
+      "name": "Xinjiang"
+    },
+    "XZ": {
+      "name": "Xizang"
+    },
+    "YN": {
+      "name": "Yunnan"
+    },
+    "ZJ": {
+      "name": "Zhejiang"
+    }
+  }
+}

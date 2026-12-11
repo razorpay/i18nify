@@ -1,0 +1,53 @@
+{
+  "country_name": "Trinidad And Tobago",
+  "states": {
+    "ARI": {
+      "name": "Arima"
+    },
+    "CHA": {
+      "name": "Chaguanas"
+    },
+    "CTT": {
+      "name": "Couva-Tabaquite-Talparo Regional Corporation"
+    },
+    "DMN": {
+      "name": "Diego Martin Regional Corporation"
+    },
+    "ETO": {
+      "name": "Eastern Tobago"
+    },
+    "PED": {
+      "name": "Penal-Debe Regional Corporation"
+    },
+    "PTF": {
+      "name": "Point Fortin"
+    },
+    "POS": {
+      "name": "Port of Spain"
+    },
+    "PRT": {
+      "name": "Princes Town Regional Corporation"
+    },
+    "MRC": {
+      "name": "Rio Claro-Mayaro Regional Corporation"
+    },
+    "SFO": {
+      "name": "San Fernando"
+    },
+    "SJL": {
+      "name": "San Juan-Laventille Regional Corporation"
+    },
+    "SGE": {
+      "name": "Sangre Grande Regional Corporation"
+    },
+    "SIP": {
+      "name": "Siparia Regional Corporation"
+    },
+    "TUP": {
+      "name": "Tunapuna-Piarco Regional Corporation"
+    },
+    "WTO": {
+      "name": "Western Tobago"
+    }
+  }
+}

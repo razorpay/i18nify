@@ -1,0 +1,296 @@
+{
+  "country_name": "Philippines",
+  "states": {
+    "10": {
+      "name": "Northern Mindanao"
+    },
+    "11": {
+      "name": "Davao Region"
+    },
+    "12": {
+      "name": "Soccsksargen"
+    },
+    "13": {
+      "name": "Caraga"
+    },
+    "14": {
+      "name": "Autonomous Region in Muslim Mindanao"
+    },
+    "15": {
+      "name": "Cordillera Administrative Region"
+    },
+    "40": {
+      "name": "Calabarzon"
+    },
+    "41": {
+      "name": "Mimaropa"
+    },
+    "ABR": {
+      "name": "Abra"
+    },
+    "AGN": {
+      "name": "Agusan del Norte"
+    },
+    "AGS": {
+      "name": "Agusan del Sur"
+    },
+    "AKL": {
+      "name": "Aklan"
+    },
+    "ALB": {
+      "name": "Albay"
+    },
+    "ANT": {
+      "name": "Antique"
+    },
+    "APA": {
+      "name": "Apayao"
+    },
+    "AUR": {
+      "name": "Aurora"
+    },
+    "BAS": {
+      "name": "Basilan"
+    },
+    "BAN": {
+      "name": "Bataan"
+    },
+    "BTN": {
+      "name": "Batanes"
+    },
+    "BTG": {
+      "name": "Batangas"
+    },
+    "BEN": {
+      "name": "Benguet"
+    },
+    "05": {
+      "name": "Bicol Region"
+    },
+    "BIL": {
+      "name": "Biliran"
+    },
+    "BOH": {
+      "name": "Bohol"
+    },
+    "BUK": {
+      "name": "Bukidnon"
+    },
+    "BUL": {
+      "name": "Bulacan"
+    },
+    "CAG": {
+      "name": "Cagayan"
+    },
+    "02": {
+      "name": "Cagayan Valley"
+    },
+    "CAN": {
+      "name": "Camarines Norte"
+    },
+    "CAS": {
+      "name": "Camarines Sur"
+    },
+    "CAM": {
+      "name": "Camiguin"
+    },
+    "CAP": {
+      "name": "Capiz"
+    },
+    "CAT": {
+      "name": "Catanduanes"
+    },
+    "CAV": {
+      "name": "Cavite"
+    },
+    "CEB": {
+      "name": "Cebu"
+    },
+    "03": {
+      "name": "Central Luzon"
+    },
+    "07": {
+      "name": "Central Visayas"
+    },
+    "COM": {
+      "name": "Compostela Valley"
+    },
+    "NCO": {
+      "name": "Cotabato"
+    },
+    "DAV": {
+      "name": "Davao del Norte"
+    },
+    "DAS": {
+      "name": "Davao del Sur"
+    },
+    "DVO": {
+      "name": "Davao Occidental"
+    },
+    "DAO": {
+      "name": "Davao Oriental"
+    },
+    "DIN": {
+      "name": "Dinagat Islands"
+    },
+    "EAS": {
+      "name": "Eastern Samar"
+    },
+    "08": {
+      "name": "Eastern Visayas"
+    },
+    "GUI": {
+      "name": "Guimaras"
+    },
+    "IFU": {
+      "name": "Ifugao"
+    },
+    "ILN": {
+      "name": "Ilocos Norte"
+    },
+    "01": {
+      "name": "Ilocos Region"
+    },
+    "ILS": {
+      "name": "Ilocos Sur"
+    },
+    "ILI": {
+      "name": "Iloilo"
+    },
+    "ISA": {
+      "name": "Isabela"
+    },
+    "KAL": {
+      "name": "Kalinga"
+    },
+    "LUN": {
+      "name": "La Union"
+    },
+    "LAG": {
+      "name": "Laguna"
+    },
+    "LAN": {
+      "name": "Lanao del Norte"
+    },
+    "LAS": {
+      "name": "Lanao del Sur"
+    },
+    "LEY": {
+      "name": "Leyte"
+    },
+    "MAG": {
+      "name": "Maguindanao"
+    },
+    "MAD": {
+      "name": "Marinduque"
+    },
+    "MAS": {
+      "name": "Masbate"
+    },
+    "NCR": {
+      "name": "Metro Manila"
+    },
+    "MSC": {
+      "name": "Misamis Occidental"
+    },
+    "MSR": {
+      "name": "Misamis Oriental"
+    },
+    "MOU": {
+      "name": "Mountain Province"
+    },
+    "NEC": {
+      "name": "Negros Occidental"
+    },
+    "NER": {
+      "name": "Negros Oriental"
+    },
+    "NSA": {
+      "name": "Northern Samar"
+    },
+    "NUE": {
+      "name": "Nueva Ecija"
+    },
+    "NUV": {
+      "name": "Nueva Vizcaya"
+    },
+    "MDC": {
+      "name": "Occidental Mindoro"
+    },
+    "MDR": {
+      "name": "Oriental Mindoro"
+    },
+    "PLW": {
+      "name": "Palawan"
+    },
+    "PAM": {
+      "name": "Pampanga"
+    },
+    "PAN": {
+      "name": "Pangasinan"
+    },
+    "QUE": {
+      "name": "Quezon"
+    },
+    "QUI": {
+      "name": "Quirino"
+    },
+    "RIZ": {
+      "name": "Rizal"
+    },
+    "ROM": {
+      "name": "Romblon"
+    },
+    "SAR": {
+      "name": "Sarangani"
+    },
+    "SIG": {
+      "name": "Siquijor"
+    },
+    "SOR": {
+      "name": "Sorsogon"
+    },
+    "SCO": {
+      "name": "South Cotabato"
+    },
+    "SLE": {
+      "name": "Southern Leyte"
+    },
+    "SUK": {
+      "name": "Sultan Kudarat"
+    },
+    "SLU": {
+      "name": "Sulu"
+    },
+    "SUN": {
+      "name": "Surigao del Norte"
+    },
+    "SUR": {
+      "name": "Surigao del Sur"
+    },
+    "TAR": {
+      "name": "Tarlac"
+    },
+    "TAW": {
+      "name": "Tawi-Tawi"
+    },
+    "06": {
+      "name": "Western Visayas"
+    },
+    "ZMB": {
+      "name": "Zambales"
+    },
+    "ZAN": {
+      "name": "Zamboanga del Norte"
+    },
+    "ZAS": {
+      "name": "Zamboanga del Sur"
+    },
+    "09": {
+      "name": "Zamboanga Peninsula"
+    },
+    "ZSI": {
+      "name": "Zamboanga Sibugay"
+    }
+  }
+}

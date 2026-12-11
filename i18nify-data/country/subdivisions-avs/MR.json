@@ -1,0 +1,50 @@
+{
+  "country_name": "Mauritania",
+  "states": {
+    "10": {
+      "name": "Guidimaka Region"
+    },
+    "11": {
+      "name": "Tiris Zemmour Region"
+    },
+    "12": {
+      "name": "Inchiri Region"
+    },
+    "13": {
+      "name": "Nouakchott-Ouest Region"
+    },
+    "14": {
+      "name": "Nouakchott-Nord Region"
+    },
+    "15": {
+      "name": "Nouakchott-Sud Region"
+    },
+    "07": {
+      "name": "Adrar Region"
+    },
+    "03": {
+      "name": "Assaba Region"
+    },
+    "05": {
+      "name": "Brakna Region"
+    },
+    "08": {
+      "name": "Dakhlet Nouadhibou"
+    },
+    "04": {
+      "name": "Gorgol Region"
+    },
+    "01": {
+      "name": "Hodh Ech Chargui Region"
+    },
+    "02": {
+      "name": "Hodh El Gharbi Region"
+    },
+    "09": {
+      "name": "Tagant Region"
+    },
+    "06": {
+      "name": "Trarza Region"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "country_name": "Syria",
+  "states": {
+    "HA": {
+      "name": "Al-Hasakah Governorate"
+    },
+    "RA": {
+      "name": "Al-Raqqah Governorate"
+    },
+    "HL": {
+      "name": "Aleppo Governorate"
+    },
+    "SU": {
+      "name": "As-Suwayda Governorate"
+    },
+    "DI": {
+      "name": "Damascus Governorate"
+    },
+    "DR": {
+      "name": "Daraa Governorate"
+    },
+    "DY": {
+      "name": "Deir ez-Zor Governorate"
+    },
+    "HM": {
+      "name": "Hama Governorate"
+    },
+    "HI": {
+      "name": "Homs Governorate"
+    },
+    "ID": {
+      "name": "Idlib Governorate"
+    },
+    "LA": {
+      "name": "Latakia Governorate"
+    },
+    "QU": {
+      "name": "Quneitra Governorate"
+    },
+    "RD": {
+      "name": "Rif Dimashq Governorate"
+    },
+    "TA": {
+      "name": "Tartus Governorate"
+    }
+  }
+}

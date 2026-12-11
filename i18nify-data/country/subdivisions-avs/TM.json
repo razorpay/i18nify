@@ -1,0 +1,23 @@
+{
+  "country_name": "Turkmenistan",
+  "states": {
+    "A": {
+      "name": "Ahal Region"
+    },
+    "S": {
+      "name": "Ashgabat"
+    },
+    "B": {
+      "name": "Balkan Region"
+    },
+    "D": {
+      "name": "Daşoguz Region"
+    },
+    "L": {
+      "name": "Lebap Region"
+    },
+    "M": {
+      "name": "Mary Region"
+    }
+  }
+}

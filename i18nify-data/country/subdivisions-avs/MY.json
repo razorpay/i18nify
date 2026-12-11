@@ -1,0 +1,53 @@
+{
+  "country_name": "Malaysia",
+  "states": {
+    "1": {
+      "name": "Johor"
+    },
+    "2": {
+      "name": "Kedah"
+    },
+    "3": {
+      "name": "Kelantan"
+    },
+    "4": {
+      "name": "Kuala Lumpur"
+    },
+    "5": {
+      "name": "Labuan"
+    },
+    "6": {
+      "name": "Malacca"
+    },
+    "7": {
+      "name": "Negeri Sembilan"
+    },
+    "8": {
+      "name": "Pahang"
+    },
+    "9": {
+      "name": "Putrajaya"
+    },
+    "10": {
+      "name": "Perlis"
+    },
+    "11": {
+      "name": "Penang"
+    },
+    "12": {
+      "name": "Perak"
+    },
+    "13": {
+      "name": "Sabah"
+    },
+    "14": {
+      "name": "Selangor"
+    },
+    "15": {
+      "name": "Sarawak"
+    },
+    "16": {
+      "name": "Terengganu"
+    }
+  }
+}

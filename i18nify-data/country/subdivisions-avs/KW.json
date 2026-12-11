@@ -1,0 +1,23 @@
+{
+  "country_name": "Kuwait",
+  "states": {
+    "AH": {
+      "name": "Al Ahmadi"
+    },
+    "FA": {
+      "name": "Al Farwaniyah"
+    },
+    "JA": {
+      "name": "Al Jahra"
+    },
+    "KU": {
+      "name": "Capital Governorate"
+    },
+    "HA": {
+      "name": "Hawalli"
+    },
+    "MU": {
+      "name": "Mubarak Al-Kabeer"
+    }
+  }
+}

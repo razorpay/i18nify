@@ -1,0 +1,47 @@
+{
+  "country_name": "Uzbekistan",
+  "states": {
+    "AN": {
+      "name": "Andijan Region"
+    },
+    "BU": {
+      "name": "Bukhara Region"
+    },
+    "FA": {
+      "name": "Fergana Region"
+    },
+    "JI": {
+      "name": "Jizzakh Region"
+    },
+    "QR": {
+      "name": "Karakalpakstan"
+    },
+    "NG": {
+      "name": "Namangan Region"
+    },
+    "NW": {
+      "name": "Navoiy Region"
+    },
+    "QA": {
+      "name": "Qashqadaryo Region"
+    },
+    "SA": {
+      "name": "Samarqand Region"
+    },
+    "SI": {
+      "name": "Sirdaryo Region"
+    },
+    "SU": {
+      "name": "Surxondaryo Region"
+    },
+    "TK": {
+      "name": "Tashkent"
+    },
+    "TO": {
+      "name": "Tashkent Region"
+    },
+    "XO": {
+      "name": "Xorazm Region"
+    }
+  }
+}

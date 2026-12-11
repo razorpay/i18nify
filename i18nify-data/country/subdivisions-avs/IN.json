@@ -1,0 +1,116 @@
+{
+  "country_name": "India",
+  "states": {
+    "AP": {
+      "name": "Andhra Pradesh"
+    },
+    "BR": {
+      "name": "Bihar"
+    },
+    "TS": {
+      "name": "Telangana"
+    },
+    "RJ": {
+      "name": "Rajasthan"
+    },
+    "PB": {
+      "name": "Punjab"
+    },
+    "AS": {
+      "name": "Assam"
+    },
+    "UP": {
+      "name": "Uttar Pradesh"
+    },
+    "KA": {
+      "name": "Karnataka"
+    },
+    "MP": {
+      "name": "Madhya Pradesh"
+    },
+    "JH": {
+      "name": "Jharkhand"
+    },
+    "OR": {
+      "name": "Odisha"
+    },
+    "MH": {
+      "name": "Maharashtra"
+    },
+    "GJ": {
+      "name": "Gujarat"
+    },
+    "CG": {
+      "name": "Chhattisgarh"
+    },
+    "TN": {
+      "name": "Tamil Nadu"
+    },
+    "WB": {
+      "name": "West Bengal"
+    },
+    "HP": {
+      "name": "Himachal Pradesh"
+    },
+    "HR": {
+      "name": "Haryana"
+    },
+    "KL": {
+      "name": "Kerala"
+    },
+    "DL": {
+      "name": "Delhi"
+    },
+    "JK": {
+      "name": "Jammu & Kashmir"
+    },
+    "ML": {
+      "name": "Meghalaya"
+    },
+    "MN": {
+      "name": "Manipur"
+    },
+    "DN": {
+      "name": "Dadra & Nagar Haveli"
+    },
+    "DD": {
+      "name": "Daman & Diu"
+    },
+    "MZ": {
+      "name": "Mizoram"
+    },
+    "LA": {
+      "name": "Ladakh"
+    },
+    "NL": {
+      "name": "Nagaland"
+    },
+    "TR": {
+      "name": "Tripura"
+    },
+    "AR": {
+      "name": "Arunachal Pradesh"
+    },
+    "LD": {
+      "name": "Lakshadweep"
+    },
+    "PY": {
+      "name": "Puducherry"
+    },
+    "CH": {
+      "name": "Chandigarh"
+    },
+    "GA": {
+      "name": "Goa"
+    },
+    "UK": {
+      "name": "Uttarakhand"
+    },
+    "SK": {
+      "name": "Sikkim"
+    },
+    "AN": {
+      "name": "Andaman & Nicobar Islands"
+    }
+  }
+}

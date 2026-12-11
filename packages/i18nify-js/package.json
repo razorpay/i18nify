@@ -117,6 +117,7 @@
     "prepare": "yarn build",
     "test:browser": "npx playwright test",
     "generate:jsonSubsets": "ts-node -r tsconfig-paths/register ./scripts/jsonSubsets/index.ts",
+    "check:generated": "yarn generate:jsonSubsets && test -z \"$(git status --porcelain -- ../../i18nify-data/country/subdivisions-avs ../../i18nify-data/country/metadata-avs.json)\"",
     "prebuild": "yarn generate:jsonSubsets"
   },
   "devDependencies": {

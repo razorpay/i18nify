@@ -1,0 +1,17 @@
+{
+  "country_name": "Micronesia",
+  "states": {
+    "TRK": {
+      "name": "Chuuk State"
+    },
+    "KSA": {
+      "name": "Kosrae State"
+    },
+    "PNI": {
+      "name": "Pohnpei State"
+    },
+    "YAP": {
+      "name": "Yap State"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "country_name": "Pakistan",
+  "states": {
+    "JK": {
+      "name": "Azad Kashmir"
+    },
+    "BA": {
+      "name": "Balochistan"
+    },
+    "TA": {
+      "name": "Federally Administered Tribal Areas"
+    },
+    "GB": {
+      "name": "Gilgit-Baltistan"
+    },
+    "IS": {
+      "name": "Islamabad Capital Territory"
+    },
+    "KP": {
+      "name": "Khyber Pakhtunkhwa"
+    },
+    "PB": {
+      "name": "Punjab"
+    },
+    "SD": {
+      "name": "Sindh"
+    }
+  }
+}

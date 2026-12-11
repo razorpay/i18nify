@@ -1,0 +1,80 @@
+{
+  "country_name": "Venezuela",
+  "states": {
+    "Z": {
+      "name": "Amazonas"
+    },
+    "B": {
+      "name": "Anzoátegui"
+    },
+    "C": {
+      "name": "Apure"
+    },
+    "D": {
+      "name": "Aragua"
+    },
+    "E": {
+      "name": "Barinas"
+    },
+    "F": {
+      "name": "Bolívar"
+    },
+    "A": {
+      "name": "Capital District"
+    },
+    "G": {
+      "name": "Carabobo"
+    },
+    "H": {
+      "name": "Cojedes"
+    },
+    "Y": {
+      "name": "Delta Amacuro"
+    },
+    "I": {
+      "name": "Falcón"
+    },
+    "W": {
+      "name": "Federal Dependencies of Venezuela"
+    },
+    "J": {
+      "name": "Guárico"
+    },
+    "K": {
+      "name": "Lara"
+    },
+    "L": {
+      "name": "Mérida"
+    },
+    "M": {
+      "name": "Miranda"
+    },
+    "N": {
+      "name": "Monagas"
+    },
+    "O": {
+      "name": "Nueva Esparta"
+    },
+    "P": {
+      "name": "Portuguesa"
+    },
+    "R": {
+      "name": "Sucre"
+    },
+    "S": {
+      "name": "Táchira"
+    },
+    "T": {
+      "name": "Trujillo"
+    },
+    "X": {
+      "name": "Vargas"
+    },
+    "U": {
+      "name": "Yaracuy"
+    },
+    "V": {
+      "name": "Zulia"
+    }
+  }
+}

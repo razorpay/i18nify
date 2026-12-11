@@ -1,0 +1,104 @@
+{
+  "country_name": "Afghanistan",
+  "states": {
+    "BDS": {
+      "name": "Badakhshan"
+    },
+    "BDG": {
+      "name": "Badghis"
+    },
+    "BGL": {
+      "name": "Baghlan"
+    },
+    "BAL": {
+      "name": "Balkh"
+    },
+    "BAM": {
+      "name": "Bamyan"
+    },
+    "DAY": {
+      "name": "Daykundi"
+    },
+    "FRA": {
+      "name": "Farah"
+    },
+    "FYB": {
+      "name": "Faryab"
+    },
+    "GHA": {
+      "name": "Ghazni"
+    },
+    "GHO": {
+      "name": "Ghōr"
+    },
+    "HEL": {
+      "name": "Helmand"
+    },
+    "HER": {
+      "name": "Herat"
+    },
+    "JOW": {
+      "name": "Jowzjan"
+    },
+    "KAB": {
+      "name": "Kabul"
+    },
+    "KAN": {
+      "name": "Kandahar"
+    },
+    "KAP": {
+      "name": "Kapisa"
+    },
+    "KHO": {
+      "name": "Khost"
+    },
+    "KNR": {
+      "name": "Kunar"
+    },
+    "KDZ": {
+      "name": "Kunduz Province"
+    },
+    "LAG": {
+      "name": "Laghman"
+    },
+    "LOG": {
+      "name": "Logar"
+    },
+    "NAN": {
+      "name": "Nangarhar"
+    },
+    "NIM": {
+      "name": "Nimruz"
+    },
+    "NUR": {
+      "name": "Nuristan"
+    },
+    "PIA": {
+      "name": "Paktia"
+    },
+    "PKA": {
+      "name": "Paktika"
+    },
+    "PAN": {
+      "name": "Panjshir"
+    },
+    "PAR": {
+      "name": "Parwan"
+    },
+    "SAM": {
+      "name": "Samangan"
+    },
+    "SAR": {
+      "name": "Sar-e Pol"
+    },
+    "TAK": {
+      "name": "Takhar"
+    },
+    "URU": {
+      "name": "Urozgan"
+    },
+    "ZAB": {
+      "name": "Zabul"
+    }
+  }
+}

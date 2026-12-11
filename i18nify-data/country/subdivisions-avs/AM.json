@@ -1,0 +1,38 @@
+{
+  "country_name": "Armenia",
+  "states": {
+    "AG": {
+      "name": "Aragatsotn Region"
+    },
+    "AR": {
+      "name": "Ararat Province"
+    },
+    "AV": {
+      "name": "Armavir Region"
+    },
+    "GR": {
+      "name": "Gegharkunik Province"
+    },
+    "KT": {
+      "name": "Kotayk Region"
+    },
+    "LO": {
+      "name": "Lori Region"
+    },
+    "SH": {
+      "name": "Shirak Region"
+    },
+    "SU": {
+      "name": "Syunik Province"
+    },
+    "TV": {
+      "name": "Tavush Region"
+    },
+    "VD": {
+      "name": "Vayots Dzor Region"
+    },
+    "ER": {
+      "name": "Yerevan"
+    }
+  }
+}

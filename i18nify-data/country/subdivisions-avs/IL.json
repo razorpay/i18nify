@@ -1,0 +1,23 @@
+{
+  "country_name": "Israel",
+  "states": {
+    "M": {
+      "name": "Central District"
+    },
+    "HA": {
+      "name": "Haifa District"
+    },
+    "JM": {
+      "name": "Jerusalem District"
+    },
+    "Z": {
+      "name": "Northern District"
+    },
+    "D": {
+      "name": "Southern District"
+    },
+    "TA": {
+      "name": "Tel Aviv District"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "country_name": "Cape Verde",
+  "states": {
+    "B": {
+      "name": "Barlavento Islands"
+    },
+    "BV": {
+      "name": "Boa Vista"
+    },
+    "BR": {
+      "name": "Brava"
+    },
+    "MA": {
+      "name": "Maio Municipality"
+    },
+    "MO": {
+      "name": "Mosteiros"
+    },
+    "PA": {
+      "name": "Paul"
+    },
+    "PN": {
+      "name": "Porto Novo"
+    },
+    "PR": {
+      "name": "Praia"
+    },
+    "RB": {
+      "name": "Ribeira Brava Municipality"
+    },
+    "RG": {
+      "name": "Ribeira Grande"
+    },
+    "RS": {
+      "name": "Ribeira Grande de Santiago"
+    },
+    "SL": {
+      "name": "Sal"
+    },
+    "CA": {
+      "name": "Santa Catarina"
+    },
+    "CF": {
+      "name": "Santa Catarina do Fogo"
+    },
+    "CR": {
+      "name": "Santa Cruz"
+    },
+    "SD": {
+      "name": "São Domingos"
+    },
+    "SF": {
+      "name": "São Filipe"
+    },
+    "SO": {
+      "name": "São Lourenço dos Órgãos"
+    },
+    "SM": {
+      "name": "São Miguel"
+    },
+    "SV": {
+      "name": "São Vicente"
+    },
+    "S": {
+      "name": "Sotavento Islands"
+    },
+    "TA": {
+      "name": "Tarrafal"
+    },
+    "TS": {
+      "name": "Tarrafal de São Nicolau"
+    }
+  }
+}

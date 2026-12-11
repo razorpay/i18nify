@@ -1,0 +1,62 @@
+{
+  "country_name": "Nepal",
+  "states": {
+    "1": {
+      "name": "Central Region"
+    },
+    "2": {
+      "name": "Mid-Western Region"
+    },
+    "3": {
+      "name": "Western Region"
+    },
+    "4": {
+      "name": "Eastern Development Region"
+    },
+    "5": {
+      "name": "Far-Western Development Region"
+    },
+    "BA": {
+      "name": "Bagmati Zone"
+    },
+    "BH": {
+      "name": "Bheri Zone"
+    },
+    "DH": {
+      "name": "Dhaulagiri Zone"
+    },
+    "GA": {
+      "name": "Gandaki Zone"
+    },
+    "JA": {
+      "name": "Janakpur Zone"
+    },
+    "KA": {
+      "name": "Karnali Zone"
+    },
+    "KO": {
+      "name": "Kosi Zone"
+    },
+    "LU": {
+      "name": "Lumbini Zone"
+    },
+    "MA": {
+      "name": "Mahakali Zone"
+    },
+    "ME": {
+      "name": "Mechi Zone"
+    },
+    "NA": {
+      "name": "Narayani Zone"
+    },
+    "RA": {
+      "name": "Rapti Zone"
+    },
+    "SA": {
+      "name": "Sagarmatha Zone"
+    },
+    "SE": {
+      "name": "Seti Zone"
+    }
+  }
+}

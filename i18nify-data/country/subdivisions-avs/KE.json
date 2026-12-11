@@ -1,0 +1,167 @@
+{
+  "country_name": "Kenya",
+  "states": {
+    "10": {
+      "name": "Kajiado County"
+    },
+    "11": {
+      "name": "Kakamega County"
+    },
+    "12": {
+      "name": "Kericho County"
+    },
+    "13": {
+      "name": "Kiambu County"
+    },
+    "14": {
+      "name": "Kilifi County"
+    },
+    "15": {
+      "name": "Kirinyaga County"
+    },
+    "16": {
+      "name": "Kisii County"
+    },
+    "17": {
+      "name": "Kisumu County"
+    },
+    "18": {
+      "name": "Kitui County"
+    },
+    "19": {
+      "name": "Kwale County"
+    },
+    "20": {
+      "name": "Laikipia County"
+    },
+    "21": {
+      "name": "Lamu County"
+    },
+    "22": {
+      "name": "Machakos County"
+    },
+    "23": {
+      "name": "Makueni County"
+    },
+    "24": {
+      "name": "Mandera County"
+    },
+    "25": {
+      "name": "Marsabit County"
+    },
+    "26": {
+      "name": "Meru County"
+    },
+    "27": {
+      "name": "Migori County"
+    },
+    "28": {
+      "name": "Mombasa County"
+    },
+    "29": {
+      "name": "Muranga County"
+    },
+    "31": {
+      "name": "Nakuru County"
+    },
+    "32": {
+      "name": "Nandi District"
+    },
+    "33": {
+      "name": "Narok County"
+    },
+    "34": {
+      "name": "Nyamira County"
+    },
+    "35": {
+      "name": "Nyandarua County"
+    },
+    "36": {
+      "name": "Nyeri County"
+    },
+    "37": {
+      "name": "Samburu County"
+    },
+    "38": {
+      "name": "Siaya County"
+    },
+    "39": {
+      "name": "Taita–Taveta County"
+    },
+    "40": {
+      "name": "Tana River County"
+    },
+    "41": {
+      "name": "Tharaka Nithi County"
+    },
+    "42": {
+      "name": "Trans-Nzoia District"
+    },
+    "43": {
+      "name": "Turkana County"
+    },
+    "44": {
+      "name": "Uasin Gishu"
+    },
+    "45": {
+      "name": "Vihiga County"
+    },
+    "46": {
+      "name": "Wajir County"
+    },
+    "47": {
+      "name": "West Pokot County"
+    },
+    "110": {
+      "name": "Nairobi"
+    },
+    "200": {
+      "name": "Central Province"
+    },
+    "300": {
+      "name": "Coast Province"
+    },
+    "400": {
+      "name": "Eastern Province"
+    },
+    "500": {
+      "name": "North Eastern Province"
+    },
+    "600": {
+      "name": "Nyanza Province"
+    },
+    "700": {
+      "name": "Rift Valley Province"
+    },
+    "800": {
+      "name": "Western Province"
+    },
+    "01": {
+      "name": "Baringo County"
+    },
+    "02": {
+      "name": "Bomet County"
+    },
+    "03": {
+      "name": "Bungoma County"
+    },
+    "04": {
+      "name": "Busia County"
+    },
+    "05": {
+      "name": "Elgeyo-Marakwet County"
+    },
+    "06": {
+      "name": "Embu County"
+    },
+    "07": {
+      "name": "Garissa County"
+    },
+    "08": {
+      "name": "Homa Bay County"
+    },
+    "09": {
+      "name": "Isiolo County"
+    }
+  }
+}

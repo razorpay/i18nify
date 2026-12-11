@@ -1,0 +1,83 @@
+{
+  "country_name": "Switzerland",
+  "states": {
+    "AG": {
+      "name": "Aargau"
+    },
+    "AR": {
+      "name": "Appenzell Ausserrhoden"
+    },
+    "AI": {
+      "name": "Appenzell Innerrhoden"
+    },
+    "BL": {
+      "name": "Basel-Land"
+    },
+    "BS": {
+      "name": "Basel-Stadt"
+    },
+    "BE": {
+      "name": "Bern"
+    },
+    "FR": {
+      "name": "Fribourg"
+    },
+    "GE": {
+      "name": "Geneva"
+    },
+    "GL": {
+      "name": "Glarus"
+    },
+    "GR": {
+      "name": "Graubünden"
+    },
+    "JU": {
+      "name": "Jura"
+    },
+    "LU": {
+      "name": "Lucerne"
+    },
+    "NE": {
+      "name": "Neuchâtel"
+    },
+    "NW": {
+      "name": "Nidwalden"
+    },
+    "OW": {
+      "name": "Obwalden"
+    },
+    "SH": {
+      "name": "Schaffhausen"
+    },
+    "SZ": {
+      "name": "Schwyz"
+    },
+    "SO": {
+      "name": "Solothurn"
+    },
+    "SG": {
+      "name": "St. Gallen"
+    },
+    "TG": {
+      "name": "Thurgau"
+    },
+    "TI": {
+      "name": "Ticino"
+    },
+    "UR": {
+      "name": "Uri"
+    },
+    "VS": {
+      "name": "Valais"
+    },
+    "VD": {
+      "name": "Vaud"
+    },
+    "ZG": {
+      "name": "Zug"
+    },
+    "ZH": {
+      "name": "Zürich"
+    }
+  }
+}
