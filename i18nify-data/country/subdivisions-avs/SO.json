@@ -1,0 +1,53 @@
+{
+  "country_name": "Somalia",
+  "states": {
+    "AW": {
+      "name": "Awdal Region"
+    },
+    "BK": {
+      "name": "Bakool"
+    },
+    "BN": {
+      "name": "Banaadir"
+    },
+    "BR": {
+      "name": "Bari"
+    },
+    "BY": {
+      "name": "Bay"
+    },
+    "GA": {
+      "name": "Galguduud"
+    },
+    "GE": {
+      "name": "Gedo"
+    },
+    "HI": {
+      "name": "Hiran"
+    },
+    "JH": {
+      "name": "Lower Juba"
+    },
+    "SH": {
+      "name": "Lower Shebelle"
+    },
+    "JD": {
+      "name": "Middle Juba"
+    },
+    "SD": {
+      "name": "Middle Shebelle"
+    },
+    "MU": {
+      "name": "Mudug"
+    },
+    "NU": {
+      "name": "Nugal"
+    },
+    "SA": {
+      "name": "Sanaag Region"
+    },
+    "TO": {
+      "name": "Togdheer Region"
+    }
+  }
+}

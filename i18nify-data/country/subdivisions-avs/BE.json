@@ -1,0 +1,44 @@
+{
+  "country_name": "Belgium",
+  "states": {
+    "VAN": {
+      "name": "Antwerp"
+    },
+    "BRU": {
+      "name": "Brussels-Capital Region"
+    },
+    "VOV": {
+      "name": "East Flanders"
+    },
+    "VLG": {
+      "name": "Flanders"
+    },
+    "VBR": {
+      "name": "Flemish Brabant"
+    },
+    "WHT": {
+      "name": "Hainaut"
+    },
+    "WLG": {
+      "name": "Liège"
+    },
+    "VLI": {
+      "name": "Limburg"
+    },
+    "WLX": {
+      "name": "Luxembourg"
+    },
+    "WNA": {
+      "name": "Namur"
+    },
+    "WAL": {
+      "name": "Wallonia"
+    },
+    "WBR": {
+      "name": "Walloon Brabant"
+    },
+    "VWV": {
+      "name": "West Flanders"
+    }
+  }
+}

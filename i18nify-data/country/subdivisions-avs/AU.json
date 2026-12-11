@@ -1,0 +1,29 @@
+{
+  "country_name": "Australia",
+  "states": {
+    "ACT": {
+      "name": "Australian Capital Territory"
+    },
+    "NSW": {
+      "name": "New South Wales"
+    },
+    "NT": {
+      "name": "Northern Territory"
+    },
+    "QLD": {
+      "name": "Queensland"
+    },
+    "SA": {
+      "name": "South Australia"
+    },
+    "TAS": {
+      "name": "Tasmania"
+    },
+    "VIC": {
+      "name": "Victoria"
+    },
+    "WA": {
+      "name": "Western Australia"
+    }
+  }
+}

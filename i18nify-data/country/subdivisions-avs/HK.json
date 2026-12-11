@@ -1,0 +1,59 @@
+{
+  "country_name": "Hong Kong S.A.R.",
+  "states": {
+    "HCW": {
+      "name": "Central and Western District"
+    },
+    "HEA": {
+      "name": "Eastern"
+    },
+    "NIS": {
+      "name": "Islands District"
+    },
+    "KKC": {
+      "name": "Kowloon City"
+    },
+    "NKT": {
+      "name": "Kwai Tsing"
+    },
+    "KKT": {
+      "name": "Kwun Tong"
+    },
+    "NNO": {
+      "name": "North"
+    },
+    "NSK": {
+      "name": "Sai Kung District"
+    },
+    "NST": {
+      "name": "Sha Tin"
+    },
+    "KSS": {
+      "name": "Sham Shui Po"
+    },
+    "HSO": {
+      "name": "Southern"
+    },
+    "NTP": {
+      "name": "Tai Po District"
+    },
+    "NTW": {
+      "name": "Tsuen Wan District"
+    },
+    "NTM": {
+      "name": "Tuen Mun"
+    },
+    "HWC": {
+      "name": "Wan Chai"
+    },
+    "KWT": {
+      "name": "Wong Tai Sin"
+    },
+    "KYT": {
+      "name": "Yau Tsim Mong"
+    },
+    "NYL": {
+      "name": "Yuen Long District"
+    }
+  }
+}

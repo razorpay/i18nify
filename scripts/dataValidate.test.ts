@@ -88,6 +88,57 @@ describe('dataValidate', () => {
       expect(packages.size).toBe(1);
       expect(packages.has('identity_types')).toBe(true);
     });
+
+    test('canonical subdivisions files still route to the subdivisions package (backward compatible)', () => {
+      const changedFiles = [
+        'i18nify-data/country/subdivisions/IN.json',
+        'i18nify-data/country/subdivisions/US.json',
+      ];
+      const packages = getPackagesToValidate(changedFiles);
+      expect(packages.has('country/subdivisions')).toBe(true);
+      expect(packages.has('country/subdivisions-avs')).toBe(false);
+      expect(packages.size).toBe(1);
+    });
+
+    test('routes subdivisions-avs files to the subdivisions-avs package only', () => {
+      const changedFiles = [
+        'i18nify-data/country/subdivisions-avs/IN.json',
+        'i18nify-data/country/subdivisions-avs/US.json',
+      ];
+      const packages = getPackagesToValidate(changedFiles);
+      expect(packages.has('country/subdivisions-avs')).toBe(true);
+      // Path-segment routing keeps `-avs` files out of the `subdivisions` package.
+      expect(packages.has('country/subdivisions')).toBe(false);
+      expect(packages.size).toBe(1);
+    });
+
+    test('keeps subdivisions and subdivisions-avs packages distinct', () => {
+      const changedFiles = [
+        'i18nify-data/country/subdivisions/IN.json',
+        'i18nify-data/country/subdivisions-avs/IN.json',
+      ];
+      const packages = getPackagesToValidate(changedFiles);
+      expect(packages.has('country/subdivisions')).toBe(true);
+      expect(packages.has('country/subdivisions-avs')).toBe(true);
+      expect(packages.size).toBe(2);
+    });
+
+    test('routes the metadata-avs file to the metadata-avs package only', () => {
+      const changedFiles = ['i18nify-data/country/metadata-avs.json'];
+      const packages = getPackagesToValidate(changedFiles);
+      expect(packages.has('country/metadata-avs')).toBe(true);
+      // Must NOT be attributed to the canonical metadata package.
+      expect(packages.has('country/metadata')).toBe(false);
+      expect(packages.size).toBe(1);
+    });
+
+    test('canonical metadata/data.json still routes to the metadata package only (backward compatible)', () => {
+      const changedFiles = ['i18nify-data/country/metadata/data.json'];
+      const packages = getPackagesToValidate(changedFiles);
+      expect(packages.has('country/metadata')).toBe(true);
+      expect(packages.has('country/metadata-avs')).toBe(false);
+      expect(packages.size).toBe(1);
+    });
   });
 
   describe('validateWithProto', () => {
@@ -195,6 +246,33 @@ describe('dataValidate', () => {
         PACKAGE_CONFIGS['country/subdivisions'].protoPath,
         PACKAGE_CONFIGS['country/subdivisions'].rootMessageName,
         path.join(TEST_DIR, 'country/subdivisions/IN.json'),
+      );
+      expect(result.valid).toBe(true);
+    });
+
+    test('country/subdivisions-avs/IN.json validates', async () => {
+      const result = await validateWithProto(
+        PACKAGE_CONFIGS['country/subdivisions-avs'].protoPath,
+        PACKAGE_CONFIGS['country/subdivisions-avs'].rootMessageName,
+        path.join(TEST_DIR, 'country/subdivisions-avs/IN.json'),
+      );
+      expect(result.valid).toBe(true);
+    });
+
+    test('country/subdivisions-avs/US.json validates', async () => {
+      const result = await validateWithProto(
+        PACKAGE_CONFIGS['country/subdivisions-avs'].protoPath,
+        PACKAGE_CONFIGS['country/subdivisions-avs'].rootMessageName,
+        path.join(TEST_DIR, 'country/subdivisions-avs/US.json'),
+      );
+      expect(result.valid).toBe(true);
+    });
+
+    test('country/metadata-avs.json validates', async () => {
+      const result = await validateWithProto(
+        PACKAGE_CONFIGS['country/metadata-avs'].protoPath,
+        PACKAGE_CONFIGS['country/metadata-avs'].rootMessageName,
+        path.join(TEST_DIR, 'country/metadata-avs.json'),
       );
       expect(result.valid).toBe(true);
     });

@@ -1,0 +1,230 @@
+{
+  "country_name": "Azerbaijan",
+  "states": {
+    "ABS": {
+      "name": "Absheron District"
+    },
+    "AGM": {
+      "name": "Agdam District"
+    },
+    "AGS": {
+      "name": "Agdash District"
+    },
+    "AGC": {
+      "name": "Aghjabadi District"
+    },
+    "AGA": {
+      "name": "Agstafa District"
+    },
+    "AGU": {
+      "name": "Agsu District"
+    },
+    "AST": {
+      "name": "Astara District"
+    },
+    "BAB": {
+      "name": "Babek District"
+    },
+    "BA": {
+      "name": "Baku"
+    },
+    "BAL": {
+      "name": "Balakan District"
+    },
+    "BAR": {
+      "name": "Barda District"
+    },
+    "BEY": {
+      "name": "Beylagan District"
+    },
+    "BIL": {
+      "name": "Bilasuvar District"
+    },
+    "DAS": {
+      "name": "Dashkasan District"
+    },
+    "FUZ": {
+      "name": "Fizuli District"
+    },
+    "GA": {
+      "name": "Ganja"
+    },
+    "GAD": {
+      "name": "Gədəbəy"
+    },
+    "QOB": {
+      "name": "Gobustan District"
+    },
+    "GOR": {
+      "name": "Goranboy District"
+    },
+    "GOY": {
+      "name": "Goychay"
+    },
+    "GYG": {
+      "name": "Goygol District"
+    },
+    "HAC": {
+      "name": "Hajigabul District"
+    },
+    "IMI": {
+      "name": "Imishli District"
+    },
+    "ISM": {
+      "name": "Ismailli District"
+    },
+    "CAB": {
+      "name": "Jabrayil District"
+    },
+    "CAL": {
+      "name": "Jalilabad District"
+    },
+    "CUL": {
+      "name": "Julfa District"
+    },
+    "KAL": {
+      "name": "Kalbajar District"
+    },
+    "KAN": {
+      "name": "Kangarli District"
+    },
+    "XAC": {
+      "name": "Khachmaz District"
+    },
+    "XIZ": {
+      "name": "Khizi District"
+    },
+    "XCI": {
+      "name": "Khojali District"
+    },
+    "KUR": {
+      "name": "Kurdamir District"
+    },
+    "LAC": {
+      "name": "Lachin District"
+    },
+    "LAN": {
+      "name": "Lankaran"
+    },
+    "LA": {
+      "name": "Lankaran District"
+    },
+    "LER": {
+      "name": "Lerik District"
+    },
+    "XVD": {
+      "name": "Martuni"
+    },
+    "MAS": {
+      "name": "Masally District"
+    },
+    "MI": {
+      "name": "Mingachevir"
+    },
+    "NX": {
+      "name": "Nakhchivan Autonomous Republic"
+    },
+    "NEF": {
+      "name": "Neftchala District"
+    },
+    "OGU": {
+      "name": "Oghuz District"
+    },
+    "ORD": {
+      "name": "Ordubad District"
+    },
+    "QAB": {
+      "name": "Qabala District"
+    },
+    "QAX": {
+      "name": "Qakh District"
+    },
+    "QAZ": {
+      "name": "Qazakh District"
+    },
+    "QBA": {
+      "name": "Quba District"
+    },
+    "QBI": {
+      "name": "Qubadli District"
+    },
+    "QUS": {
+      "name": "Qusar District"
+    },
+    "SAT": {
+      "name": "Saatly District"
+    },
+    "SAB": {
+      "name": "Sabirabad District"
+    },
+    "SAD": {
+      "name": "Sadarak District"
+    },
+    "SAL": {
+      "name": "Salyan District"
+    },
+    "SMX": {
+      "name": "Samukh District"
+    },
+    "SBN": {
+      "name": "Shabran District"
+    },
+    "SAH": {
+      "name": "Shahbuz District"
+    },
+    "SA": {
+      "name": "Shaki"
+    },
+    "SAK": {
+      "name": "Shaki District"
+    },
+    "SMI": {
+      "name": "Shamakhi District"
+    },
+    "SKR": {
+      "name": "Shamkir District"
+    },
+    "SAR": {
+      "name": "Sharur District"
+    },
+    "SR": {
+      "name": "Shirvan"
+    },
+    "SUS": {
+      "name": "Shusha District"
+    },
+    "SIY": {
+      "name": "Siazan District"
+    },
+    "SM": {
+      "name": "Sumqayit"
+    },
+    "TAR": {
+      "name": "Tartar District"
+    },
+    "TOV": {
+      "name": "Tovuz District"
+    },
+    "UCA": {
+      "name": "Ujar District"
+    },
+    "YAR": {
+      "name": "Yardymli District"
+    },
+    "YE": {
+      "name": "Yevlakh"
+    },
+    "YEV": {
+      "name": "Yevlakh District"
+    },
+    "ZAN": {
+      "name": "Zangilan District"
+    },
+    "ZAQ": {
+      "name": "Zaqatala District"
+    },
+    "ZAR": {
+      "name": "Zardab District"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "country_name": "Liberia",
+  "states": {
+    "BM": {
+      "name": "Bomi County"
+    },
+    "BG": {
+      "name": "Bong County"
+    },
+    "GP": {
+      "name": "Gbarpolu County"
+    },
+    "GB": {
+      "name": "Grand Bassa County"
+    },
+    "CM": {
+      "name": "Grand Cape Mount County"
+    },
+    "GG": {
+      "name": "Grand Gedeh County"
+    },
+    "GK": {
+      "name": "Grand Kru County"
+    },
+    "LO": {
+      "name": "Lofa County"
+    },
+    "MG": {
+      "name": "Margibi County"
+    },
+    "MY": {
+      "name": "Maryland County"
+    },
+    "MO": {
+      "name": "Montserrado County"
+    },
+    "NI": {
+      "name": "Nimba"
+    },
+    "RI": {
+      "name": "River Cess County"
+    },
+    "RG": {
+      "name": "River Gee County"
+    },
+    "SI": {
+      "name": "Sinoe County"
+    }
+  }
+}

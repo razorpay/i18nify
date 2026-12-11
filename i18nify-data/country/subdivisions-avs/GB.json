@@ -1,0 +1,746 @@
+{
+  "country_name": "United Kingdom",
+  "states": {
+    "ABE": {
+      "name": "Aberdeen"
+    },
+    "ABD": {
+      "name": "Aberdeenshire"
+    },
+    "ANS": {
+      "name": "Angus"
+    },
+    "ANT": {
+      "name": "Antrim"
+    },
+    "ANN": {
+      "name": "Antrim and Newtownabbey"
+    },
+    "ARD": {
+      "name": "Ards"
+    },
+    "AND": {
+      "name": "Ards and North Down"
+    },
+    "AGB": {
+      "name": "Argyll and Bute"
+    },
+    "ARM": {
+      "name": "Armagh City and District Council"
+    },
+    "ABC": {
+      "name": "Armagh, Banbridge and Craigavon"
+    },
+    "SH-AC": {
+      "name": "Ascension Island"
+    },
+    "BLA": {
+      "name": "Ballymena Borough"
+    },
+    "BLY": {
+      "name": "Ballymoney"
+    },
+    "BNB": {
+      "name": "Banbridge"
+    },
+    "BNS": {
+      "name": "Barnsley"
+    },
+    "BAS": {
+      "name": "Bath and North East Somerset"
+    },
+    "BDF": {
+      "name": "Bedford"
+    },
+    "BFS": {
+      "name": "Belfast district"
+    },
+    "BIR": {
+      "name": "Birmingham"
+    },
+    "BBD": {
+      "name": "Blackburn with Darwen"
+    },
+    "BPL": {
+      "name": "Blackpool"
+    },
+    "BGW": {
+      "name": "Blaenau Gwent County Borough"
+    },
+    "BOL": {
+      "name": "Bolton"
+    },
+    "BMH": {
+      "name": "Bournemouth"
+    },
+    "BRC": {
+      "name": "Bracknell Forest"
+    },
+    "BRD": {
+      "name": "Bradford"
+    },
+    "BGE": {
+      "name": "Bridgend County Borough"
+    },
+    "BNH": {
+      "name": "Brighton and Hove"
+    },
+    "BKM": {
+      "name": "Buckinghamshire"
+    },
+    "BUR": {
+      "name": "Bury"
+    },
+    "CAY": {
+      "name": "Caerphilly County Borough"
+    },
+    "CLD": {
+      "name": "Calderdale"
+    },
+    "CAM": {
+      "name": "Cambridgeshire"
+    },
+    "CMN": {
+      "name": "Carmarthenshire"
+    },
+    "CKF": {
+      "name": "Carrickfergus Borough Council"
+    },
+    "CSR": {
+      "name": "Castlereagh"
+    },
+    "CCG": {
+      "name": "Causeway Coast and Glens"
+    },
+    "CBF": {
+      "name": "Central Bedfordshire"
+    },
+    "CGN": {
+      "name": "Ceredigion"
+    },
+    "CHE": {
+      "name": "Cheshire East"
+    },
+    "CHW": {
+      "name": "Cheshire West and Chester"
+    },
+    "CRF": {
+      "name": "City and County of Cardiff"
+    },
+    "SWA": {
+      "name": "City and County of Swansea"
+    },
+    "BST": {
+      "name": "City of Bristol"
+    },
+    "DER": {
+      "name": "City of Derby"
+    },
+    "KHL": {
+      "name": "City of Kingston upon Hull"
+    },
+    "LCE": {
+      "name": "City of Leicester"
+    },
+    "LND": {
+      "name": "City of London"
+    },
+    "NGM": {
+      "name": "City of Nottingham"
+    },
+    "PTE": {
+      "name": "City of Peterborough"
+    },
+    "PLY": {
+      "name": "City of Plymouth"
+    },
+    "POR": {
+      "name": "City of Portsmouth"
+    },
+    "STH": {
+      "name": "City of Southampton"
+    },
+    "STE": {
+      "name": "City of Stoke-on-Trent"
+    },
+    "SND": {
+      "name": "City of Sunderland"
+    },
+    "WSM": {
+      "name": "City of Westminster"
+    },
+    "WLV": {
+      "name": "City of Wolverhampton"
+    },
+    "YOR": {
+      "name": "City of York"
+    },
+    "CLK": {
+      "name": "Clackmannanshire"
+    },
+    "CLR": {
+      "name": "Coleraine Borough Council"
+    },
+    "CWY": {
+      "name": "Conwy County Borough"
+    },
+    "CKT": {
+      "name": "Cookstown District Council"
+    },
+    "CON": {
+      "name": "Cornwall"
+    },
+    "DUR": {
+      "name": "County Durham"
+    },
+    "COV": {
+      "name": "Coventry"
+    },
+    "CGV": {
+      "name": "Craigavon Borough Council"
+    },
+    "CMA": {
+      "name": "Cumbria"
+    },
+    "DAL": {
+      "name": "Darlington"
+    },
+    "DEN": {
+      "name": "Denbighshire"
+    },
+    "DBY": {
+      "name": "Derbyshire"
+    },
+    "DRS": {
+      "name": "Derry City and Strabane"
+    },
+    "DRY": {
+      "name": "Derry City Council"
+    },
+    "DEV": {
+      "name": "Devon"
+    },
+    "DNC": {
+      "name": "Doncaster"
+    },
+    "DOR": {
+      "name": "Dorset"
+    },
+    "DOW": {
+      "name": "Down District Council"
+    },
+    "DUD": {
+      "name": "Dudley"
+    },
+    "DGY": {
+      "name": "Dumfries and Galloway"
+    },
+    "DND": {
+      "name": "Dundee"
+    },
+    "DGN": {
+      "name": "Dungannon and South Tyrone Borough Council"
+    },
+    "EAY": {
+      "name": "East Ayrshire"
+    },
+    "EDU": {
+      "name": "East Dunbartonshire"
+    },
+    "ELN": {
+      "name": "East Lothian"
+    },
+    "ERW": {
+      "name": "East Renfrewshire"
+    },
+    "ERY": {
+      "name": "East Riding of Yorkshire"
+    },
+    "ESX": {
+      "name": "East Sussex"
+    },
+    "EDH": {
+      "name": "Edinburgh"
+    },
+    "ENG": {
+      "name": "England"
+    },
+    "ESS": {
+      "name": "Essex"
+    },
+    "FAL": {
+      "name": "Falkirk"
+    },
+    "FMO": {
+      "name": "Fermanagh and Omagh"
+    },
+    "FER": {
+      "name": "Fermanagh District Council"
+    },
+    "FIF": {
+      "name": "Fife"
+    },
+    "FLN": {
+      "name": "Flintshire"
+    },
+    "GAT": {
+      "name": "Gateshead"
+    },
+    "GLG": {
+      "name": "Glasgow"
+    },
+    "GLS": {
+      "name": "Gloucestershire"
+    },
+    "GWN": {
+      "name": "Gwynedd"
+    },
+    "HAL": {
+      "name": "Halton"
+    },
+    "HAM": {
+      "name": "Hampshire"
+    },
+    "HPL": {
+      "name": "Hartlepool"
+    },
+    "HEF": {
+      "name": "Herefordshire"
+    },
+    "HRT": {
+      "name": "Hertfordshire"
+    },
+    "HLD": {
+      "name": "Highland"
+    },
+    "IVC": {
+      "name": "Inverclyde"
+    },
+    "IOW": {
+      "name": "Isle of Wight"
+    },
+    "IOS": {
+      "name": "Isles of Scilly"
+    },
+    "KEN": {
+      "name": "Kent"
+    },
+    "KIR": {
+      "name": "Kirklees"
+    },
+    "KWL": {
+      "name": "Knowsley"
+    },
+    "LAN": {
+      "name": "Lancashire"
+    },
+    "LRN": {
+      "name": "Larne Borough Council"
+    },
+    "LDS": {
+      "name": "Leeds"
+    },
+    "LEC": {
+      "name": "Leicestershire"
+    },
+    "LMV": {
+      "name": "Limavady Borough Council"
+    },
+    "LIN": {
+      "name": "Lincolnshire"
+    },
+    "LBC": {
+      "name": "Lisburn and Castlereagh"
+    },
+    "LSB": {
+      "name": "Lisburn City Council"
+    },
+    "LIV": {
+      "name": "Liverpool"
+    },
+    "BDG": {
+      "name": "London Borough of Barking and Dagenham"
+    },
+    "BNE": {
+      "name": "London Borough of Barnet"
+    },
+    "BEX": {
+      "name": "London Borough of Bexley"
+    },
+    "BEN": {
+      "name": "London Borough of Brent"
+    },
+    "BRY": {
+      "name": "London Borough of Bromley"
+    },
+    "CMD": {
+      "name": "London Borough of Camden"
+    },
+    "CRY": {
+      "name": "London Borough of Croydon"
+    },
+    "EAL": {
+      "name": "London Borough of Ealing"
+    },
+    "ENF": {
+      "name": "London Borough of Enfield"
+    },
+    "HCK": {
+      "name": "London Borough of Hackney"
+    },
+    "HMF": {
+      "name": "London Borough of Hammersmith and Fulham"
+    },
+    "HRY": {
+      "name": "London Borough of Haringey"
+    },
+    "HRW": {
+      "name": "London Borough of Harrow"
+    },
+    "HAV": {
+      "name": "London Borough of Havering"
+    },
+    "HIL": {
+      "name": "London Borough of Hillingdon"
+    },
+    "HNS": {
+      "name": "London Borough of Hounslow"
+    },
+    "ISL": {
+      "name": "London Borough of Islington"
+    },
+    "LBH": {
+      "name": "London Borough of Lambeth"
+    },
+    "LEW": {
+      "name": "London Borough of Lewisham"
+    },
+    "MRT": {
+      "name": "London Borough of Merton"
+    },
+    "NWM": {
+      "name": "London Borough of Newham"
+    },
+    "RDB": {
+      "name": "London Borough of Redbridge"
+    },
+    "RIC": {
+      "name": "London Borough of Richmond upon Thames"
+    },
+    "SWK": {
+      "name": "London Borough of Southwark"
+    },
+    "STN": {
+      "name": "London Borough of Sutton"
+    },
+    "TWH": {
+      "name": "London Borough of Tower Hamlets"
+    },
+    "WFT": {
+      "name": "London Borough of Waltham Forest"
+    },
+    "WND": {
+      "name": "London Borough of Wandsworth"
+    },
+    "MFT": {
+      "name": "Magherafelt District Council"
+    },
+    "MAN": {
+      "name": "Manchester"
+    },
+    "MDW": {
+      "name": "Medway"
+    },
+    "MTY": {
+      "name": "Merthyr Tydfil County Borough"
+    },
+    "WGN": {
+      "name": "Metropolitan Borough of Wigan"
+    },
+    "MEA": {
+      "name": "Mid and East Antrim"
+    },
+    "MUL": {
+      "name": "Mid Ulster"
+    },
+    "MDB": {
+      "name": "Middlesbrough"
+    },
+    "MLN": {
+      "name": "Midlothian"
+    },
+    "MIK": {
+      "name": "Milton Keynes"
+    },
+    "MON": {
+      "name": "Monmouthshire"
+    },
+    "MRY": {
+      "name": "Moray"
+    },
+    "MYL": {
+      "name": "Moyle District Council"
+    },
+    "NTL": {
+      "name": "Neath Port Talbot County Borough"
+    },
+    "NET": {
+      "name": "Newcastle upon Tyne"
+    },
+    "NWP": {
+      "name": "Newport"
+    },
+    "NYM": {
+      "name": "Newry and Mourne District Council"
+    },
+    "NMD": {
+      "name": "Newry, Mourne and Down"
+    },
+    "NTA": {
+      "name": "Newtownabbey Borough Council"
+    },
+    "NFK": {
+      "name": "Norfolk"
+    },
+    "NAY": {
+      "name": "North Ayrshire"
+    },
+    "NDN": {
+      "name": "North Down Borough Council"
+    },
+    "NEL": {
+      "name": "North East Lincolnshire"
+    },
+    "NLK": {
+      "name": "North Lanarkshire"
+    },
+    "NLN": {
+      "name": "North Lincolnshire"
+    },
+    "NSM": {
+      "name": "North Somerset"
+    },
+    "NTY": {
+      "name": "North Tyneside"
+    },
+    "NYK": {
+      "name": "North Yorkshire"
+    },
+    "NTH": {
+      "name": "Northamptonshire"
+    },
+    "NIR": {
+      "name": "Northern Ireland"
+    },
+    "NBL": {
+      "name": "Northumberland"
+    },
+    "NTT": {
+      "name": "Nottinghamshire"
+    },
+    "OLD": {
+      "name": "Oldham"
+    },
+    "OMH": {
+      "name": "Omagh District Council"
+    },
+    "ORK": {
+      "name": "Orkney Islands"
+    },
+    "ELS": {
+      "name": "Outer Hebrides"
+    },
+    "OXF": {
+      "name": "Oxfordshire"
+    },
+    "PEM": {
+      "name": "Pembrokeshire"
+    },
+    "PKN": {
+      "name": "Perth and Kinross"
+    },
+    "POL": {
+      "name": "Poole"
+    },
+    "POW": {
+      "name": "Powys"
+    },
+    "RDG": {
+      "name": "Reading"
+    },
+    "RCC": {
+      "name": "Redcar and Cleveland"
+    },
+    "RFW": {
+      "name": "Renfrewshire"
+    },
+    "RCT": {
+      "name": "Rhondda Cynon Taf"
+    },
+    "RCH": {
+      "name": "Rochdale"
+    },
+    "ROT": {
+      "name": "Rotherham"
+    },
+    "GRE": {
+      "name": "Royal Borough of Greenwich"
+    },
+    "KEC": {
+      "name": "Royal Borough of Kensington and Chelsea"
+    },
+    "KTT": {
+      "name": "Royal Borough of Kingston upon Thames"
+    },
+    "RUT": {
+      "name": "Rutland"
+    },
+    "SH-HL": {
+      "name": "Saint Helena"
+    },
+    "SLF": {
+      "name": "Salford"
+    },
+    "SAW": {
+      "name": "Sandwell"
+    },
+    "SCT": {
+      "name": "Scotland"
+    },
+    "SCB": {
+      "name": "Scottish Borders"
+    },
+    "SFT": {
+      "name": "Sefton"
+    },
+    "SHF": {
+      "name": "Sheffield"
+    },
+    "ZET": {
+      "name": "Shetland Islands"
+    },
+    "SHR": {
+      "name": "Shropshire"
+    },
+    "SLG": {
+      "name": "Slough"
+    },
+    "SOL": {
+      "name": "Solihull"
+    },
+    "SOM": {
+      "name": "Somerset"
+    },
+    "SAY": {
+      "name": "South Ayrshire"
+    },
+    "SGC": {
+      "name": "South Gloucestershire"
+    },
+    "SLK": {
+      "name": "South Lanarkshire"
+    },
+    "STY": {
+      "name": "South Tyneside"
+    },
+    "SOS": {
+      "name": "Southend-on-Sea"
+    },
+    "SHN": {
+      "name": "St Helens"
+    },
+    "STS": {
+      "name": "Staffordshire"
+    },
+    "STG": {
+      "name": "Stirling"
+    },
+    "SKP": {
+      "name": "Stockport"
+    },
+    "STT": {
+      "name": "Stockton-on-Tees"
+    },
+    "STB": {
+      "name": "Strabane District Council"
+    },
+    "SFK": {
+      "name": "Suffolk"
+    },
+    "SRY": {
+      "name": "Surrey"
+    },
+    "SWD": {
+      "name": "Swindon"
+    },
+    "TAM": {
+      "name": "Tameside"
+    },
+    "TFW": {
+      "name": "Telford and Wrekin"
+    },
+    "THR": {
+      "name": "Thurrock"
+    },
+    "TOB": {
+      "name": "Torbay"
+    },
+    "TOF": {
+      "name": "Torfaen"
+    },
+    "TRF": {
+      "name": "Trafford"
+    },
+    "UKM": {
+      "name": "United Kingdom"
+    },
+    "VGL": {
+      "name": "Vale of Glamorgan"
+    },
+    "WKF": {
+      "name": "Wakefield"
+    },
+    "WLS": {
+      "name": "Wales"
+    },
+    "WLL": {
+      "name": "Walsall"
+    },
+    "WRT": {
+      "name": "Warrington"
+    },
+    "WAR": {
+      "name": "Warwickshire"
+    },
+    "WBK": {
+      "name": "West Berkshire"
+    },
+    "WDU": {
+      "name": "West Dunbartonshire"
+    },
+    "WLN": {
+      "name": "West Lothian"
+    },
+    "WSX": {
+      "name": "West Sussex"
+    },
+    "WIL": {
+      "name": "Wiltshire"
+    },
+    "WNM": {
+      "name": "Windsor and Maidenhead"
+    },
+    "WRL": {
+      "name": "Wirral"
+    },
+    "WOK": {
+      "name": "Wokingham"
+    },
+    "WOR": {
+      "name": "Worcestershire"
+    },
+    "WRX": {
+      "name": "Wrexham County Borough"
+    }
+  }
+}

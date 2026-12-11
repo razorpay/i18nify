@@ -1,0 +1,53 @@
+{
+  "country_name": "Poland",
+  "states": {
+    "WP": {
+      "name": "Greater Poland Voivodeship"
+    },
+    "KP": {
+      "name": "Kuyavian-Pomeranian Voivodeship"
+    },
+    "MA": {
+      "name": "Lesser Poland Voivodeship"
+    },
+    "DS": {
+      "name": "Lower Silesian Voivodeship"
+    },
+    "LU": {
+      "name": "Lublin Voivodeship"
+    },
+    "LB": {
+      "name": "Lubusz Voivodeship"
+    },
+    "LD": {
+      "name": "Łódź Voivodeship"
+    },
+    "MZ": {
+      "name": "Masovian Voivodeship"
+    },
+    "OP": {
+      "name": "Opole Voivodeship"
+    },
+    "PK": {
+      "name": "Podkarpackie Voivodeship"
+    },
+    "PD": {
+      "name": "Podlaskie Voivodeship"
+    },
+    "PM": {
+      "name": "Pomeranian Voivodeship"
+    },
+    "SL": {
+      "name": "Silesian Voivodeship"
+    },
+    "SK": {
+      "name": "Świętokrzyskie Voivodeship"
+    },
+    "WN": {
+      "name": "Warmian-Masurian Voivodeship"
+    },
+    "ZP": {
+      "name": "West Pomeranian Voivodeship"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "country_name": "Tanzania",
+  "states": {
+    "10": {
+      "name": "Pemba South"
+    },
+    "11": {
+      "name": "Zanzibar South"
+    },
+    "12": {
+      "name": "Lindi"
+    },
+    "13": {
+      "name": "Mara"
+    },
+    "14": {
+      "name": "Mbeya"
+    },
+    "15": {
+      "name": "Zanzibar West"
+    },
+    "16": {
+      "name": "Morogoro"
+    },
+    "17": {
+      "name": "Mtwara"
+    },
+    "18": {
+      "name": "Mwanza"
+    },
+    "19": {
+      "name": "Pwani"
+    },
+    "20": {
+      "name": "Rukwa"
+    },
+    "21": {
+      "name": "Ruvuma"
+    },
+    "22": {
+      "name": "Shinyanga"
+    },
+    "23": {
+      "name": "Singida"
+    },
+    "24": {
+      "name": "Tabora"
+    },
+    "25": {
+      "name": "Tanga"
+    },
+    "26": {
+      "name": "Manyara"
+    },
+    "27": {
+      "name": "Geita"
+    },
+    "28": {
+      "name": "Katavi"
+    },
+    "29": {
+      "name": "Njombe"
+    },
+    "30": {
+      "name": "Simiyu"
+    },
+    "31": {
+      "name": "Songwe"
+    },
+    "01": {
+      "name": "Arusha"
+    },
+    "02": {
+      "name": "Dar es Salaam"
+    },
+    "03": {
+      "name": "Dodoma"
+    },
+    "04": {
+      "name": "Iringa"
+    },
+    "05": {
+      "name": "Kagera"
+    },
+    "08": {
+      "name": "Kigoma"
+    },
+    "09": {
+      "name": "Kilimanjaro"
+    },
+    "06": {
+      "name": "Pemba North"
+    },
+    "07": {
+      "name": "Zanzibar North"
+    }
+  }
+}

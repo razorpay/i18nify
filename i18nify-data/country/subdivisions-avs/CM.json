@@ -1,0 +1,35 @@
+{
+  "country_name": "Cameroon",
+  "states": {
+    "AD": {
+      "name": "Adamawa"
+    },
+    "CE": {
+      "name": "Centre"
+    },
+    "ES": {
+      "name": "East"
+    },
+    "EN": {
+      "name": "Far North"
+    },
+    "LT": {
+      "name": "Littoral"
+    },
+    "NO": {
+      "name": "North"
+    },
+    "NW": {
+      "name": "Northwest"
+    },
+    "SU": {
+      "name": "South"
+    },
+    "SW": {
+      "name": "Southwest"
+    },
+    "OU": {
+      "name": "West"
+    }
+  }
+}

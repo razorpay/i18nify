@@ -1,0 +1,257 @@
+{
+  "country_name": "Macedonia",
+  "states": {
+    "10": {
+      "name": "Valandovo Municipality"
+    },
+    "11": {
+      "name": "Vasilevo Municipality"
+    },
+    "12": {
+      "name": "Vevčani Municipality"
+    },
+    "13": {
+      "name": "Veles Municipality"
+    },
+    "14": {
+      "name": "Vinica Municipality"
+    },
+    "15": {
+      "name": "Vraneštica Municipality"
+    },
+    "16": {
+      "name": "Vrapčište Municipality"
+    },
+    "17": {
+      "name": "Gazi Baba Municipality"
+    },
+    "18": {
+      "name": "Gevgelija Municipality"
+    },
+    "19": {
+      "name": "Gostivar Municipality"
+    },
+    "20": {
+      "name": "Gradsko Municipality"
+    },
+    "22": {
+      "name": "Debarca Municipality"
+    },
+    "23": {
+      "name": "Delčevo Municipality"
+    },
+    "24": {
+      "name": "Demir Kapija Municipality"
+    },
+    "25": {
+      "name": "Demir Hisar Municipality"
+    },
+    "26": {
+      "name": "Dojran Municipality"
+    },
+    "27": {
+      "name": "Dolneni Municipality"
+    },
+    "28": {
+      "name": "Drugovo Municipality"
+    },
+    "29": {
+      "name": "Gjorče Petrov Municipality"
+    },
+    "30": {
+      "name": "Želino Municipality"
+    },
+    "31": {
+      "name": "Zajas Municipality"
+    },
+    "32": {
+      "name": "Zelenikovo Municipality"
+    },
+    "33": {
+      "name": "Zrnovci Municipality"
+    },
+    "34": {
+      "name": "Ilinden Municipality"
+    },
+    "35": {
+      "name": "Jegunovce Municipality"
+    },
+    "36": {
+      "name": "Kavadarci Municipality"
+    },
+    "37": {
+      "name": "Karbinci"
+    },
+    "38": {
+      "name": "Karpoš Municipality"
+    },
+    "39": {
+      "name": "Kisela Voda Municipality"
+    },
+    "40": {
+      "name": "Kičevo Municipality"
+    },
+    "41": {
+      "name": "Konče Municipality"
+    },
+    "42": {
+      "name": "Kočani Municipality"
+    },
+    "43": {
+      "name": "Kratovo Municipality"
+    },
+    "44": {
+      "name": "Kriva Palanka Municipality"
+    },
+    "45": {
+      "name": "Krivogaštani Municipality"
+    },
+    "46": {
+      "name": "Kruševo Municipality"
+    },
+    "47": {
+      "name": "Kumanovo Municipality"
+    },
+    "48": {
+      "name": "Lipkovo Municipality"
+    },
+    "49": {
+      "name": "Lozovo Municipality"
+    },
+    "50": {
+      "name": "Mavrovo and Rostuša Municipality"
+    },
+    "51": {
+      "name": "Makedonska Kamenica Municipality"
+    },
+    "52": {
+      "name": "Makedonski Brod Municipality"
+    },
+    "53": {
+      "name": "Mogila Municipality"
+    },
+    "54": {
+      "name": "Negotino Municipality"
+    },
+    "55": {
+      "name": "Novaci Municipality"
+    },
+    "56": {
+      "name": "Novo Selo Municipality"
+    },
+    "57": {
+      "name": "Oslomej Municipality"
+    },
+    "58": {
+      "name": "Ohrid Municipality"
+    },
+    "59": {
+      "name": "Petrovec Municipality"
+    },
+    "60": {
+      "name": "Pehčevo Municipality"
+    },
+    "61": {
+      "name": "Plasnica Municipality"
+    },
+    "62": {
+      "name": "Prilep Municipality"
+    },
+    "63": {
+      "name": "Probištip Municipality"
+    },
+    "64": {
+      "name": "Radoviš Municipality"
+    },
+    "65": {
+      "name": "Rankovce Municipality"
+    },
+    "66": {
+      "name": "Resen Municipality"
+    },
+    "67": {
+      "name": "Rosoman Municipality"
+    },
+    "68": {
+      "name": "Saraj Municipality"
+    },
+    "69": {
+      "name": "Sveti Nikole Municipality"
+    },
+    "70": {
+      "name": "Sopište Municipality"
+    },
+    "71": {
+      "name": "Staro Nagoričane Municipality"
+    },
+    "72": {
+      "name": "Struga Municipality"
+    },
+    "73": {
+      "name": "Strumica Municipality"
+    },
+    "74": {
+      "name": "Studeničani Municipality"
+    },
+    "75": {
+      "name": "Tearce Municipality"
+    },
+    "76": {
+      "name": "Tetovo Municipality"
+    },
+    "77": {
+      "name": "Centar Municipality"
+    },
+    "78": {
+      "name": "Centar Župa Municipality"
+    },
+    "79": {
+      "name": "Čair Municipality"
+    },
+    "80": {
+      "name": "Čaška Municipality"
+    },
+    "81": {
+      "name": "Češinovo-Obleševo Municipality"
+    },
+    "82": {
+      "name": "Čučer-Sandevo Municipality"
+    },
+    "83": {
+      "name": "Štip Municipality"
+    },
+    "84": {
+      "name": "Šuto Orizari Municipality"
+    },
+    "85": {
+      "name": "Greater Skopje"
+    },
+    "01": {
+      "name": "Aerodrom Municipality"
+    },
+    "02": {
+      "name": "Aračinovo Municipality"
+    },
+    "03": {
+      "name": "Berovo Municipality"
+    },
+    "04": {
+      "name": "Bitola Municipality"
+    },
+    "05": {
+      "name": "Bogdanci Municipality"
+    },
+    "06": {
+      "name": "Bogovinje Municipality"
+    },
+    "07": {
+      "name": "Bosilovo Municipality"
+    },
+    "08": {
+      "name": "Brvenica Municipality"
+    },
+    "09": {
+      "name": "Butel Municipality"
+    }
+  }
+}

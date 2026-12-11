@@ -1,0 +1,176 @@
+{
+  "country_name": "Burkina Faso",
+  "states": {
+    "10": {
+      "name": "Nord Region, Burkina Faso"
+    },
+    "11": {
+      "name": "Plateau-Central Region"
+    },
+    "12": {
+      "name": "Sahel Region"
+    },
+    "13": {
+      "name": "Sud-Ouest Region"
+    },
+    "BAL": {
+      "name": "Balé Province"
+    },
+    "BAM": {
+      "name": "Bam Province"
+    },
+    "BAN": {
+      "name": "Banwa Province"
+    },
+    "BAZ": {
+      "name": "Bazèga Province"
+    },
+    "01": {
+      "name": "Boucle du Mouhoun Region"
+    },
+    "BGR": {
+      "name": "Bougouriba Province"
+    },
+    "BLG": {
+      "name": "Boulgou"
+    },
+    "02": {
+      "name": "Cascades Region"
+    },
+    "03": {
+      "name": "Centre"
+    },
+    "04": {
+      "name": "Centre-Est Region"
+    },
+    "05": {
+      "name": "Centre-Nord Region"
+    },
+    "06": {
+      "name": "Centre-Ouest Region"
+    },
+    "07": {
+      "name": "Centre-Sud Region"
+    },
+    "COM": {
+      "name": "Comoé Province"
+    },
+    "08": {
+      "name": "Est Region"
+    },
+    "GAN": {
+      "name": "Ganzourgou Province"
+    },
+    "GNA": {
+      "name": "Gnagna Province"
+    },
+    "GOU": {
+      "name": "Gourma Province"
+    },
+    "09": {
+      "name": "Hauts-Bassins Region"
+    },
+    "HOU": {
+      "name": "Houet Province"
+    },
+    "IOB": {
+      "name": "Ioba Province"
+    },
+    "KAD": {
+      "name": "Kadiogo Province"
+    },
+    "KEN": {
+      "name": "Kénédougou Province"
+    },
+    "KMD": {
+      "name": "Komondjari Province"
+    },
+    "KMP": {
+      "name": "Kompienga Province"
+    },
+    "KOS": {
+      "name": "Kossi Province"
+    },
+    "KOP": {
+      "name": "Koulpélogo Province"
+    },
+    "KOT": {
+      "name": "Kouritenga Province"
+    },
+    "KOW": {
+      "name": "Kourwéogo Province"
+    },
+    "LER": {
+      "name": "Léraba Province"
+    },
+    "LOR": {
+      "name": "Loroum Province"
+    },
+    "MOU": {
+      "name": "Mouhoun"
+    },
+    "NAO": {
+      "name": "Nahouri Province"
+    },
+    "NAM": {
+      "name": "Namentenga Province"
+    },
+    "NAY": {
+      "name": "Nayala Province"
+    },
+    "NOU": {
+      "name": "Noumbiel Province"
+    },
+    "OUB": {
+      "name": "Oubritenga Province"
+    },
+    "OUD": {
+      "name": "Oudalan Province"
+    },
+    "PAS": {
+      "name": "Passoré Province"
+    },
+    "PON": {
+      "name": "Poni Province"
+    },
+    "SNG": {
+      "name": "Sanguié Province"
+    },
+    "SMT": {
+      "name": "Sanmatenga Province"
+    },
+    "SEN": {
+      "name": "Séno Province"
+    },
+    "SIS": {
+      "name": "Sissili Province"
+    },
+    "SOM": {
+      "name": "Soum Province"
+    },
+    "SOR": {
+      "name": "Sourou Province"
+    },
+    "TAP": {
+      "name": "Tapoa Province"
+    },
+    "TUI": {
+      "name": "Tuy Province"
+    },
+    "YAG": {
+      "name": "Yagha Province"
+    },
+    "YAT": {
+      "name": "Yatenga Province"
+    },
+    "ZIR": {
+      "name": "Ziro Province"
+    },
+    "ZON": {
+      "name": "Zondoma Province"
+    },
+    "ZOU": {
+      "name": "Zoundwéogo Province"
+    }
+  }
+}

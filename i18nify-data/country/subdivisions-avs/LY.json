@@ -1,0 +1,68 @@
+{
+  "country_name": "Libya",
+  "states": {
+    "WA": {
+      "name": "Al Wahat District"
+    },
+    "BA": {
+      "name": "Benghazi"
+    },
+    "DR": {
+      "name": "Derna District"
+    },
+    "GT": {
+      "name": "Ghat District"
+    },
+    "JA": {
+      "name": "Jabal al Akhdar"
+    },
+    "JG": {
+      "name": "Jabal al Gharbi District"
+    },
+    "JI": {
+      "name": "Jafara"
+    },
+    "JU": {
+      "name": "Jufra"
+    },
+    "KF": {
+      "name": "Kufra District"
+    },
+    "MJ": {
+      "name": "Marj District"
+    },
+    "MI": {
+      "name": "Misrata District"
+    },
+    "MB": {
+      "name": "Murqub"
+    },
+    "MQ": {
+      "name": "Murzuq District"
+    },
+    "NL": {
+      "name": "Nalut District"
+    },
+    "NQ": {
+      "name": "Nuqat al Khams"
+    },
+    "SB": {
+      "name": "Sabha District"
+    },
+    "SR": {
+      "name": "Sirte District"
+    },
+    "TB": {
+      "name": "Tripoli District"
+    },
+    "WD": {
+      "name": "Wadi al Hayaa District"
+    },
+    "WS": {
+      "name": "Wadi al Shatii District"
+    },
+    "ZA": {
+      "name": "Zawiya District"
+    }
+  }
+}

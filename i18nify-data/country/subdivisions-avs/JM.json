@@ -1,0 +1,47 @@
+{
+  "country_name": "Jamaica",
+  "states": {
+    "10": {
+      "name": "Westmoreland Parish"
+    },
+    "11": {
+      "name": "Saint Elizabeth Parish"
+    },
+    "12": {
+      "name": "Manchester Parish"
+    },
+    "13": {
+      "name": "Clarendon Parish"
+    },
+    "14": {
+      "name": "Saint Catherine Parish"
+    },
+    "09": {
+      "name": "Hanover Parish"
+    },
+    "01": {
+      "name": "Kingston Parish"
+    },
+    "04": {
+      "name": "Portland Parish"
+    },
+    "02": {
+      "name": "Saint Andrew"
+    },
+    "06": {
+      "name": "Saint Ann Parish"
+    },
+    "08": {
+      "name": "Saint James Parish"
+    },
+    "05": {
+      "name": "Saint Mary Parish"
+    },
+    "03": {
+      "name": "Saint Thomas Parish"
+    },
+    "07": {
+      "name": "Trelawny Parish"
+    }
+  }
+}

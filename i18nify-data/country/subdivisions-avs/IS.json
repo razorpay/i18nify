@@ -1,0 +1,29 @@
+{
+  "country_name": "Iceland",
+  "states": {
+    "1": {
+      "name": "Capital Region"
+    },
+    "2": {
+      "name": "Southern Peninsula Region"
+    },
+    "3": {
+      "name": "Western Region"
+    },
+    "4": {
+      "name": "Westfjords"
+    },
+    "5": {
+      "name": "Northwestern Region"
+    },
+    "6": {
+      "name": "Northeastern Region"
+    },
+    "7": {
+      "name": "Eastern Region"
+    },
+    "8": {
+      "name": "Southern Region"
+    }
+  }
+}

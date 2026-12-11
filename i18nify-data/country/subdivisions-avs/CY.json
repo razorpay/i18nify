@@ -1,0 +1,23 @@
+{
+  "country_name": "Cyprus",
+  "states": {
+    "04": {
+      "name": "Famagusta District (Mağusa)"
+    },
+    "06": {
+      "name": "Kyrenia District (Keryneia)"
+    },
+    "03": {
+      "name": "Larnaca District (Larnaka)"
+    },
+    "02": {
+      "name": "Limassol District (Leymasun)"
+    },
+    "01": {
+      "name": "Nicosia District (Lefkoşa)"
+    },
+    "05": {
+      "name": "Paphos District (Pafos)"
+    }
+  }
+}

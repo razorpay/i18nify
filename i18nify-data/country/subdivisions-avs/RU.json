@@ -1,0 +1,257 @@
+{
+  "country_name": "Russia",
+  "states": {
+    "ALT": {
+      "name": "Altai Krai"
+    },
+    "AL": {
+      "name": "Altai Republic"
+    },
+    "AMU": {
+      "name": "Amur Oblast"
+    },
+    "ARK": {
+      "name": "Arkhangelsk"
+    },
+    "AST": {
+      "name": "Astrakhan Oblast"
+    },
+    "BEL": {
+      "name": "Belgorod Oblast"
+    },
+    "BRY": {
+      "name": "Bryansk Oblast"
+    },
+    "CE": {
+      "name": "Chechen Republic"
+    },
+    "CHE": {
+      "name": "Chelyabinsk Oblast"
+    },
+    "CHU": {
+      "name": "Chukotka Autonomous Okrug"
+    },
+    "CU": {
+      "name": "Chuvash Republic"
+    },
+    "IRK": {
+      "name": "Irkutsk"
+    },
+    "IVA": {
+      "name": "Ivanovo Oblast"
+    },
+    "YEV": {
+      "name": "Jewish Autonomous Oblast"
+    },
+    "KB": {
+      "name": "Kabardino-Balkar Republic"
+    },
+    "KGD": {
+      "name": "Kaliningrad"
+    },
+    "KLU": {
+      "name": "Kaluga Oblast"
+    },
+    "KAM": {
+      "name": "Kamchatka Krai"
+    },
+    "KC": {
+      "name": "Karachay-Cherkess Republic"
+    },
+    "KEM": {
+      "name": "Kemerovo Oblast"
+    },
+    "KHA": {
+      "name": "Khabarovsk Krai"
+    },
+    "KHM": {
+      "name": "Khanty-Mansi Autonomous Okrug"
+    },
+    "KIR": {
+      "name": "Kirov Oblast"
+    },
+    "KO": {
+      "name": "Komi Republic"
+    },
+    "KOS": {
+      "name": "Kostroma Oblast"
+    },
+    "KDA": {
+      "name": "Krasnodar Krai"
+    },
+    "KYA": {
+      "name": "Krasnoyarsk Krai"
+    },
+    "KGN": {
+      "name": "Kurgan Oblast"
+    },
+    "KRS": {
+      "name": "Kursk Oblast"
+    },
+    "LEN": {
+      "name": "Leningrad Oblast"
+    },
+    "LIP": {
+      "name": "Lipetsk Oblast"
+    },
+    "MAG": {
+      "name": "Magadan Oblast"
+    },
+    "ME": {
+      "name": "Mari El Republic"
+    },
+    "MOW": {
+      "name": "Moscow"
+    },
+    "MOS": {
+      "name": "Moscow Oblast"
+    },
+    "MUR": {
+      "name": "Murmansk Oblast"
+    },
+    "NEN": {
+      "name": "Nenets Autonomous Okrug"
+    },
+    "NIZ": {
+      "name": "Nizhny Novgorod Oblast"
+    },
+    "NGR": {
+      "name": "Novgorod Oblast"
+    },
+    "NVS": {
+      "name": "Novosibirsk"
+    },
+    "OMS": {
+      "name": "Omsk Oblast"
+    },
+    "ORE": {
+      "name": "Orenburg Oblast"
+    },
+    "ORL": {
+      "name": "Oryol Oblast"
+    },
+    "PNZ": {
+      "name": "Penza Oblast"
+    },
+    "PER": {
+      "name": "Perm Krai"
+    },
+    "PRI": {
+      "name": "Primorsky Krai"
+    },
+    "PSK": {
+      "name": "Pskov Oblast"
+    },
+    "AD": {
+      "name": "Republic of Adygea"
+    },
+    "BA": {
+      "name": "Republic of Bashkortostan"
+    },
+    "BU": {
+      "name": "Republic of Buryatia"
+    },
+    "DA": {
+      "name": "Republic of Dagestan"
+    },
+    "IN": {
+      "name": "Republic of Ingushetia"
+    },
+    "KL": {
+      "name": "Republic of Kalmykia"
+    },
+    "KR": {
+      "name": "Republic of Karelia"
+    },
+    "KK": {
+      "name": "Republic of Khakassia"
+    },
+    "MO": {
+      "name": "Republic of Mordovia"
+    },
+    "SE": {
+      "name": "Republic of North Ossetia-Alania"
+    },
+    "TA": {
+      "name": "Republic of Tatarstan"
+    },
+    "ROS": {
+      "name": "Rostov Oblast"
+    },
+    "RYA": {
+      "name": "Ryazan Oblast"
+    },
+    "SPE": {
+      "name": "Saint Petersburg"
+    },
+    "SA": {
+      "name": "Sakha Republic"
+    },
+    "SAK": {
+      "name": "Sakhalin"
+    },
+    "SAM": {
+      "name": "Samara Oblast"
+    },
+    "SAR": {
+      "name": "Saratov Oblast"
+    },
+    "UA-40": {
+      "name": "Sevastopol"
+    },
+    "SMO": {
+      "name": "Smolensk Oblast"
+    },
+    "STA": {
+      "name": "Stavropol Krai"
+    },
+    "SVE": {
+      "name": "Sverdlovsk"
+    },
+    "TAM": {
+      "name": "Tambov Oblast"
+    },
+    "TOM": {
+      "name": "Tomsk Oblast"
+    },
+    "TUL": {
+      "name": "Tula Oblast"
+    },
+    "TY": {
+      "name": "Tuva Republic"
+    },
+    "TVE": {
+      "name": "Tver Oblast"
+    },
+    "TYU": {
+      "name": "Tyumen Oblast"
+    },
+    "UD": {
+      "name": "Udmurt Republic"
+    },
+    "ULY": {
+      "name": "Ulyanovsk Oblast"
+    },
+    "VLA": {
+      "name": "Vladimir Oblast"
+    },
+    "VGG": {
+      "name": "Volgograd Oblast"
+    },
+    "VLG": {
+      "name": "Vologda Oblast"
+    },
+    "VOR": {
+      "name": "Voronezh Oblast"
+    },
+    "YAN": {
+      "name": "Yamalo-Nenets Autonomous Okrug"
+    },
+    "YAR": {
+      "name": "Yaroslavl Oblast"
+    },
+    "ZAB": {
+      "name": "Zabaykalsky Krai"
+    }
+  }
+}

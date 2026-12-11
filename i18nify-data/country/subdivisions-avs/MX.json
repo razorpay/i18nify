@@ -1,0 +1,101 @@
+{
+  "country_name": "Mexico",
+  "states": {
+    "AGU": {
+      "name": "Aguascalientes"
+    },
+    "BCN": {
+      "name": "Baja California"
+    },
+    "BCS": {
+      "name": "Baja California Sur"
+    },
+    "CAM": {
+      "name": "Campeche"
+    },
+    "CHP": {
+      "name": "Chiapas"
+    },
+    "CHH": {
+      "name": "Chihuahua"
+    },
+    "COA": {
+      "name": "Coahuila"
+    },
+    "COL": {
+      "name": "Colima"
+    },
+    "DUR": {
+      "name": "Durango"
+    },
+    "GUA": {
+      "name": "Guanajuato"
+    },
+    "GRO": {
+      "name": "Guerrero"
+    },
+    "HID": {
+      "name": "Hidalgo"
+    },
+    "JAL": {
+      "name": "Jalisco"
+    },
+    "MEX": {
+      "name": "México"
+    },
+    "CMX": {
+      "name": "Mexico City"
+    },
+    "MIC": {
+      "name": "Michoacán"
+    },
+    "MOR": {
+      "name": "Morelos"
+    },
+    "NAY": {
+      "name": "Nayarit"
+    },
+    "NLE": {
+      "name": "Nuevo León"
+    },
+    "OAX": {
+      "name": "Oaxaca"
+    },
+    "PUE": {
+      "name": "Puebla"
+    },
+    "QUE": {
+      "name": "Querétaro"
+    },
+    "ROO": {
+      "name": "Quintana Roo"
+    },
+    "SLP": {
+      "name": "San Luis Potosí"
+    },
+    "SIN": {
+      "name": "Sinaloa"
+    },
+    "SON": {
+      "name": "Sonora"
+    },
+    "TAB": {
+      "name": "Tabasco"
+    },
+    "TAM": {
+      "name": "Tamaulipas"
+    },
+    "TLA": {
+      "name": "Tlaxcala"
+    },
+    "VER": {
+      "name": "Veracruz"
+    },
+    "YUC": {
+      "name": "Yucatán"
+    },
+    "ZAC": {
+      "name": "Zacatecas"
+    }
+  }
+}

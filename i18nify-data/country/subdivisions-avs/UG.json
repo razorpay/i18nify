@@ -1,0 +1,380 @@
+{
+  "country_name": "Uganda",
+  "states": {
+    "101": {
+      "name": "Kalangala District"
+    },
+    "102": {
+      "name": "Kampala District"
+    },
+    "103": {
+      "name": "Kiboga District"
+    },
+    "104": {
+      "name": "Luwero District"
+    },
+    "105": {
+      "name": "Masaka District"
+    },
+    "106": {
+      "name": "Mpigi District"
+    },
+    "107": {
+      "name": "Mubende District"
+    },
+    "108": {
+      "name": "Mukono District"
+    },
+    "109": {
+      "name": "Nakasongola District"
+    },
+    "110": {
+      "name": "Rakai District"
+    },
+    "111": {
+      "name": "Sembabule District"
+    },
+    "112": {
+      "name": "Kayunga District"
+    },
+    "113": {
+      "name": "Wakiso District"
+    },
+    "114": {
+      "name": "Lyantonde District"
+    },
+    "115": {
+      "name": "Mityana District"
+    },
+    "116": {
+      "name": "Nakaseke District"
+    },
+    "117": {
+      "name": "Buikwe District"
+    },
+    "118": {
+      "name": "Bukomansimbi District"
+    },
+    "119": {
+      "name": "Butambala District"
+    },
+    "120": {
+      "name": "Buvuma District"
+    },
+    "121": {
+      "name": "Gomba District"
+    },
+    "122": {
+      "name": "Kalungu District"
+    },
+    "123": {
+      "name": "Kyankwanzi District"
+    },
+    "124": {
+      "name": "Lwengo District"
+    },
+    "125": {
+      "name": "Kyotera District"
+    },
+    "201": {
+      "name": "Bugiri District"
+    },
+    "202": {
+      "name": "Busia District"
+    },
+    "203": {
+      "name": "Iganga District"
+    },
+    "204": {
+      "name": "Jinja District"
+    },
+    "205": {
+      "name": "Kamuli District"
+    },
+    "206": {
+      "name": "Kapchorwa District"
+    },
+    "207": {
+      "name": "Katakwi District"
+    },
+    "208": {
+      "name": "Kumi District"
+    },
+    "209": {
+      "name": "Mbale District"
+    },
+    "210": {
+      "name": "Pallisa District"
+    },
+    "211": {
+      "name": "Soroti District"
+    },
+    "212": {
+      "name": "Tororo District"
+    },
+    "213": {
+      "name": "Kaberamaido District"
+    },
+    "214": {
+      "name": "Mayuge District"
+    },
+    "215": {
+      "name": "Sironko District"
+    },
+    "216": {
+      "name": "Amuria District"
+    },
+    "217": {
+      "name": "Budaka District"
+    },
+    "218": {
+      "name": "Bududa District"
+    },
+    "219": {
+      "name": "Bukedea District"
+    },
+    "220": {
+      "name": "Bukwo District"
+    },
+    "221": {
+      "name": "Butaleja District"
+    },
+    "222": {
+      "name": "Kaliro District"
+    },
+    "223": {
+      "name": "Manafwa District"
+    },
+    "224": {
+      "name": "Namutumba District"
+    },
+    "225": {
+      "name": "Bulambuli District"
+    },
+    "226": {
+      "name": "Buyende District"
+    },
+    "227": {
+      "name": "Kibuku District"
+    },
+    "228": {
+      "name": "Kween District"
+    },
+    "229": {
+      "name": "Luuka District"
+    },
+    "230": {
+      "name": "Namayingo District"
+    },
+    "231": {
+      "name": "Ngora District"
+    },
+    "232": {
+      "name": "Serere District"
+    },
+    "233": {
+      "name": "Butebo District"
+    },
+    "234": {
+      "name": "Namisindwa District"
+    },
+    "301": {
+      "name": "Adjumani District"
+    },
+    "302": {
+      "name": "Apac District"
+    },
+    "303": {
+      "name": "Arua District"
+    },
+    "304": {
+      "name": "Gulu District"
+    },
+    "305": {
+      "name": "Kitgum District"
+    },
+    "306": {
+      "name": "Kotido District"
+    },
+    "307": {
+      "name": "Lira District"
+    },
+    "308": {
+      "name": "Moroto District"
+    },
+    "309": {
+      "name": "Moyo District"
+    },
+    "310": {
+      "name": "Nebbi District"
+    },
+    "311": {
+      "name": "Nakapiripirit District"
+    },
+    "312": {
+      "name": "Pader District"
+    },
+    "313": {
+      "name": "Yumbe District"
+    },
+    "314": {
+      "name": "Abim District"
+    },
+    "315": {
+      "name": "Amolatar District"
+    },
+    "316": {
+      "name": "Amuru District"
+    },
+    "317": {
+      "name": "Dokolo District"
+    },
+    "318": {
+      "name": "Kaabong District"
+    },
+    "319": {
+      "name": "Koboko District"
+    },
+    "320": {
+      "name": "Maracha District"
+    },
+    "321": {
+      "name": "Oyam District"
+    },
+    "322": {
+      "name": "Agago District"
+    },
+    "323": {
+      "name": "Alebtong District"
+    },
+    "324": {
+      "name": "Amudat District"
+    },
+    "325": {
+      "name": "Kole District"
+    },
+    "326": {
+      "name": "Lamwo District"
+    },
+    "327": {
+      "name": "Napak District"
+    },
+    "328": {
+      "name": "Nwoya District"
+    },
+    "329": {
+      "name": "Otuke District"
+    },
+    "330": {
+      "name": "Zombo District"
+    },
+    "331": {
+      "name": "Omoro District"
+    },
+    "332": {
+      "name": "Pakwach District"
+    },
+    "401": {
+      "name": "Bundibugyo District"
+    },
+    "402": {
+      "name": "Bushenyi District"
+    },
+    "404": {
+      "name": "Kabale District"
+    },
+    "405": {
+      "name": "Kabarole District"
+    },
+    "406": {
+      "name": "Kasese District"
+    },
+    "407": {
+      "name": "Kibaale District"
+    },
+    "408": {
+      "name": "Kisoro District"
+    },
+    "409": {
+      "name": "Masindi District"
+    },
+    "410": {
+      "name": "Mbarara District"
+    },
+    "411": {
+      "name": "Ntungamo District"
+    },
+    "412": {
+      "name": "Rukungiri District"
+    },
+    "413": {
+      "name": "Kamwenge District"
+    },
+    "414": {
+      "name": "Kanungu District"
+    },
+    "415": {
+      "name": "Kyenjojo District"
+    },
+    "416": {
+      "name": "Buliisa District"
+    },
+    "417": {
+      "name": "Ibanda District"
+    },
+    "418": {
+      "name": "Isingiro District"
+    },
+    "419": {
+      "name": "Kiruhura District"
+    },
+    "420": {
+      "name": "Buhweju District"
+    },
+    "421": {
+      "name": "Kiryandongo District"
+    },
+    "422": {
+      "name": "Kyegegwa District"
+    },
+    "423": {
+      "name": "Mitooma District"
+    },
+    "424": {
+      "name": "Ntoroko District"
+    },
+    "425": {
+      "name": "Rubirizi District"
+    },
+    "426": {
+      "name": "Sheema District"
+    },
+    "427": {
+      "name": "Kagadi District"
+    },
+    "428": {
+      "name": "Kakumiro District"
+    },
+    "429": {
+      "name": "Rubanda District"
+    },
+    "430": {
+      "name": "Bunyangabu District"
+    },
+    "431": {
+      "name": "Rukiga District"
+    },
+    "C": {
+      "name": "Central Region"
+    },
+    "E": {
+      "name": "Eastern Region"
+    },
+    "N": {
+      "name": "Northern Region"
+    },
+    "W": {
+      "name": "Western Region"
+    }
+  }
+}

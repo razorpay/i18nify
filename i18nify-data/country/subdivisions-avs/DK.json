@@ -1,0 +1,20 @@
+{
+  "country_name": "Denmark",
+  "states": {
+    "81": {
+      "name": "North Denmark Region"
+    },
+    "82": {
+      "name": "Central Denmark Region"
+    },
+    "83": {
+      "name": "Region of Southern Denmark"
+    },
+    "84": {
+      "name": "Capital Region of Denmark"
+    },
+    "85": {
+      "name": "Region Zealand"
+    }
+  }
+}

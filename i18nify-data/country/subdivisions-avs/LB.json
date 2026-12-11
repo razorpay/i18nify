@@ -1,0 +1,29 @@
+{
+  "country_name": "Lebanon",
+  "states": {
+    "AK": {
+      "name": "Akkar Governorate"
+    },
+    "BH": {
+      "name": "Baalbek-Hermel Governorate"
+    },
+    "BA": {
+      "name": "Beirut Governorate"
+    },
+    "BI": {
+      "name": "Beqaa Governorate"
+    },
+    "JL": {
+      "name": "Mount Lebanon Governorate"
+    },
+    "NA": {
+      "name": "Nabatieh Governorate"
+    },
+    "AS": {
+      "name": "North Governorate"
+    },
+    "JA": {
+      "name": "South Governorate"
+    }
+  }
+}

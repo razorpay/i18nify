@@ -1,0 +1,47 @@
+{
+  "country_name": "Namibia",
+  "states": {
+    "ER": {
+      "name": "Erongo Region"
+    },
+    "HA": {
+      "name": "Hardap Region"
+    },
+    "KA": {
+      "name": "Karas Region"
+    },
+    "KE": {
+      "name": "Kavango East Region"
+    },
+    "KW": {
+      "name": "Kavango West Region"
+    },
+    "KH": {
+      "name": "Khomas Region"
+    },
+    "KU": {
+      "name": "Kunene Region"
+    },
+    "OW": {
+      "name": "Ohangwena Region"
+    },
+    "OH": {
+      "name": "Omaheke Region"
+    },
+    "OS": {
+      "name": "Omusati Region"
+    },
+    "ON": {
+      "name": "Oshana Region"
+    },
+    "OT": {
+      "name": "Oshikoto Region"
+    },
+    "OD": {
+      "name": "Otjozondjupa Region"
+    },
+    "CA": {
+      "name": "Zambezi Region"
+    }
+  }
+}

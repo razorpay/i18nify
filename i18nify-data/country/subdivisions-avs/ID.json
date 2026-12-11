@@ -1,0 +1,107 @@
+{
+  "country_name": "Indonesia",
+  "states": {
+    "AC": {
+      "name": "Aceh"
+    },
+    "BA": {
+      "name": "Bali"
+    },
+    "BT": {
+      "name": "Banten"
+    },
+    "BE": {
+      "name": "Bengkulu"
+    },
+    "YO": {
+      "name": "DI Yogyakarta"
+    },
+    "JK": {
+      "name": "DKI Jakarta"
+    },
+    "GO": {
+      "name": "Gorontalo"
+    },
+    "JA": {
+      "name": "Jambi"
+    },
+    "JB": {
+      "name": "Jawa Barat"
+    },
+    "JT": {
+      "name": "Jawa Tengah"
+    },
+    "JI": {
+      "name": "Jawa Timur"
+    },
+    "KA": {
+      "name": "Kalimantan Barat"
+    },
+    "KS": {
+      "name": "Kalimantan Selatan"
+    },
+    "KT": {
+      "name": "Kalimantan Tengah"
+    },
+    "KI": {
+      "name": "Kalimantan Timur"
+    },
+    "KU": {
+      "name": "Kalimantan Utara"
+    },
+    "BB": {
+      "name": "Kepulauan Bangka Belitung"
+    },
+    "KR": {
+      "name": "Kepulauan Riau"
+    },
+    "LA": {
+      "name": "Lampung"
+    },
+    "MA": {
+      "name": "Maluku"
+    },
+    "MU": {
+      "name": "Maluku Utara"
+    },
+    "NB": {
+      "name": "Nusa Tenggara Barat"
+    },
+    "NT": {
+      "name": "Nusa Tenggara Timur"
+    },
+    "PA": {
+      "name": "Papua"
+    },
+    "PB": {
+      "name": "Papua Barat"
+    },
+    "RI": {
+      "name": "Riau"
+    },
+    "SR": {
+      "name": "Sulawesi Barat"
+    },
+    "SN": {
+      "name": "Sulawesi Selatan"
+    },
+    "ST": {
+      "name": "Sulawesi Tengah"
+    },
+    "SG": {
+      "name": "Sulawesi Tenggara"
+    },
+    "SA": {
+      "name": "Sulawesi Utara"
+    },
+    "SB": {
+      "name": "Sumatera Barat"
+    },
+    "SS": {
+      "name": "Sumatera Selatan"
+    },
+    "SU": {
+      "name": "Sumatera Utara"
+    }
+  }
+}

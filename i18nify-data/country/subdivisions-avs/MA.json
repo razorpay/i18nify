@@ -1,0 +1,266 @@
+{
+  "country_name": "Morocco",
+  "states": {
+    "10": {
+      "name": "Guelmim-Oued Noun (EH-partial)"
+    },
+    "11": {
+      "name": "Laâyoune-Sakia El Hamra (EH-partial)"
+    },
+    "12": {
+      "name": "Dakhla-Oued Ed-Dahab (EH)"
+    },
+    "AGD": {
+      "name": "Agadir-Ida-Ou-Tanane"
+    },
+    "HAO": {
+      "name": "Al Haouz"
+    },
+    "HOC": {
+      "name": "Al Hoceïma"
+    },
+    "AOU": {
+      "name": "Aousserd (EH)"
+    },
+    "ASZ": {
+      "name": "Assa-Zag (EH-partial)"
+    },
+    "AZI": {
+      "name": "Azilal"
+    },
+    "BEM": {
+      "name": "Béni Mellal"
+    },
+    "05": {
+      "name": "Béni Mellal-Khénifra"
+    },
+    "BES": {
+      "name": "Benslimane"
+    },
+    "BER": {
+      "name": "Berkane"
+    },
+    "BRR": {
+      "name": "Berrechid"
+    },
+    "BOD": {
+      "name": "Boujdour (EH)"
+    },
+    "BOM": {
+      "name": "Boulemane"
+    },
+    "CAS": {
+      "name": "Casablanca"
+    },
+    "06": {
+      "name": "Casablanca-Settat"
+    },
+    "CHE": {
+      "name": "Chefchaouen"
+    },
+    "CHI": {
+      "name": "Chichaoua"
+    },
+    "CHT": {
+      "name": "Chtouka-Ait Baha"
+    },
+    "08": {
+      "name": "Drâa-Tafilalet"
+    },
+    "DRI": {
+      "name": "Driouch"
+    },
+    "HAJ": {
+      "name": "El Hajeb"
+    },
+    "JDI": {
+      "name": "El Jadida"
+    },
+    "KES": {
+      "name": "El Kelâa des Sraghna"
+    },
+    "ERR": {
+      "name": "Errachidia"
+    },
+    "ESM": {
+      "name": "Es-Semara (EH-partial)"
+    },
+    "ESI": {
+      "name": "Essaouira"
+    },
+    "FAH": {
+      "name": "Fahs-Anjra"
+    },
+    "FES": {
+      "name": "Fès"
+    },
+    "03": {
+      "name": "Fès-Meknès"
+    },
+    "FIG": {
+      "name": "Figuig"
+    },
+    "FQH": {
+      "name": "Fquih Ben Salah"
+    },
+    "GUE": {
+      "name": "Guelmim"
+    },
+    "GUF": {
+      "name": "Guercif"
+    },
+    "IFR": {
+      "name": "Ifrane"
+    },
+    "INE": {
+      "name": "Inezgane-Ait Melloul"
+    },
+    "JRA": {
+      "name": "Jerada"
+    },
+    "KEN": {
+      "name": "Kénitra"
+    },
+    "KHE": {
+      "name": "Khémisset"
+    },
+    "KHN": {
+      "name": "Khénifra"
+    },
+    "KHO": {
+      "name": "Khouribga"
+    },
+    "02": {
+      "name": "L'Oriental"
+    },
+    "LAA": {
+      "name": "Laâyoune (EH)"
+    },
+    "LAR": {
+      "name": "Larache"
+    },
+    "MDF": {
+      "name": "M’diq-Fnideq"
+    },
+    "MAR": {
+      "name": "Marrakech"
+    },
+    "07": {
+      "name": "Marrakesh-Safi"
+    },
+    "MED": {
+      "name": "Médiouna"
+    },
+    "MEK": {
+      "name": "Meknès"
+    },
+    "MID": {
+      "name": "Midelt"
+    },
+    "MOH": {
+      "name": "Mohammadia"
+    },
+    "MOU": {
+      "name": "Moulay Yacoub"
+    },
+    "NAD": {
+      "name": "Nador"
+    },
+    "NOU": {
+      "name": "Nouaceur"
+    },
+    "OUA": {
+      "name": "Ouarzazate"
+    },
+    "OUD": {
+      "name": "Oued Ed-Dahab (EH)"
+    },
+    "OUZ": {
+      "name": "Ouezzane"
+    },
+    "OUJ": {
+      "name": "Oujda-Angad"
+    },
+    "RAB": {
+      "name": "Rabat"
+    },
+    "04": {
+      "name": "Rabat-Salé-Kénitra"
+    },
+    "REH": {
+      "name": "Rehamna"
+    },
+    "SAF": {
+      "name": "Safi"
+    },
+    "SAL": {
+      "name": "Salé"
+    },
+    "SEF": {
+      "name": "Sefrou"
+    },
+    "SET": {
+      "name": "Settat"
+    },
+    "SIB": {
+      "name": "Sidi Bennour"
+    },
+    "SIF": {
+      "name": "Sidi Ifni"
+    },
+    "SIK": {
+      "name": "Sidi Kacem"
+    },
+    "SIL": {
+      "name": "Sidi Slimane"
+    },
+    "SKH": {
+      "name": "Skhirate-Témara"
+    },
+    "09": {
+      "name": "Souss-Massa"
+    },
+    "TNT": {
+      "name": "Tan-Tan (EH-partial)"
+    },
+    "TNG": {
+      "name": "Tanger-Assilah"
+    },
+    "01": {
+      "name": "Tanger-Tétouan-Al Hoceïma"
+    },
+    "TAO": {
+      "name": "Taounate"
+    },
+    "TAI": {
+      "name": "Taourirt"
+    },
+    "TAF": {
+      "name": "Tarfaya (EH-partial)"
+    },
+    "TAR": {
+      "name": "Taroudannt"
+    },
+    "TAT": {
+      "name": "Tata"
+    },
+    "TAZ": {
+      "name": "Taza"
+    },
+    "TET": {
+      "name": "Tétouan"
+    },
+    "TIN": {
+      "name": "Tinghir"
+    },
+    "TIZ": {
+      "name": "Tiznit"
+    },
+    "YUS": {
+      "name": "Youssoufia"
+    },
+    "ZAG": {
+      "name": "Zagora"
+    }
+  }
+}

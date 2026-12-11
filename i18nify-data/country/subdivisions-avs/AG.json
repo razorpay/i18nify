@@ -1,0 +1,29 @@
+{
+  "country_name": "Antigua And Barbuda",
+  "states": {
+    "10": {
+      "name": "Barbuda"
+    },
+    "11": {
+      "name": "Redonda"
+    },
+    "03": {
+      "name": "Saint George Parish"
+    },
+    "04": {
+      "name": "Saint John Parish"
+    },
+    "05": {
+      "name": "Saint Mary Parish"
+    },
+    "06": {
+      "name": "Saint Paul Parish"
+    },
+    "07": {
+      "name": "Saint Peter Parish"
+    },
+    "08": {
+      "name": "Saint Philip Parish"
+    }
+  }
+}

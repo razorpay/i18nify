@@ -1,0 +1,20 @@
+{
+  "country_name": "Bahrain",
+  "states": {
+    "13": {
+      "name": "Capital Governorate"
+    },
+    "14": {
+      "name": "Southern Governorate"
+    },
+    "15": {
+      "name": "Muharraq Governorate"
+    },
+    "16": {
+      "name": "Central Governorate"
+    },
+    "17": {
+      "name": "Northern Governorate"
+    }
+  }
+}

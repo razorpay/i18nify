@@ -1,0 +1,68 @@
+{
+  "country_name": "Yemen",
+  "states": {
+    "AD": {
+      "name": "'Adan Governorate"
+    },
+    "AM": {
+      "name": "'Amran Governorate"
+    },
+    "AB": {
+      "name": "Abyan Governorate"
+    },
+    "BA": {
+      "name": "Al Bayda' Governorate"
+    },
+    "HU": {
+      "name": "Al Hudaydah Governorate"
+    },
+    "JA": {
+      "name": "Al Jawf Governorate"
+    },
+    "MR": {
+      "name": "Al Mahrah Governorate"
+    },
+    "MW": {
+      "name": "Al Mahwit Governorate"
+    },
+    "DH": {
+      "name": "Dhamar Governorate"
+    },
+    "HD": {
+      "name": "Hadhramaut Governorate"
+    },
+    "HJ": {
+      "name": "Hajjah Governorate"
+    },
+    "IB": {
+      "name": "Ibb Governorate"
+    },
+    "LA": {
+      "name": "Lahij Governorate"
+    },
+    "MA": {
+      "name": "Ma'rib Governorate"
+    },
+    "RA": {
+      "name": "Raymah Governorate"
+    },
+    "SD": {
+      "name": "Saada Governorate"
+    },
+    "SA": {
+      "name": "Sana'a"
+    },
+    "SN": {
+      "name": "Sana'a Governorate"
+    },
+    "SH": {
+      "name": "Shabwah Governorate"
+    },
+    "SU": {
+      "name": "Socotra Governorate"
+    },
+    "TA": {
+      "name": "Ta'izz Governorate"
+    }
+  }
+}

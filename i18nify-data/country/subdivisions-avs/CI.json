@@ -1,0 +1,98 @@
+{
+  "country_name": "Cote D'Ivoire (Ivory Coast)",
+  "states": {
+    "10": {
+      "name": "Denguélé Region"
+    },
+    "11": {
+      "name": "N'zi-Comoé"
+    },
+    "12": {
+      "name": "Marahoué Region"
+    },
+    "13": {
+      "name": "Sud-Comoé"
+    },
+    "14": {
+      "name": "Worodougou"
+    },
+    "15": {
+      "name": "Sud-Bandama"
+    },
+    "16": {
+      "name": "Agnéby"
+    },
+    "17": {
+      "name": "Bafing Region"
+    },
+    "18": {
+      "name": "Fromager"
+    },
+    "19": {
+      "name": "Moyen-Cavally"
+    },
+    "AB": {
+      "name": "Abidjan"
+    },
+    "BS": {
+      "name": "Bas-Sassandra District"
+    },
+    "09": {
+      "name": "Bas-Sassandra Region"
+    },
+    "CM": {
+      "name": "Comoé District"
+    },
+    "DN": {
+      "name": "Denguélé District"
+    },
+    "06": {
+      "name": "Dix-Huit Montagnes"
+    },
+    "GD": {
+      "name": "Gôh-Djiboua District"
+    },
+    "02": {
+      "name": "Haut-Sassandra"
+    },
+    "LC": {
+      "name": "Lacs District"
+    },
+    "07": {
+      "name": "Lacs Region"
+    },
+    "LG": {
+      "name": "Lagunes District"
+    },
+    "01": {
+      "name": "Lagunes region"
+    },
+    "MG": {
+      "name": "Montagnes District"
+    },
+    "05": {
+      "name": "Moyen-Comoé"
+    },
+    "SM": {
+      "name": "Sassandra-Marahoué District"
+    },
+    "03": {
+      "name": "Savanes Region"
+    },
+    "VB": {
+      "name": "Vallée du Bandama District"
+    },
+    "04": {
+      "name": "Vallée du Bandama Region"
+    },
+    "WR": {
+      "name": "Woroba District"
+    },
+    "YM": {
+      "name": "Yamoussoukro"
+    },
+    "ZZ": {
+      "name": "Zanzan Region"
+    }
+  }
+}

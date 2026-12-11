@@ -1,0 +1,26 @@
+{
+  "country_name": "Kosovo",
+  "states": {
+    "XDG": {
+      "name": "Đakovica District (Gjakove)"
+    },
+    "XGJ": {
+      "name": "Gjilan District"
+    },
+    "XKM": {
+      "name": "Kosovska Mitrovica District"
+    },
+    "XPE": {
+      "name": "Peć District"
+    },
+    "XPI": {
+      "name": "Pristina (Priştine)"
+    },
+    "XPR": {
+      "name": "Prizren District"
+    },
+    "XUF": {
+      "name": "Uroševac District (Ferizaj)"
+    }
+  }
+}

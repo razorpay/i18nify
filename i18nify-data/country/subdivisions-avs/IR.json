@@ -1,0 +1,98 @@
+{
+  "country_name": "Iran",
+  "states": {
+    "10": {
+      "name": "Isfahan Province"
+    },
+    "11": {
+      "name": "Sistan and Baluchestan"
+    },
+    "12": {
+      "name": "Kurdistan Province"
+    },
+    "13": {
+      "name": "Hamadan Province"
+    },
+    "14": {
+      "name": "Chaharmahal and Bakhtiari Province"
+    },
+    "15": {
+      "name": "Lorestan Province"
+    },
+    "16": {
+      "name": "Ilam Province"
+    },
+    "17": {
+      "name": "Kohgiluyeh and Boyer-Ahmad Province"
+    },
+    "18": {
+      "name": "Bushehr Province"
+    },
+    "19": {
+      "name": "Zanjan Province"
+    },
+    "20": {
+      "name": "Semnan Province"
+    },
+    "21": {
+      "name": "Yazd Province"
+    },
+    "22": {
+      "name": "Hormozgan Province"
+    },
+    "23": {
+      "name": "Tehran Province"
+    },
+    "24": {
+      "name": "Ardabil Province"
+    },
+    "25": {
+      "name": "Qom Province"
+    },
+    "26": {
+      "name": "Qazvin Province"
+    },
+    "27": {
+      "name": "Golestan Province"
+    },
+    "28": {
+      "name": "North Khorasan Province"
+    },
+    "29": {
+      "name": "South Khorasan Province"
+    },
+    "30": {
+      "name": "Alborz Province"
+    },
+    "03": {
+      "name": "East Azerbaijan Province"
+    },
+    "07": {
+      "name": "Fars Province"
+    },
+    "01": {
+      "name": "Gilan Province"
+    },
+    "08": {
+      "name": "Kerman Province"
+    },
+    "05": {
+      "name": "Kermanshah Province"
+    },
+    "06": {
+      "name": "Khuzestan Province"
+    },
+    "00": {
+      "name": "Markazi Province"
+    },
+    "02": {
+      "name": "Mazandaran Province"
+    },
+    "09": {
+      "name": "Razavi Khorasan Province"
+    },
+    "04": {
+      "name": "West Azarbaijan Province"
+    }
+  }
+}

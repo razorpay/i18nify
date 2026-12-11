@@ -1,0 +1,38 @@
+{
+  "country_name": "North Korea",
+  "states": {
+    "10": {
+      "name": "Ryanggang Province"
+    },
+    "13": {
+      "name": "Rason"
+    },
+    "04": {
+      "name": "Chagang Province"
+    },
+    "07": {
+      "name": "Kangwon Province"
+    },
+    "09": {
+      "name": "North Hamgyong Province"
+    },
+    "06": {
+      "name": "North Hwanghae Province"
+    },
+    "03": {
+      "name": "North Pyongan Province"
+    },
+    "01": {
+      "name": "Pyongyang"
+    },
+    "08": {
+      "name": "South Hamgyong Province"
+    },
+    "05": {
+      "name": "South Hwanghae Province"
+    },
+    "02": {
+      "name": "South Pyongan Province"
+    }
+  }
+}

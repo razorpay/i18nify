@@ -1,0 +1,35 @@
+{
+  "country_name": "Dominica",
+  "states": {
+    "10": {
+      "name": "Saint Paul Parish"
+    },
+    "11": {
+      "name": "Saint Peter Parish"
+    },
+    "02": {
+      "name": "Saint Andrew Parish"
+    },
+    "03": {
+      "name": "Saint David Parish"
+    },
+    "04": {
+      "name": "Saint George Parish"
+    },
+    "05": {
+      "name": "Saint John Parish"
+    },
+    "06": {
+      "name": "Saint Joseph Parish"
+    },
+    "07": {
+      "name": "Saint Luke Parish"
+    },
+    "08": {
+      "name": "Saint Mark Parish"
+    },
+    "09": {
+      "name": "Saint Patrick Parish"
+    }
+  }
+}

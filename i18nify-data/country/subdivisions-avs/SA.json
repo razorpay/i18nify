@@ -1,0 +1,44 @@
+{
+  "country_name": "Saudi Arabia",
+  "states": {
+    "10": {
+      "name": "Najran"
+    },
+    "11": {
+      "name": "Al Bahah"
+    },
+    "12": {
+      "name": "Al Jawf"
+    },
+    "14": {
+      "name": "'Asir"
+    },
+    "03": {
+      "name": "Al Madinah"
+    },
+    "05": {
+      "name": "Al-Qassim"
+    },
+    "04": {
+      "name": "Eastern Province"
+    },
+    "06": {
+      "name": "Ha'il"
+    },
+    "09": {
+      "name": "Jizan"
+    },
+    "02": {
+      "name": "Makkah"
+    },
+    "08": {
+      "name": "Northern Borders"
+    },
+    "01": {
+      "name": "Riyadh"
+    },
+    "07": {
+      "name": "Tabuk"
+    }
+  }
+}

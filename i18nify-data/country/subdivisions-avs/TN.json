@@ -1,0 +1,74 @@
+{
+  "country_name": "Tunisia",
+  "states": {
+    "11": {
+      "name": "Tunis Governorate"
+    },
+    "12": {
+      "name": "Ariana Governorate"
+    },
+    "13": {
+      "name": "Ben Arous Governorate"
+    },
+    "14": {
+      "name": "Manouba Governorate"
+    },
+    "22": {
+      "name": "Zaghouan Governorate"
+    },
+    "23": {
+      "name": "Bizerte Governorate"
+    },
+    "31": {
+      "name": "Kassrine"
+    },
+    "32": {
+      "name": "Jendouba Governorate"
+    },
+    "33": {
+      "name": "Kef Governorate"
+    },
+    "34": {
+      "name": "Siliana Governorate"
+    },
+    "41": {
+      "name": "Kairouan Governorate"
+    },
+    "42": {
+      "name": "Kasserine Governorate"
+    },
+    "43": {
+      "name": "Sidi Bouzid Governorate"
+    },
+    "51": {
+      "name": "Sousse Governorate"
+    },
+    "52": {
+      "name": "Monastir Governorate"
+    },
+    "53": {
+      "name": "Mahdia Governorate"
+    },
+    "61": {
+      "name": "Sfax Governorate"
+    },
+    "71": {
+      "name": "Gafsa Governorate"
+    },
+    "72": {
+      "name": "Tozeur Governorate"
+    },
+    "73": {
+      "name": "Kebili Governorate"
+    },
+    "81": {
+      "name": "Gabès Governorate"
+    },
+    "82": {
+      "name": "Medenine Governorate"
+    },
+    "83": {
+      "name": "Tataouine Governorate"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "country_name": "Brunei",
+  "states": {
+    "BE": {
+      "name": "Belait District"
+    },
+    "BM": {
+      "name": "Brunei-Muara District"
+    },
+    "TE": {
+      "name": "Temburong District"
+    },
+    "TU": {
+      "name": "Tutong District"
+    }
+  }
+}

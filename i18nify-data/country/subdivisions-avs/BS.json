@@ -1,0 +1,131 @@
+{
+  "country_name": "Bahamas The",
+  "states": {
+    "AK": {
+      "name": "Acklins"
+    },
+    "AC": {
+      "name": "Acklins and Crooked Islands"
+    },
+    "BY": {
+      "name": "Berry Islands"
+    },
+    "BI": {
+      "name": "Bimini"
+    },
+    "BP": {
+      "name": "Black Point"
+    },
+    "CI": {
+      "name": "Cat Island"
+    },
+    "CO": {
+      "name": "Central Abaco"
+    },
+    "CS": {
+      "name": "Central Andros"
+    },
+    "CE": {
+      "name": "Central Eleuthera"
+    },
+    "CK": {
+      "name": "Crooked Island"
+    },
+    "EG": {
+      "name": "East Grand Bahama"
+    },
+    "EX": {
+      "name": "Exuma"
+    },
+    "FP": {
+      "name": "Freeport"
+    },
+    "FC": {
+      "name": "Fresh Creek"
+    },
+    "GH": {
+      "name": "Governor's Harbour"
+    },
+    "GC": {
+      "name": "Grand Cay"
+    },
+    "GT": {
+      "name": "Green Turtle Cay"
+    },
+    "HI": {
+      "name": "Harbour Island"
+    },
+    "HR": {
+      "name": "High Rock"
+    },
+    "HT": {
+      "name": "Hope Town"
+    },
+    "IN": {
+      "name": "Inagua"
+    },
+    "KB": {
+      "name": "Kemps Bay"
+    },
+    "LI": {
+      "name": "Long Island"
+    },
+    "MC": {
+      "name": "Mangrove Cay"
+    },
+    "MH": {
+      "name": "Marsh Harbour"
+    },
+    "MG": {
+      "name": "Mayaguana District"
+    },
+    "NP": {
+      "name": "New Providence"
+    },
+    "NB": {
+      "name": "Nichollstown and Berry Islands"
+    },
+    "NO": {
+      "name": "North Abaco"
+    },
+    "NS": {
+      "name": "North Andros"
+    },
+    "NE": {
+      "name": "North Eleuthera"
+    },
+    "RI": {
+      "name": "Ragged Island"
+    },
+    "RS": {
+      "name": "Rock Sound"
+    },
+    "RC": {
+      "name": "Rum Cay District"
+    },
+    "SR": {
+      "name": "San Salvador and Rum Cay"
+    },
+    "SS": {
+      "name": "San Salvador Island"
+    },
+    "SP": {
+      "name": "Sandy Point"
+    },
+    "SO": {
+      "name": "South Abaco"
+    },
+    "SA": {
+      "name": "South Andros"
+    },
+    "SE": {
+      "name": "South Eleuthera"
+    },
+    "SW": {
+      "name": "Spanish Wells"
+    },
+    "WG": {
+      "name": "West Grand Bahama"
+    }
+  }
+}
