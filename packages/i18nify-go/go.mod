@@ -16,7 +16,7 @@ require (
 	github.com/razorpay/i18nify/i18nify-data/go/bankcodes v1.0.3
 	github.com/razorpay/i18nify/i18nify-data/go/business_entity v1.0.0
 	github.com/razorpay/i18nify/i18nify-data/go/country/metadata v1.0.6
-	github.com/razorpay/i18nify/i18nify-data/go/country/subdivisions v1.0.12
+	github.com/razorpay/i18nify/i18nify-data/go/country/subdivisions v1.0.13
 	github.com/razorpay/i18nify/i18nify-data/go/currency v1.0.5
 	github.com/razorpay/i18nify/i18nify-data/go/identity_types v1.0.0
 	github.com/razorpay/i18nify/i18nify-data/go/payout-alias v1.0.0
