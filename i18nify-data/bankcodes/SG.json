@@ -80,6 +80,19 @@
       ]
     },
     {
+      "name": "ANEXT BANK PTE. LTD.",
+      "short_code": "ANTP",
+      "branches": [
+        {
+          "code": "",
+          "city": "SINGAPORE",
+          "identifiers": {
+            "swift_code": "ANTPSGSG"
+          }
+        }
+      ]
+    },
+    {
       "name": "BANK OF AMERICA, N.A. SINGAPORE",
       "short_code": "BOFA",
       "branches": [
