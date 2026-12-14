@@ -1,0 +1,116 @@
+{
+  "country_name": "Nigeria",
+  "states": {
+    "AB": {
+      "name": "Abia"
+    },
+    "FC": {
+      "name": "Abuja Federal Capital Territory"
+    },
+    "AD": {
+      "name": "Adamawa"
+    },
+    "AK": {
+      "name": "Akwa Ibom"
+    },
+    "AN": {
+      "name": "Anambra"
+    },
+    "BA": {
+      "name": "Bauchi"
+    },
+    "BY": {
+      "name": "Bayelsa"
+    },
+    "BE": {
+      "name": "Benue"
+    },
+    "BO": {
+      "name": "Borno"
+    },
+    "CR": {
+      "name": "Cross River"
+    },
+    "DE": {
+      "name": "Delta"
+    },
+    "EB": {
+      "name": "Ebonyi"
+    },
+    "ED": {
+      "name": "Edo"
+    },
+    "EK": {
+      "name": "Ekiti"
+    },
+    "EN": {
+      "name": "Enugu"
+    },
+    "GO": {
+      "name": "Gombe"
+    },
+    "IM": {
+      "name": "Imo"
+    },
+    "JI": {
+      "name": "Jigawa"
+    },
+    "KD": {
+      "name": "Kaduna"
+    },
+    "KN": {
+      "name": "Kano"
+    },
+    "KT": {
+      "name": "Katsina"
+    },
+    "KE": {
+      "name": "Kebbi"
+    },
+    "KO": {
+      "name": "Kogi"
+    },
+    "KW": {
+      "name": "Kwara"
+    },
+    "LA": {
+      "name": "Lagos"
+    },
+    "NA": {
+      "name": "Nasarawa"
+    },
+    "NI": {
+      "name": "Niger"
+    },
+    "OG": {
+      "name": "Ogun"
+    },
+    "ON": {
+      "name": "Ondo"
+    },
+    "OS": {
+      "name": "Osun"
+    },
+    "OY": {
+      "name": "Oyo"
+    },
+    "PL": {
+      "name": "Plateau"
+    },
+    "RI": {
+      "name": "Rivers"
+    },
+    "SO": {
+      "name": "Sokoto"
+    },
+    "TA": {
+      "name": "Taraba"
+    },
+    "YO": {
+      "name": "Yobe"
+    },
+    "ZA": {
+      "name": "Zamfara"
+    }
+  }
+}

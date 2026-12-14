@@ -1,0 +1,23 @@
+{
+  "country_name": "Madagascar",
+  "states": {
+    "T": {
+      "name": "Antananarivo Province"
+    },
+    "D": {
+      "name": "Antsiranana Province"
+    },
+    "F": {
+      "name": "Fianarantsoa Province"
+    },
+    "M": {
+      "name": "Mahajanga Province"
+    },
+    "A": {
+      "name": "Toamasina Province"
+    },
+    "U": {
+      "name": "Toliara Province"
+    }
+  }
+}

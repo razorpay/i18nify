@@ -1,0 +1,38 @@
+{
+  "country_name": "Mozambique",
+  "states": {
+    "P": {
+      "name": "Cabo Delgado Province"
+    },
+    "G": {
+      "name": "Gaza Province"
+    },
+    "I": {
+      "name": "Inhambane Province"
+    },
+    "B": {
+      "name": "Manica Province"
+    },
+    "MPM": {
+      "name": "Maputo"
+    },
+    "L": {
+      "name": "Maputo Province"
+    },
+    "N": {
+      "name": "Nampula Province"
+    },
+    "A": {
+      "name": "Niassa Province"
+    },
+    "S": {
+      "name": "Sofala Province"
+    },
+    "T": {
+      "name": "Tete Province"
+    },
+    "Q": {
+      "name": "Zambezia Province"
+    }
+  }
+}

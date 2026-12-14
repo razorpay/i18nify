@@ -1,0 +1,212 @@
+{
+  "country_name": "Lithuania",
+  "states": {
+    "10": {
+      "name": "Jonava District Municipality"
+    },
+    "11": {
+      "name": "Joniškis District Municipality"
+    },
+    "12": {
+      "name": "Jurbarkas District Municipality"
+    },
+    "13": {
+      "name": "Kaišiadorys District Municipality"
+    },
+    "14": {
+      "name": "Kalvarija municipality"
+    },
+    "15": {
+      "name": "Kaunas City Municipality"
+    },
+    "16": {
+      "name": "Kaunas District Municipality"
+    },
+    "17": {
+      "name": "Kazlų Rūda municipality"
+    },
+    "18": {
+      "name": "Kėdainiai District Municipality"
+    },
+    "19": {
+      "name": "Kelmė District Municipality"
+    },
+    "20": {
+      "name": "Klaipeda City Municipality"
+    },
+    "21": {
+      "name": "Klaipėda District Municipality"
+    },
+    "22": {
+      "name": "Kretinga District Municipality"
+    },
+    "23": {
+      "name": "Kupiškis District Municipality"
+    },
+    "24": {
+      "name": "Lazdijai District Municipality"
+    },
+    "25": {
+      "name": "Marijampolė Municipality"
+    },
+    "26": {
+      "name": "Mažeikiai District Municipality"
+    },
+    "27": {
+      "name": "Molėtai District Municipality"
+    },
+    "28": {
+      "name": "Neringa Municipality"
+    },
+    "29": {
+      "name": "Pagėgiai municipality"
+    },
+    "30": {
+      "name": "Pakruojis District Municipality"
+    },
+    "31": {
+      "name": "Palanga City Municipality"
+    },
+    "32": {
+      "name": "Panevėžys City Municipality"
+    },
+    "33": {
+      "name": "Panevėžys District Municipality"
+    },
+    "34": {
+      "name": "Pasvalys District Municipality"
+    },
+    "35": {
+      "name": "Plungė District Municipality"
+    },
+    "36": {
+      "name": "Prienai District Municipality"
+    },
+    "37": {
+      "name": "Radviliškis District Municipality"
+    },
+    "38": {
+      "name": "Raseiniai District Municipality"
+    },
+    "39": {
+      "name": "Rietavas municipality"
+    },
+    "40": {
+      "name": "Rokiškis District Municipality"
+    },
+    "41": {
+      "name": "Šakiai District Municipality"
+    },
+    "42": {
+      "name": "Šalčininkai District Municipality"
+    },
+    "43": {
+      "name": "Šiauliai City Municipality"
+    },
+    "44": {
+      "name": "Šiauliai District Municipality"
+    },
+    "45": {
+      "name": "Šilalė District Municipality"
+    },
+    "46": {
+      "name": "Šilutė District Municipality"
+    },
+    "47": {
+      "name": "Širvintos District Municipality"
+    },
+    "48": {
+      "name": "Skuodas District Municipality"
+    },
+    "49": {
+      "name": "Švenčionys District Municipality"
+    },
+    "50": {
+      "name": "Tauragė District Municipality"
+    },
+    "51": {
+      "name": "Telšiai District Municipality"
+    },
+    "52": {
+      "name": "Trakai District Municipality"
+    },
+    "53": {
+      "name": "Ukmergė District Municipality"
+    },
+    "54": {
+      "name": "Utena District Municipality"
+    },
+    "55": {
+      "name": "Varėna District Municipality"
+    },
+    "56": {
+      "name": "Vilkaviškis District Municipality"
+    },
+    "57": {
+      "name": "Vilnius City Municipality"
+    },
+    "58": {
+      "name": "Vilnius District Municipality"
+    },
+    "59": {
+      "name": "Visaginas Municipality"
+    },
+    "60": {
+      "name": "Zarasai District Municipality"
+    },
+    "01": {
+      "name": "Akmenė District Municipality"
+    },
+    "02": {
+      "name": "Alytus City Municipality"
+    },
+    "AL": {
+      "name": "Alytus County"
+    },
+    "03": {
+      "name": "Alytus District Municipality"
+    },
+    "05": {
+      "name": "Birštonas Municipality"
+    },
+    "06": {
+      "name": "Biržai District Municipality"
+    },
+    "07": {
+      "name": "Druskininkai municipality"
+    },
+    "08": {
+      "name": "Elektrėnai municipality"
+    },
+    "09": {
+      "name": "Ignalina District Municipality"
+    },
+    "KU": {
+      "name": "Kaunas County"
+    },
+    "KL": {
+      "name": "Klaipėda County"
+    },
+    "MR": {
+      "name": "Marijampolė County"
+    },
+    "PN": {
+      "name": "Panevėžys County"
+    },
+    "SA": {
+      "name": "Šiauliai County"
+    },
+    "TA": {
+      "name": "Tauragė County"
+    },
+    "TE": {
+      "name": "Telšiai County"
+    },
+    "UT": {
+      "name": "Utena County"
+    },
+    "VL": {
+      "name": "Vilnius County"
+    }
+  }
+}

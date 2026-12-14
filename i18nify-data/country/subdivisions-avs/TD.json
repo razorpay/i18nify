@@ -1,0 +1,74 @@
+{
+  "country_name": "Chad",
+  "states": {
+    "BG": {
+      "name": "Bahr el Gazel"
+    },
+    "BA": {
+      "name": "Batha Region"
+    },
+    "BO": {
+      "name": "Borkou"
+    },
+    "EN": {
+      "name": "Ennedi Region"
+    },
+    "EE": {
+      "name": "Ennedi-Est"
+    },
+    "EO": {
+      "name": "Ennedi-Ouest"
+    },
+    "GR": {
+      "name": "Guéra Region"
+    },
+    "HL": {
+      "name": "Hadjer-Lamis"
+    },
+    "KA": {
+      "name": "Kanem Region"
+    },
+    "LC": {
+      "name": "Lac Region"
+    },
+    "LO": {
+      "name": "Logone Occidental Region"
+    },
+    "LR": {
+      "name": "Logone Oriental Region"
+    },
+    "MA": {
+      "name": "Mandoul Region"
+    },
+    "ME": {
+      "name": "Mayo-Kebbi Est Region"
+    },
+    "MO": {
+      "name": "Mayo-Kebbi Ouest Region"
+    },
+    "MC": {
+      "name": "Moyen-Chari Region"
+    },
+    "ND": {
+      "name": "N'Djamena"
+    },
+    "OD": {
+      "name": "Ouaddaï Region"
+    },
+    "SA": {
+      "name": "Salamat Region"
+    },
+    "SI": {
+      "name": "Sila Region"
+    },
+    "TA": {
+      "name": "Tandjilé Region"
+    },
+    "TI": {
+      "name": "Tibesti Region"
+    },
+    "WF": {
+      "name": "Wadi Fira Region"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "country_name": "Guinea-Bissau",
+  "states": {
+    "BA": {
+      "name": "Bafatá"
+    },
+    "BM": {
+      "name": "Biombo Region"
+    },
+    "BL": {
+      "name": "Bolama Region"
+    },
+    "CA": {
+      "name": "Cacheu Region"
+    },
+    "GA": {
+      "name": "Gabú Region"
+    },
+    "L": {
+      "name": "Leste Province"
+    },
+    "N": {
+      "name": "Norte Province"
+    },
+    "OI": {
+      "name": "Oio Region"
+    },
+    "QU": {
+      "name": "Quinara Region"
+    },
+    "S": {
+      "name": "Sul Province"
+    },
+    "TO": {
+      "name": "Tombali Region"
+    }
+  }
+}

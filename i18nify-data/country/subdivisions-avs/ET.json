@@ -1,0 +1,38 @@
+{
+  "country_name": "Ethiopia",
+  "states": {
+    "AA": {
+      "name": "Addis Ababa"
+    },
+    "AF": {
+      "name": "Afar Region"
+    },
+    "AM": {
+      "name": "Amhara Region"
+    },
+    "BE": {
+      "name": "Benishangul-Gumuz Region"
+    },
+    "DD": {
+      "name": "Dire Dawa"
+    },
+    "GA": {
+      "name": "Gambela Region"
+    },
+    "HA": {
+      "name": "Harari Region"
+    },
+    "OR": {
+      "name": "Oromia Region"
+    },
+    "SO": {
+      "name": "Somali Region"
+    },
+    "SN": {
+      "name": "Southern Nations, Nationalities, and Peoples' Region"
+    },
+    "TI": {
+      "name": "Tigray Region"
+    }
+  }
+}

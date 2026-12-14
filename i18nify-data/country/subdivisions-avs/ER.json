@@ -1,0 +1,23 @@
+{
+  "country_name": "Eritrea",
+  "states": {
+    "AN": {
+      "name": "Anseba Region"
+    },
+    "DU": {
+      "name": "Debub Region"
+    },
+    "GB": {
+      "name": "Gash-Barka Region"
+    },
+    "MA": {
+      "name": "Maekel Region"
+    },
+    "SK": {
+      "name": "Northern Red Sea Region"
+    },
+    "DK": {
+      "name": "Southern Red Sea Region"
+    }
+  }
+}

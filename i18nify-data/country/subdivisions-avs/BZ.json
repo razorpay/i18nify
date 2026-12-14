@@ -1,0 +1,23 @@
+{
+  "country_name": "Belize",
+  "states": {
+    "BZ": {
+      "name": "Belize District"
+    },
+    "CY": {
+      "name": "Cayo District"
+    },
+    "CZL": {
+      "name": "Corozal District"
+    },
+    "OW": {
+      "name": "Orange Walk District"
+    },
+    "SC": {
+      "name": "Stann Creek District"
+    },
+    "TOL": {
+      "name": "Toledo District"
+    }
+  }
+}

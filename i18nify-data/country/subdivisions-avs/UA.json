@@ -1,0 +1,80 @@
+{
+  "country_name": "Ukraine",
+  "states": {
+    "12": {
+      "name": "Dnipropetrovsk Oblast"
+    },
+    "14": {
+      "name": "Donetsk Oblast"
+    },
+    "18": {
+      "name": "Zhytomyr Oblast"
+    },
+    "21": {
+      "name": "Zakarpattia Oblast"
+    },
+    "23": {
+      "name": "Zaporizhzhya Oblast"
+    },
+    "26": {
+      "name": "Ivano-Frankivsk Oblast"
+    },
+    "30": {
+      "name": "Kiev"
+    },
+    "32": {
+      "name": "Kyiv Oblast"
+    },
+    "35": {
+      "name": "Kirovohrad Oblast"
+    },
+    "43": {
+      "name": "Autonomous Republic of Crimea"
+    },
+    "46": {
+      "name": "Lviv Oblast"
+    },
+    "48": {
+      "name": "Mykolaiv Oblast"
+    },
+    "51": {
+      "name": "Odessa Oblast"
+    },
+    "56": {
+      "name": "Rivne Oblast"
+    },
+    "59": {
+      "name": "Sumy Oblast"
+    },
+    "61": {
+      "name": "Ternopil Oblast"
+    },
+    "63": {
+      "name": "Kharkiv Oblast"
+    },
+    "65": {
+      "name": "Kherson Oblast"
+    },
+    "68": {
+      "name": "Khmelnytsky Oblast"
+    },
+    "71": {
+      "name": "Cherkasy Oblast"
+    },
+    "74": {
+      "name": "Chernihiv Oblast"
+    },
+    "77": {
+      "name": "Chernivtsi Oblast"
+    },
+    "09": {
+      "name": "Luhansk Oblast"
+    },
+    "05": {
+      "name": "Vinnytsia Oblast"
+    },
+    "07": {
+      "name": "Volyn Oblast"
+    }
+  }
+}

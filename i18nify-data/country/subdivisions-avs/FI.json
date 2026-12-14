@@ -1,0 +1,68 @@
+{
+  "country_name": "Finland",
+  "states": {
+    "11": {
+      "name": "Pirkanmaa"
+    },
+    "12": {
+      "name": "Ostrobothnia"
+    },
+    "13": {
+      "name": "North Karelia"
+    },
+    "14": {
+      "name": "Northern Ostrobothnia"
+    },
+    "15": {
+      "name": "Northern Savonia"
+    },
+    "16": {
+      "name": "Päijänne Tavastia"
+    },
+    "17": {
+      "name": "Satakunta"
+    },
+    "18": {
+      "name": "Uusimaa"
+    },
+    "19": {
+      "name": "Finland Proper"
+    },
+    "01": {
+      "name": "Åland Islands"
+    },
+    "08": {
+      "name": "Central Finland"
+    },
+    "07": {
+      "name": "Central Ostrobothnia"
+    },
+    "IS": {
+      "name": "Eastern Finland Province"
+    },
+    "05": {
+      "name": "Kainuu"
+    },
+    "09": {
+      "name": "Kymenlaakso"
+    },
+    "LL": {
+      "name": "Lapland"
+    },
+    "OL": {
+      "name": "Oulu Province"
+    },
+    "02": {
+      "name": "South Karelia"
+    },
+    "03": {
+      "name": "Southern Ostrobothnia"
+    },
+    "04": {
+      "name": "Southern Savonia"
+    },
+    "06": {
+      "name": "Tavastia Proper"
+    }
+  }
+}

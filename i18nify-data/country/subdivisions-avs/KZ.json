@@ -1,0 +1,56 @@
+{
+  "country_name": "Kazakhstan",
+  "states": {
+    "AKM": {
+      "name": "Akmola Region"
+    },
+    "AKT": {
+      "name": "Aktobe Region"
+    },
+    "ALA": {
+      "name": "Almaty"
+    },
+    "ALM": {
+      "name": "Almaty Region"
+    },
+    "ATY": {
+      "name": "Atyrau Region"
+    },
+    "BAY": {
+      "name": "Baikonur"
+    },
+    "VOS": {
+      "name": "East Kazakhstan Region"
+    },
+    "ZHA": {
+      "name": "Jambyl Region"
+    },
+    "KAR": {
+      "name": "Karaganda Region"
+    },
+    "KUS": {
+      "name": "Kostanay Region"
+    },
+    "KZY": {
+      "name": "Kyzylorda Region"
+    },
+    "MAN": {
+      "name": "Mangystau Region"
+    },
+    "SEV": {
+      "name": "North Kazakhstan Region"
+    },
+    "AST": {
+      "name": "Nur-Sultan"
+    },
+    "PAV": {
+      "name": "Pavlodar Region"
+    },
+    "YUZ": {
+      "name": "Turkestan Region"
+    },
+    "ZAP": {
+      "name": "West Kazakhstan Province"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "country_name": "Laos",
+  "states": {
+    "AT": {
+      "name": "Attapeu Province"
+    },
+    "BK": {
+      "name": "Bokeo Province"
+    },
+    "BL": {
+      "name": "Bolikhamsai Province"
+    },
+    "CH": {
+      "name": "Champasak Province"
+    },
+    "HO": {
+      "name": "Houaphanh Province"
+    },
+    "KH": {
+      "name": "Khammouane Province"
+    },
+    "LM": {
+      "name": "Luang Namtha Province"
+    },
+    "LP": {
+      "name": "Luang Prabang Province"
+    },
+    "OU": {
+      "name": "Oudomxay Province"
+    },
+    "PH": {
+      "name": "Phongsaly Province"
+    },
+    "XA": {
+      "name": "Sainyabuli Province"
+    },
+    "SL": {
+      "name": "Salavan Province"
+    },
+    "SV": {
+      "name": "Savannakhet Province"
+    },
+    "XE": {
+      "name": "Sekong Province"
+    },
+    "VT": {
+      "name": "Vientiane Prefecture"
+    },
+    "VI": {
+      "name": "Vientiane Province"
+    },
+    "XN": {
+      "name": "Xaisomboun"
+    },
+    "XS": {
+      "name": "Xaisomboun Province"
+    },
+    "XI": {
+      "name": "Xiangkhouang Province"
+    }
+  }
+}

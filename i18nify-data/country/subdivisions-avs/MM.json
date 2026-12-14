@@ -1,0 +1,50 @@
+{
+  "country_name": "Myanmar",
+  "states": {
+    "11": {
+      "name": "Kachin State"
+    },
+    "12": {
+      "name": "Kayah State"
+    },
+    "13": {
+      "name": "Kayin State"
+    },
+    "14": {
+      "name": "Chin State"
+    },
+    "15": {
+      "name": "Mon State"
+    },
+    "16": {
+      "name": "Rakhine State"
+    },
+    "17": {
+      "name": "Shan State"
+    },
+    "18": {
+      "name": "Naypyidaw Union Territory"
+    },
+    "07": {
+      "name": "Ayeyarwady Region"
+    },
+    "02": {
+      "name": "Bago"
+    },
+    "03": {
+      "name": "Magway Region"
+    },
+    "04": {
+      "name": "Mandalay Region"
+    },
+    "01": {
+      "name": "Sagaing Region"
+    },
+    "05": {
+      "name": "Tanintharyi Region"
+    },
+    "06": {
+      "name": "Yangon Region"
+    }
+  }
+}

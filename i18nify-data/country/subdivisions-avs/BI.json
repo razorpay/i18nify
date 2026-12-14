@@ -1,0 +1,59 @@
+{
+  "country_name": "Burundi",
+  "states": {
+    "BB": {
+      "name": "Bubanza Province"
+    },
+    "BM": {
+      "name": "Bujumbura Mairie Province"
+    },
+    "BL": {
+      "name": "Bujumbura Rural Province"
+    },
+    "BR": {
+      "name": "Bururi Province"
+    },
+    "CA": {
+      "name": "Cankuzo Province"
+    },
+    "CI": {
+      "name": "Cibitoke Province"
+    },
+    "GI": {
+      "name": "Gitega Province"
+    },
+    "KR": {
+      "name": "Karuzi Province"
+    },
+    "KY": {
+      "name": "Kayanza Province"
+    },
+    "KI": {
+      "name": "Kirundo Province"
+    },
+    "MA": {
+      "name": "Makamba Province"
+    },
+    "MU": {
+      "name": "Muramvya Province"
+    },
+    "MY": {
+      "name": "Muyinga Province"
+    },
+    "MW": {
+      "name": "Mwaro Province"
+    },
+    "NG": {
+      "name": "Ngozi Province"
+    },
+    "RM": {
+      "name": "Rumonge Province"
+    },
+    "RT": {
+      "name": "Rutana Province"
+    },
+    "RY": {
+      "name": "Ruyigi Province"
+    }
+  }
+}

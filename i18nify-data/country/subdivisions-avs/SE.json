@@ -1,0 +1,65 @@
+{
+  "country_name": "Sweden",
+  "states": {
+    "K": {
+      "name": "Blekinge"
+    },
+    "W": {
+      "name": "Dalarna County"
+    },
+    "X": {
+      "name": "Gävleborg County"
+    },
+    "I": {
+      "name": "Gotland County"
+    },
+    "N": {
+      "name": "Halland County"
+    },
+    "F": {
+      "name": "Jönköping County"
+    },
+    "H": {
+      "name": "Kalmar County"
+    },
+    "G": {
+      "name": "Kronoberg County"
+    },
+    "BD": {
+      "name": "Norrbotten County"
+    },
+    "T": {
+      "name": "Örebro County"
+    },
+    "E": {
+      "name": "Östergötland County"
+    },
+    "M": {
+      "name": "Skåne County"
+    },
+    "D": {
+      "name": "Södermanland County"
+    },
+    "AB": {
+      "name": "Stockholm County"
+    },
+    "C": {
+      "name": "Uppsala County"
+    },
+    "S": {
+      "name": "Värmland County"
+    },
+    "AC": {
+      "name": "Västerbotten County"
+    },
+    "Y": {
+      "name": "Västernorrland County"
+    },
+    "U": {
+      "name": "Västmanland County"
+    },
+    "O": {
+      "name": "Västra Götaland County"
+    }
+  }
+}

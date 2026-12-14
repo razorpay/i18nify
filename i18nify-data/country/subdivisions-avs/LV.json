@@ -1,0 +1,359 @@
+{
+  "country_name": "Latvia",
+  "states": {
+    "100": {
+      "name": "Vaiņode Municipality"
+    },
+    "101": {
+      "name": "Valka Municipality"
+    },
+    "102": {
+      "name": "Varakļāni Municipality"
+    },
+    "103": {
+      "name": "Vārkava Municipality"
+    },
+    "104": {
+      "name": "Vecpiebalga Municipality"
+    },
+    "105": {
+      "name": "Vecumnieki Municipality"
+    },
+    "106": {
+      "name": "Ventspils Municipality"
+    },
+    "107": {
+      "name": "Viesīte Municipality"
+    },
+    "108": {
+      "name": "Viļaka Municipality"
+    },
+    "109": {
+      "name": "Viļāni Municipality"
+    },
+    "110": {
+      "name": "Zilupe Municipality"
+    },
+    "001": {
+      "name": "Aglona Municipality"
+    },
+    "002": {
+      "name": "Aizkraukle Municipality"
+    },
+    "003": {
+      "name": "Aizpute Municipality"
+    },
+    "004": {
+      "name": "Aknīste Municipality"
+    },
+    "005": {
+      "name": "Aloja Municipality"
+    },
+    "006": {
+      "name": "Alsunga Municipality"
+    },
+    "007": {
+      "name": "Alūksne Municipality"
+    },
+    "008": {
+      "name": "Amata Municipality"
+    },
+    "009": {
+      "name": "Ape Municipality"
+    },
+    "010": {
+      "name": "Auce Municipality"
+    },
+    "012": {
+      "name": "Babīte Municipality"
+    },
+    "013": {
+      "name": "Baldone Municipality"
+    },
+    "014": {
+      "name": "Baltinava Municipality"
+    },
+    "015": {
+      "name": "Balvi Municipality"
+    },
+    "016": {
+      "name": "Bauska Municipality"
+    },
+    "017": {
+      "name": "Beverīna Municipality"
+    },
+    "018": {
+      "name": "Brocēni Municipality"
+    },
+    "019": {
+      "name": "Burtnieki Municipality"
+    },
+    "020": {
+      "name": "Carnikava Municipality"
+    },
+    "022": {
+      "name": "Cēsis Municipality"
+    },
+    "021": {
+      "name": "Cesvaine Municipality"
+    },
+    "023": {
+      "name": "Cibla Municipality"
+    },
+    "024": {
+      "name": "Dagda Municipality"
+    },
+    "DGV": {
+      "name": "Daugavpils"
+    },
+    "025": {
+      "name": "Daugavpils Municipality"
+    },
+    "026": {
+      "name": "Dobele Municipality"
+    },
+    "027": {
+      "name": "Dundaga Municipality"
+    },
+    "028": {
+      "name": "Durbe Municipality"
+    },
+    "029": {
+      "name": "Engure Municipality"
+    },
+    "030": {
+      "name": "Ērgļi Municipality"
+    },
+    "031": {
+      "name": "Garkalne Municipality"
+    },
+    "032": {
+      "name": "Grobiņa Municipality"
+    },
+    "033": {
+      "name": "Gulbene Municipality"
+    },
+    "034": {
+      "name": "Iecava Municipality"
+    },
+    "035": {
+      "name": "Ikšķile Municipality"
+    },
+    "036": {
+      "name": "Ilūkste Municipality"
+    },
+    "037": {
+      "name": "Inčukalns Municipality"
+    },
+    "038": {
+      "name": "Jaunjelgava Municipality"
+    },
+    "039": {
+      "name": "Jaunpiebalga Municipality"
+    },
+    "040": {
+      "name": "Jaunpils Municipality"
+    },
+    "JKB": {
+      "name": "Jēkabpils"
+    },
+    "042": {
+      "name": "Jēkabpils Municipality"
+    },
+    "JEL": {
+      "name": "Jelgava"
+    },
+    "041": {
+      "name": "Jelgava Municipality"
+    },
+    "JUR": {
+      "name": "Jūrmala"
+    },
+    "043": {
+      "name": "Kandava Municipality"
+    },
+    "044": {
+      "name": "Kārsava Municipality"
+    },
+    "051": {
+      "name": "Ķegums Municipality"
+    },
+    "052": {
+      "name": "Ķekava Municipality"
+    },
+    "045": {
+      "name": "Kocēni Municipality"
+    },
+    "046": {
+      "name": "Koknese Municipality"
+    },
+    "047": {
+      "name": "Krāslava Municipality"
+    },
+    "048": {
+      "name": "Krimulda Municipality"
+    },
+    "049": {
+      "name": "Krustpils Municipality"
+    },
+    "050": {
+      "name": "Kuldīga Municipality"
+    },
+    "053": {
+      "name": "Lielvārde Municipality"
+    },
+    "LPX": {
+      "name": "Liepāja"
+    },
+    "055": {
+      "name": "Līgatne Municipality"
+    },
+    "054": {
+      "name": "Limbaži Municipality"
+    },
+    "056": {
+      "name": "Līvāni Municipality"
+    },
+    "057": {
+      "name": "Lubāna Municipality"
+    },
+    "058": {
+      "name": "Ludza Municipality"
+    },
+    "059": {
+      "name": "Madona Municipality"
+    },
+    "061": {
+      "name": "Mālpils Municipality"
+    },
+    "062": {
+      "name": "Mārupe Municipality"
+    },
+    "060": {
+      "name": "Mazsalaca Municipality"
+    },
+    "063": {
+      "name": "Mērsrags Municipality"
+    },
+    "064": {
+      "name": "Naukšēni Municipality"
+    },
+    "065": {
+      "name": "Nereta Municipality"
+    },
+    "066": {
+      "name": "Nīca Municipality"
+    },
+    "067": {
+      "name": "Ogre Municipality"
+    },
+    "068": {
+      "name": "Olaine Municipality"
+    },
+    "069": {
+      "name": "Ozolnieki Municipality"
+    },
+    "070": {
+      "name": "Pārgauja Municipality"
+    },
+    "071": {
+      "name": "Pāvilosta Municipality"
+    },
+    "072": {
+      "name": "Pļaviņas Municipality"
+    },
+    "073": {
+      "name": "Preiļi Municipality"
+    },
+    "074": {
+      "name": "Priekule Municipality"
+    },
+    "075": {
+      "name": "Priekuļi Municipality"
+    },
+    "076": {
+      "name": "Rauna Municipality"
+    },
+    "REZ": {
+      "name": "Rēzekne"
+    },
+    "077": {
+      "name": "Rēzekne Municipality"
+    },
+    "078": {
+      "name": "Riebiņi Municipality"
+    },
+    "RIX": {
+      "name": "Riga"
+    },
+    "079": {
+      "name": "Roja Municipality"
+    },
+    "080": {
+      "name": "Ropaži Municipality"
+    },
+    "081": {
+      "name": "Rucava Municipality"
+    },
+    "082": {
+      "name": "Rugāji Municipality"
+    },
+    "084": {
+      "name": "Rūjiena Municipality"
+    },
+    "083": {
+      "name": "Rundāle Municipality"
+    },
+    "085": {
+      "name": "Sala Municipality"
+    },
+    "086": {
+      "name": "Salacgrīva Municipality"
+    },
+    "087": {
+      "name": "Salaspils Municipality"
+    },
+    "088": {
+      "name": "Saldus Municipality"
+    },
+    "089": {
+      "name": "Saulkrasti Municipality"
+    },
+    "090": {
+      "name": "Sēja Municipality"
+    },
+    "091": {
+      "name": "Sigulda Municipality"
+    },
+    "092": {
+      "name": "Skrīveri Municipality"
+    },
+    "093": {
+      "name": "Skrunda Municipality"
+    },
+    "094": {
+      "name": "Smiltene Municipality"
+    },
+    "095": {
+      "name": "Stopiņi Municipality"
+    },
+    "096": {
+      "name": "Strenči Municipality"
+    },
+    "097": {
+      "name": "Talsi Municipality"
+    },
+    "098": {
+      "name": "Tērvete Municipality"
+    },
+    "099": {
+      "name": "Tukums Municipality"
+    },
+    "VMR": {
+      "name": "Valmiera"
+    },
+    "VEN": {
+      "name": "Ventspils"
+    }
+  }
+}

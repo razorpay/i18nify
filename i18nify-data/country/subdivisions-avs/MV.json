@@ -1,0 +1,83 @@
+{
+  "country_name": "Maldives",
+  "states": {
+    "12": {
+      "name": "Meemu Atoll"
+    },
+    "13": {
+      "name": "Raa Atoll"
+    },
+    "14": {
+      "name": "Faafu Atoll"
+    },
+    "17": {
+      "name": "Dhaalu Atoll"
+    },
+    "23": {
+      "name": "Haa Dhaalu Atoll"
+    },
+    "24": {
+      "name": "Shaviyani Atoll"
+    },
+    "25": {
+      "name": "Noonu Atoll"
+    },
+    "26": {
+      "name": "Kaafu Atoll"
+    },
+    "27": {
+      "name": "Gaafu Alif Atoll"
+    },
+    "28": {
+      "name": "Gaafu Dhaalu Atoll"
+    },
+    "29": {
+      "name": "Gnaviyani Atoll"
+    },
+    "01": {
+      "name": "Addu Atoll"
+    },
+    "02": {
+      "name": "Alif Alif Atoll"
+    },
+    "00": {
+      "name": "Alif Dhaal Atoll"
+    },
+    "CE": {
+      "name": "Central Province"
+    },
+    "07": {
+      "name": "Haa Alif Atoll"
+    },
+    "05": {
+      "name": "Laamu Atoll"
+    },
+    "03": {
+      "name": "Lhaviyani Atoll"
+    },
+    "MLE": {
+      "name": "Malé"
+    },
+    "NC": {
+      "name": "North Central Province"
+    },
+    "NO": {
+      "name": "North Province"
+    },
+    "SC": {
+      "name": "South Central Province"
+    },
+    "SU": {
+      "name": "South Province"
+    },
+    "08": {
+      "name": "Thaa Atoll"
+    },
+    "US": {
+      "name": "Upper South Province"
+    },
+    "04": {
+      "name": "Vaavu Atoll"
+    }
+  }
+}

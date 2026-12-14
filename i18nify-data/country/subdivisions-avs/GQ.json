@@ -1,0 +1,32 @@
+{
+  "country_name": "Equatorial Guinea",
+  "states": {
+    "AN": {
+      "name": "Annobón Province"
+    },
+    "BN": {
+      "name": "Bioko Norte Province"
+    },
+    "BS": {
+      "name": "Bioko Sur Province"
+    },
+    "CS": {
+      "name": "Centro Sur Province"
+    },
+    "I": {
+      "name": "Insular Region"
+    },
+    "KN": {
+      "name": "Kié-Ntem Province"
+    },
+    "LI": {
+      "name": "Litoral Province"
+    },
+    "C": {
+      "name": "Río Muni"
+    },
+    "WN": {
+      "name": "Wele-Nzas Province"
+    }
+  }
+}

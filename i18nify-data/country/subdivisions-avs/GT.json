@@ -1,0 +1,68 @@
+{
+  "country_name": "Guatemala",
+  "states": {
+    "AV": {
+      "name": "Alta Verapaz Department"
+    },
+    "BV": {
+      "name": "Baja Verapaz Department"
+    },
+    "CM": {
+      "name": "Chimaltenango Department"
+    },
+    "CQ": {
+      "name": "Chiquimula Department"
+    },
+    "PR": {
+      "name": "El Progreso Department"
+    },
+    "ES": {
+      "name": "Escuintla Department"
+    },
+    "GU": {
+      "name": "Guatemala Department"
+    },
+    "HU": {
+      "name": "Huehuetenango Department"
+    },
+    "IZ": {
+      "name": "Izabal Department"
+    },
+    "JA": {
+      "name": "Jalapa Department"
+    },
+    "JU": {
+      "name": "Jutiapa Department"
+    },
+    "PE": {
+      "name": "Petén Department"
+    },
+    "QZ": {
+      "name": "Quetzaltenango Department"
+    },
+    "QC": {
+      "name": "Quiché Department"
+    },
+    "RE": {
+      "name": "Retalhuleu Department"
+    },
+    "SA": {
+      "name": "Sacatepéquez Department"
+    },
+    "SM": {
+      "name": "San Marcos Department"
+    },
+    "SR": {
+      "name": "Santa Rosa Department"
+    },
+    "SO": {
+      "name": "Sololá Department"
+    },
+    "SU": {
+      "name": "Suchitepéquez Department"
+    },
+    "TO": {
+      "name": "Totonicapán Department"
+    }
+  }
+}

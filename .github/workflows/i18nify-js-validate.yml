@@ -56,3 +56,10 @@ jobs:
         run: yarn
       - name: run build
         run: yarn build
+      # Fails the PR if the committed AVS data (subdivisions-avs + metadata-avs)
+      # is stale relative to the generator + its source. Uses `git status
+      # --porcelain` (not `git diff`) so NEW untracked files — e.g. a newly
+      # onboarded country producing a new subdivisions-avs/XX.json — are caught
+      # too, not just modifications to already-tracked files.
+      - name: Check generated AVS data is up to date
+        run: yarn check:generated

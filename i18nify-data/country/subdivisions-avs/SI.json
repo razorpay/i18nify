@@ -1,0 +1,638 @@
+{
+  "country_name": "Slovenia",
+  "states": {
+    "100": {
+      "name": "Radenci Municipality"
+    },
+    "101": {
+      "name": "Radlje ob Dravi Municipality"
+    },
+    "102": {
+      "name": "Radovljica Municipality"
+    },
+    "103": {
+      "name": "Ravne na Koroškem Municipality"
+    },
+    "104": {
+      "name": "Ribnica Municipality"
+    },
+    "105": {
+      "name": "Rogašovci Municipality"
+    },
+    "106": {
+      "name": "Rogaška Slatina Municipality"
+    },
+    "107": {
+      "name": "Rogatec Municipality"
+    },
+    "108": {
+      "name": "Ruše Municipality"
+    },
+    "109": {
+      "name": "Semič Municipality"
+    },
+    "110": {
+      "name": "Sevnica Municipality"
+    },
+    "111": {
+      "name": "Sežana Municipality"
+    },
+    "112": {
+      "name": "Slovenj Gradec City Municipality"
+    },
+    "113": {
+      "name": "Slovenska Bistrica Municipality"
+    },
+    "114": {
+      "name": "Slovenske Konjice Municipality"
+    },
+    "115": {
+      "name": "Starše Municipality"
+    },
+    "116": {
+      "name": "Sveti Jurij ob Ščavnici Municipality"
+    },
+    "117": {
+      "name": "Šenčur Municipality"
+    },
+    "118": {
+      "name": "Šentilj Municipality"
+    },
+    "119": {
+      "name": "Šentjernej Municipality"
+    },
+    "120": {
+      "name": "Šentjur Municipality"
+    },
+    "121": {
+      "name": "Škocjan Municipality"
+    },
+    "122": {
+      "name": "Škofja Loka Municipality"
+    },
+    "123": {
+      "name": "Municipality of Škofljica"
+    },
+    "124": {
+      "name": "Šmarje pri Jelšah Municipality"
+    },
+    "125": {
+      "name": "Šmartno ob Paki Municipality"
+    },
+    "126": {
+      "name": "Šoštanj Municipality"
+    },
+    "127": {
+      "name": "Štore Municipality"
+    },
+    "128": {
+      "name": "Tolmin Municipality"
+    },
+    "129": {
+      "name": "Trbovlje Municipality"
+    },
+    "130": {
+      "name": "Trebnje Municipality"
+    },
+    "131": {
+      "name": "Tržič Municipality"
+    },
+    "132": {
+      "name": "Turnišče Municipality"
+    },
+    "134": {
+      "name": "Velike Lašče Municipality"
+    },
+    "135": {
+      "name": "Videm Municipality"
+    },
+    "136": {
+      "name": "Vipava Municipality"
+    },
+    "137": {
+      "name": "Vitanje Municipality"
+    },
+    "138": {
+      "name": "Vodice Municipality"
+    },
+    "139": {
+      "name": "Vojnik Municipality"
+    },
+    "140": {
+      "name": "Vrhnika Municipality"
+    },
+    "141": {
+      "name": "Vuzenica Municipality"
+    },
+    "142": {
+      "name": "Zagorje ob Savi Municipality"
+    },
+    "143": {
+      "name": "Zavrč Municipality"
+    },
+    "144": {
+      "name": "Zreče Municipality"
+    },
+    "146": {
+      "name": "Železniki Municipality"
+    },
+    "147": {
+      "name": "Žiri Municipality"
+    },
+    "148": {
+      "name": "Benedikt Municipality"
+    },
+    "149": {
+      "name": "Bistrica ob Sotli Municipality"
+    },
+    "150": {
+      "name": "Bloke Municipality"
+    },
+    "151": {
+      "name": "Braslovče Municipality"
+    },
+    "152": {
+      "name": "Cankova Municipality"
+    },
+    "153": {
+      "name": "Cerkvenjak Municipality"
+    },
+    "154": {
+      "name": "Dobje Municipality"
+    },
+    "155": {
+      "name": "Dobrna Municipality"
+    },
+    "156": {
+      "name": "Dobrovnik Municipality"
+    },
+    "157": {
+      "name": "Dolenjske Toplice Municipality"
+    },
+    "158": {
+      "name": "Grad Municipality"
+    },
+    "159": {
+      "name": "Hajdina Municipality"
+    },
+    "160": {
+      "name": "Hoče–Slivnica Municipality"
+    },
+    "161": {
+      "name": "Hodoš Municipality"
+    },
+    "162": {
+      "name": "Horjul Municipality"
+    },
+    "163": {
+      "name": "Jezersko Municipality"
+    },
+    "164": {
+      "name": "Komenda Municipality"
+    },
+    "165": {
+      "name": "Kostel Municipality"
+    },
+    "166": {
+      "name": "Križevci Municipality"
+    },
+    "167": {
+      "name": "Lovrenc na Pohorju Municipality"
+    },
+    "168": {
+      "name": "Markovci Municipality"
+    },
+    "169": {
+      "name": "Miklavž na Dravskem Polju Municipality"
+    },
+    "170": {
+      "name": "Mirna Peč Municipality"
+    },
+    "171": {
+      "name": "Oplotnica"
+    },
+    "172": {
+      "name": "Podlehnik Municipality"
+    },
+    "173": {
+      "name": "Polzela Municipality"
+    },
+    "174": {
+      "name": "Prebold Municipality"
+    },
+    "175": {
+      "name": "Prevalje Municipality"
+    },
+    "176": {
+      "name": "Razkrižje Municipality"
+    },
+    "177": {
+      "name": "Ribnica na Pohorju Municipality"
+    },
+    "178": {
+      "name": "Selnica ob Dravi Municipality"
+    },
+    "179": {
+      "name": "Sodražica Municipality"
+    },
+    "180": {
+      "name": "Solčava Municipality"
+    },
+    "181": {
+      "name": "Sveta Ana Municipality"
+    },
+    "182": {
+      "name": "Sveti Andraž v Slovenskih Goricah Municipality"
+    },
+    "183": {
+      "name": "Šempeter–Vrtojba Municipality"
+    },
+    "184": {
+      "name": "Tabor Municipality"
+    },
+    "185": {
+      "name": "Trnovska Vas Municipality"
+    },
+    "186": {
+      "name": "Trzin Municipality"
+    },
+    "187": {
+      "name": "Velika Polana Municipality"
+    },
+    "188": {
+      "name": "Veržej Municipality"
+    },
+    "189": {
+      "name": "Vransko Municipality"
+    },
+    "190": {
+      "name": "Žalec Municipality"
+    },
+    "191": {
+      "name": "Žetale Municipality"
+    },
+    "192": {
+      "name": "Žirovnica Municipality"
+    },
+    "193": {
+      "name": "Žužemberk Municipality"
+    },
+    "194": {
+      "name": "Šmartno pri Litiji Municipality"
+    },
+    "195": {
+      "name": "Municipality of Apače"
+    },
+    "196": {
+      "name": "Municipality of Cirkulane"
+    },
+    "197": {
+      "name": "Kostanjevica na Krki Municipality"
+    },
+    "198": {
+      "name": "Makole Municipality"
+    },
+    "199": {
+      "name": "Mokronog–Trebelno Municipality"
+    },
+    "200": {
+      "name": "Poljčane Municipality"
+    },
+    "201": {
+      "name": "Renče–Vogrsko Municipality"
+    },
+    "202": {
+      "name": "Središče ob Dravi"
+    },
+    "203": {
+      "name": "Straža Municipality"
+    },
+    "204": {
+      "name": "Sveta Trojica v Slovenskih Goricah Municipality"
+    },
+    "205": {
+      "name": "Sveti Tomaž Municipality"
+    },
+    "206": {
+      "name": "Šmarješke Toplice Municipality"
+    },
+    "207": {
+      "name": "Gorje Municipality"
+    },
+    "208": {
+      "name": "Log–Dragomer Municipality"
+    },
+    "209": {
+      "name": "Rečica ob Savinji Municipality"
+    },
+    "210": {
+      "name": "Sveti Jurij v Slovenskih Goricah Municipality"
+    },
+    "211": {
+      "name": "Šentrupert Municipality"
+    },
+    "212": {
+      "name": "Mirna Municipality"
+    },
+    "213": {
+      "name": "Ankaran Municipality"
+    },
+    "001": {
+      "name": "Ajdovščina Municipality"
+    },
+    "002": {
+      "name": "Beltinci Municipality"
+    },
+    "003": {
+      "name": "Bled Municipality"
+    },
+    "004": {
+      "name": "Bohinj Municipality"
+    },
+    "005": {
+      "name": "Borovnica Municipality"
+    },
+    "006": {
+      "name": "Bovec Municipality"
+    },
+    "007": {
+      "name": "Brda Municipality"
+    },
+    "009": {
+      "name": "Brežice Municipality"
+    },
+    "008": {
+      "name": "Brezovica Municipality"
+    },
+    "012": {
+      "name": "Cerklje na Gorenjskem Municipality"
+    },
+    "013": {
+      "name": "Cerknica Municipality"
+    },
+    "014": {
+      "name": "Cerkno Municipality"
+    },
+    "011": {
+      "name": "City Municipality of Celje"
+    },
+    "085": {
+      "name": "City Municipality of Novo Mesto"
+    },
+    "015": {
+      "name": "Črenšovci Municipality"
+    },
+    "016": {
+      "name": "Črna na Koroškem Municipality"
+    },
+    "017": {
+      "name": "Črnomelj Municipality"
+    },
+    "018": {
+      "name": "Destrnik Municipality"
+    },
+    "019": {
+      "name": "Divača Municipality"
+    },
+    "020": {
+      "name": "Dobrepolje Municipality"
+    },
+    "021": {
+      "name": "Dobrova–Polhov Gradec Municipality"
+    },
+    "022": {
+      "name": "Dol pri Ljubljani Municipality"
+    },
+    "023": {
+      "name": "Domžale Municipality"
+    },
+    "024": {
+      "name": "Dornava Municipality"
+    },
+    "025": {
+      "name": "Dravograd Municipality"
+    },
+    "026": {
+      "name": "Duplek Municipality"
+    },
+    "027": {
+      "name": "Gorenja Vas–Poljane Municipality"
+    },
+    "028": {
+      "name": "Gorišnica Municipality"
+    },
+    "029": {
+      "name": "Gornja Radgona Municipality"
+    },
+    "030": {
+      "name": "Gornji Grad Municipality"
+    },
+    "031": {
+      "name": "Gornji Petrovci Municipality"
+    },
+    "032": {
+      "name": "Grosuplje Municipality"
+    },
+    "034": {
+      "name": "Hrastnik Municipality"
+    },
+    "035": {
+      "name": "Hrpelje–Kozina Municipality"
+    },
+    "036": {
+      "name": "Idrija Municipality"
+    },
+    "037": {
+      "name": "Ig Municipality"
+    },
+    "039": {
+      "name": "Ivančna Gorica Municipality"
+    },
+    "040": {
+      "name": "Izola Municipality"
+    },
+    "041": {
+      "name": "Jesenice Municipality"
+    },
+    "042": {
+      "name": "Juršinci Municipality"
+    },
+    "043": {
+      "name": "Kamnik Municipality"
+    },
+    "044": {
+      "name": "Kanal ob Soči Municipality"
+    },
+    "045": {
+      "name": "Kidričevo Municipality"
+    },
+    "046": {
+      "name": "Kobarid Municipality"
+    },
+    "047": {
+      "name": "Kobilje Municipality"
+    },
+    "048": {
+      "name": "Kočevje Municipality"
+    },
+    "049": {
+      "name": "Komen Municipality"
+    },
+    "050": {
+      "name": "Koper City Municipality"
+    },
+    "051": {
+      "name": "Kozje Municipality"
+    },
+    "052": {
+      "name": "Kranj City Municipality"
+    },
+    "053": {
+      "name": "Kranjska Gora Municipality"
+    },
+    "055": {
+      "name": "Kungota"
+    },
+    "056": {
+      "name": "Kuzma Municipality"
+    },
+    "057": {
+      "name": "Laško Municipality"
+    },
+    "058": {
+      "name": "Lenart Municipality"
+    },
+    "059": {
+      "name": "Lendava Municipality"
+    },
+    "060": {
+      "name": "Litija Municipality"
+    },
+    "061": {
+      "name": "Ljubljana City Municipality"
+    },
+    "062": {
+      "name": "Ljubno Municipality"
+    },
+    "063": {
+      "name": "Ljutomer Municipality"
+    },
+    "064": {
+      "name": "Logatec Municipality"
+    },
+    "065": {
+      "name": "Loška Dolina Municipality"
+    },
+    "066": {
+      "name": "Loški Potok Municipality"
+    },
+    "067": {
+      "name": "Luče Municipality"
+    },
+    "068": {
+      "name": "Lukovica Municipality"
+    },
+    "069": {
+      "name": "Majšperk Municipality"
+    },
+    "070": {
+      "name": "Maribor City Municipality"
+    },
+    "071": {
+      "name": "Medvode Municipality"
+    },
+    "072": {
+      "name": "Mengeš Municipality"
+    },
+    "073": {
+      "name": "Metlika Municipality"
+    },
+    "074": {
+      "name": "Mežica Municipality"
+    },
+    "075": {
+      "name": "Miren–Kostanjevica Municipality"
+    },
+    "076": {
+      "name": "Mislinja Municipality"
+    },
+    "077": {
+      "name": "Moravče Municipality"
+    },
+    "078": {
+      "name": "Moravske Toplice Municipality"
+    },
+    "079": {
+      "name": "Mozirje Municipality"
+    },
+    "038": {
+      "name": "Municipality of Ilirska Bistrica"
+    },
+    "054": {
+      "name": "Municipality of Krško"
+    },
+    "080": {
+      "name": "Murska Sobota City Municipality"
+    },
+    "081": {
+      "name": "Muta Municipality"
+    },
+    "082": {
+      "name": "Naklo Municipality"
+    },
+    "083": {
+      "name": "Nazarje Municipality"
+    },
+    "084": {
+      "name": "Nova Gorica City Municipality"
+    },
+    "086": {
+      "name": "Odranci Municipality"
+    },
+    "087": {
+      "name": "Ormož Municipality"
+    },
+    "088": {
+      "name": "Osilnica Municipality"
+    },
+    "089": {
+      "name": "Pesnica Municipality"
+    },
+    "090": {
+      "name": "Piran Municipality"
+    },
+    "091": {
+      "name": "Pivka Municipality"
+    },
+    "092": {
+      "name": "Podčetrtek Municipality"
+    },
+    "093": {
+      "name": "Podvelka Municipality"
+    },
+    "094": {
+      "name": "Postojna Municipality"
+    },
+    "095": {
+      "name": "Preddvor Municipality"
+    },
+    "096": {
+      "name": "Ptuj City Municipality"
+    },
+    "097": {
+      "name": "Puconci Municipality"
+    },
+    "098": {
+      "name": "Rače–Fram Municipality"
+    },
+    "099": {
+      "name": "Radeče Municipality"
+    },
+    "033": {
+      "name": "Šalovci Municipality"
+    },
+    "010": {
+      "name": "Tišina Municipality"
+    }
+  }
+}

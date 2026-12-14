@@ -1,0 +1,14 @@
+{
+  "country_name": "Kiribati",
+  "states": {
+    "G": {
+      "name": "Gilbert Islands"
+    },
+    "L": {
+      "name": "Line Islands"
+    },
+    "P": {
+      "name": "Phoenix Islands"
+    }
+  }
+}

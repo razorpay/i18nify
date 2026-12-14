@@ -1,0 +1,17 @@
+{
+  "country_name": "Tajikistan",
+  "states": {
+    "RA": {
+      "name": "districts of Republican Subordination"
+    },
+    "GB": {
+      "name": "Gorno-Badakhshan Autonomous Province"
+    },
+    "KT": {
+      "name": "Khatlon Province"
+    },
+    "SU": {
+      "name": "Sughd Province"
+    }
+  }
+}

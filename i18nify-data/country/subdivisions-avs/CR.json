@@ -1,0 +1,26 @@
+{
+  "country_name": "Costa Rica",
+  "states": {
+    "A": {
+      "name": "Alajuela Province"
+    },
+    "G": {
+      "name": "Guanacaste Province"
+    },
+    "H": {
+      "name": "Heredia Province"
+    },
+    "L": {
+      "name": "Limón Province"
+    },
+    "C": {
+      "name": "Provincia de Cartago"
+    },
+    "P": {
+      "name": "Puntarenas Province"
+    },
+    "SJ": {
+      "name": "San José Province"
+    }
+  }
+}

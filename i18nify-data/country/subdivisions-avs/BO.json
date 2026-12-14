@@ -1,0 +1,32 @@
+{
+  "country_name": "Bolivia",
+  "states": {
+    "B": {
+      "name": "Beni Department"
+    },
+    "H": {
+      "name": "Chuquisaca Department"
+    },
+    "C": {
+      "name": "Cochabamba Department"
+    },
+    "L": {
+      "name": "La Paz Department"
+    },
+    "O": {
+      "name": "Oruro Department"
+    },
+    "N": {
+      "name": "Pando Department"
+    },
+    "P": {
+      "name": "Potosí Department"
+    },
+    "S": {
+      "name": "Santa Cruz Department"
+    },
+    "T": {
+      "name": "Tarija Department"
+    }
+  }
+}

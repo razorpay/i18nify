@@ -1,0 +1,104 @@
+{
+  "country_name": "Sri Lanka",
+  "states": {
+    "1": {
+      "name": "Western Province"
+    },
+    "2": {
+      "name": "Central Province"
+    },
+    "3": {
+      "name": "Southern Province"
+    },
+    "4": {
+      "name": "Northern Province"
+    },
+    "5": {
+      "name": "Eastern Province"
+    },
+    "6": {
+      "name": "North Western Province"
+    },
+    "7": {
+      "name": "North Central Province"
+    },
+    "8": {
+      "name": "Uva Province"
+    },
+    "9": {
+      "name": "Sabaragamuwa Province"
+    },
+    "11": {
+      "name": "Colombo District"
+    },
+    "12": {
+      "name": "Gampaha District"
+    },
+    "13": {
+      "name": "Kalutara District"
+    },
+    "21": {
+      "name": "Kandy District"
+    },
+    "22": {
+      "name": "Matale District"
+    },
+    "23": {
+      "name": "Nuwara Eliya District"
+    },
+    "31": {
+      "name": "Galle District"
+    },
+    "32": {
+      "name": "Matara District"
+    },
+    "33": {
+      "name": "Hambantota District"
+    },
+    "41": {
+      "name": "Jaffna District"
+    },
+    "42": {
+      "name": "Kilinochchi District"
+    },
+    "43": {
+      "name": "Mannar District"
+    },
+    "44": {
+      "name": "Vavuniya District"
+    },
+    "45": {
+      "name": "Mullaitivu District"
+    },
+    "51": {
+      "name": "Batticaloa District"
+    },
+    "52": {
+      "name": "Ampara District"
+    },
+    "53": {
+      "name": "Trincomalee District"
+    },
+    "62": {
+      "name": "Puttalam District"
+    },
+    "71": {
+      "name": "Anuradhapura District"
+    },
+    "72": {
+      "name": "Polonnaruwa District"
+    },
+    "81": {
+      "name": "Badulla District"
+    },
+    "82": {
+      "name": "Monaragala District"
+    },
+    "91": {
+      "name": "Ratnapura district"
+    },
+    "92": {
+      "name": "Kegalle District"
+    }
+  }
+}

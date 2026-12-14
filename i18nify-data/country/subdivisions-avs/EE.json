@@ -1,0 +1,50 @@
+{
+  "country_name": "Estonia",
+  "states": {
+    "37": {
+      "name": "Harju County"
+    },
+    "39": {
+      "name": "Hiiu County"
+    },
+    "44": {
+      "name": "Ida-Viru County"
+    },
+    "49": {
+      "name": "Jõgeva County"
+    },
+    "51": {
+      "name": "Järva County"
+    },
+    "57": {
+      "name": "Lääne County"
+    },
+    "59": {
+      "name": "Lääne-Viru County"
+    },
+    "65": {
+      "name": "Põlva County"
+    },
+    "67": {
+      "name": "Pärnu County"
+    },
+    "70": {
+      "name": "Rapla County"
+    },
+    "74": {
+      "name": "Saare County"
+    },
+    "78": {
+      "name": "Tartu County"
+    },
+    "82": {
+      "name": "Valga County"
+    },
+    "84": {
+      "name": "Viljandi County"
+    },
+    "86": {
+      "name": "Võru County"
+    }
+  }
+}

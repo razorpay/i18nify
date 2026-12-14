@@ -1,0 +1,26 @@
+{
+  "country_name": "Belarus",
+  "states": {
+    "BR": {
+      "name": "Brest Region"
+    },
+    "HO": {
+      "name": "Gomel Region"
+    },
+    "HR": {
+      "name": "Grodno Region"
+    },
+    "HM": {
+      "name": "Minsk"
+    },
+    "MI": {
+      "name": "Minsk Region"
+    },
+    "MA": {
+      "name": "Mogilev Region"
+    },
+    "VI": {
+      "name": "Vitebsk Region"
+    }
+  }
+}

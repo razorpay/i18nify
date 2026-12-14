@@ -1,0 +1,131 @@
+{
+  "country_name": "France",
+  "states": {
+    "75": {
+      "name": "Paris"
+    },
+    "WF-AL": {
+      "name": "Alo"
+    },
+    "A": {
+      "name": "Alsace"
+    },
+    "B": {
+      "name": "Aquitaine"
+    },
+    "C": {
+      "name": "Auvergne"
+    },
+    "ARA": {
+      "name": "Auvergne-Rhône-Alpes"
+    },
+    "BFC": {
+      "name": "Bourgogne-Franche-Comté"
+    },
+    "BRE": {
+      "name": "Brittany"
+    },
+    "D": {
+      "name": "Burgundy"
+    },
+    "CVL": {
+      "name": "Centre-Val de Loire"
+    },
+    "G": {
+      "name": "Champagne-Ardenne"
+    },
+    "COR": {
+      "name": "Corsica"
+    },
+    "I": {
+      "name": "Franche-Comté"
+    },
+    "GF": {
+      "name": "French Guiana"
+    },
+    "PF": {
+      "name": "French Polynesia"
+    },
+    "GES": {
+      "name": "Grand Est"
+    },
+    "GP": {
+      "name": "Guadeloupe"
+    },
+    "HDF": {
+      "name": "Hauts-de-France"
+    },
+    "IDF": {
+      "name": "Île-de-France"
+    },
+    "K": {
+      "name": "Languedoc-Roussillon"
+    },
+    "L": {
+      "name": "Limousin"
+    },
+    "M": {
+      "name": "Lorraine"
+    },
+    "P": {
+      "name": "Lower Normandy"
+    },
+    "MQ": {
+      "name": "Martinique"
+    },
+    "YT": {
+      "name": "Mayotte"
+    },
+    "O": {
+      "name": "Nord-Pas-de-Calais"
+    },
+    "NOR": {
+      "name": "Normandy"
+    },
+    "NAQ": {
+      "name": "Nouvelle-Aquitaine"
+    },
+    "OCC": {
+      "name": "Occitania"
+    },
+    "PDL": {
+      "name": "Pays de la Loire"
+    },
+    "S": {
+      "name": "Picardy"
+    },
+    "T": {
+      "name": "Poitou-Charentes"
+    },
+    "PAC": {
+      "name": "Provence-Alpes-Côte d'Azur"
+    },
+    "RE": {
+      "name": "Réunion"
+    },
+    "V": {
+      "name": "Rhône-Alpes"
+    },
+    "BL": {
+      "name": "Saint Barthélemy"
+    },
+    "MF": {
+      "name": "Saint Martin"
+    },
+    "PM": {
+      "name": "Saint Pierre and Miquelon"
+    },
+    "WF-SG": {
+      "name": "Sigave"
+    },
+    "Q": {
+      "name": "Upper Normandy"
+    },
+    "WF-UV": {
+      "name": "Uvea"
+    },
+    "WF": {
+      "name": "Wallis and Futuna"
+    }
+  }
+}

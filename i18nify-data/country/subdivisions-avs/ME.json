@@ -1,0 +1,71 @@
+{
+  "country_name": "Montenegro",
+  "states": {
+    "10": {
+      "name": "Kotor Municipality"
+    },
+    "11": {
+      "name": "Mojkovac Municipality"
+    },
+    "12": {
+      "name": "Nikšić Municipality"
+    },
+    "13": {
+      "name": "Plav Municipality"
+    },
+    "14": {
+      "name": "Pljevlja Municipality"
+    },
+    "15": {
+      "name": "Plužine Municipality"
+    },
+    "16": {
+      "name": "Podgorica Municipality"
+    },
+    "17": {
+      "name": "Rožaje Municipality"
+    },
+    "18": {
+      "name": "Šavnik Municipality"
+    },
+    "19": {
+      "name": "Tivat Municipality"
+    },
+    "20": {
+      "name": "Ulcinj Municipality"
+    },
+    "21": {
+      "name": "Žabljak Municipality"
+    },
+    "22": {
+      "name": "Gusinje Municipality"
+    },
+    "23": {
+      "name": "Petnjica Municipality"
+    },
+    "01": {
+      "name": "Andrijevica Municipality"
+    },
+    "02": {
+      "name": "Bar Municipality"
+    },
+    "03": {
+      "name": "Berane Municipality"
+    },
+    "04": {
+      "name": "Bijelo Polje Municipality"
+    },
+    "05": {
+      "name": "Budva Municipality"
+    },
+    "07": {
+      "name": "Danilovgrad Municipality"
+    },
+    "09": {
+      "name": "Kolašin Municipality"
+    },
+    "06": {
+      "name": "Old Royal Capital Cetinje"
+    }
+  }
+}

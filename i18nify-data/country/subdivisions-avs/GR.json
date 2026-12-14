@@ -1,0 +1,119 @@
+{
+  "country_name": "Greece",
+  "states": {
+    "11": {
+      "name": "Argolis Regional Unit"
+    },
+    "12": {
+      "name": "Arcadia Prefecture"
+    },
+    "13": {
+      "name": "Achaea Regional Unit"
+    },
+    "15": {
+      "name": "Corinthia Regional Unit"
+    },
+    "16": {
+      "name": "Laconia"
+    },
+    "22": {
+      "name": "Corfu Prefecture"
+    },
+    "23": {
+      "name": "Kefalonia Prefecture"
+    },
+    "24": {
+      "name": "Lefkada Regional Unit"
+    },
+    "33": {
+      "name": "Ioannina Regional Unit"
+    },
+    "34": {
+      "name": "Preveza Prefecture"
+    },
+    "41": {
+      "name": "Karditsa Regional Unit"
+    },
+    "42": {
+      "name": "Larissa Prefecture"
+    },
+    "51": {
+      "name": "Grevena Prefecture"
+    },
+    "52": {
+      "name": "Drama Regional Unit"
+    },
+    "53": {
+      "name": "Imathia Regional Unit"
+    },
+    "54": {
+      "name": "Thessaloniki Regional Unit"
+    },
+    "56": {
+      "name": "Kastoria Regional Unit"
+    },
+    "57": {
+      "name": "Kilkis Regional Unit"
+    },
+    "58": {
+      "name": "Kozani Prefecture"
+    },
+    "59": {
+      "name": "Pella Regional Unit"
+    },
+    "62": {
+      "name": "Serres Prefecture"
+    },
+    "94": {
+      "name": "Chania Regional Unit"
+    },
+    "01": {
+      "name": "Aetolia-Acarnania Regional Unit"
+    },
+    "I": {
+      "name": "Attica Region"
+    },
+    "03": {
+      "name": "Boeotia Regional Unit"
+    },
+    "H": {
+      "name": "Central Greece Region"
+    },
+    "B": {
+      "name": "Central Macedonia"
+    },
+    "M": {
+      "name": "Crete Region"
+    },
+    "A2": {
+      "name": "East Attica Regional Unit"
+    },
+    "A": {
+      "name": "East Macedonia and Thrace"
+    },
+    "D": {
+      "name": "Epirus Region"
+    },
+    "04": {
+      "name": "Euboea"
+    },
+    "F": {
+      "name": "Ionian Islands Region"
+    },
+    "J": {
+      "name": "Peloponnese Region"
+    },
+    "06": {
+      "name": "Phthiotis Prefecture"
+    },
+    "L": {
+      "name": "South Aegean"
+    },
+    "G": {
+      "name": "West Greece Region"
+    },
+    "C": {
+      "name": "West Macedonia Region"
+    }
+  }
+}

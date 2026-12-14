@@ -1,0 +1,215 @@
+{
+  "country_name": "Bangladesh",
+  "states": {
+    "10": {
+      "name": "Chittagong District"
+    },
+    "11": {
+      "name": "Cox's Bazar District"
+    },
+    "12": {
+      "name": "Chuadanga District"
+    },
+    "13": {
+      "name": "Dhaka District"
+    },
+    "14": {
+      "name": "Dinajpur District"
+    },
+    "15": {
+      "name": "Faridpur District"
+    },
+    "16": {
+      "name": "Feni District"
+    },
+    "17": {
+      "name": "Gopalganj District"
+    },
+    "18": {
+      "name": "Gazipur District"
+    },
+    "19": {
+      "name": "Gaibandha District"
+    },
+    "20": {
+      "name": "Habiganj District"
+    },
+    "21": {
+      "name": "Jamalpur District"
+    },
+    "22": {
+      "name": "Jessore District"
+    },
+    "23": {
+      "name": "Jhenaidah District"
+    },
+    "24": {
+      "name": "Joypurhat District"
+    },
+    "25": {
+      "name": "Jhalokati District"
+    },
+    "26": {
+      "name": "Kishoreganj District"
+    },
+    "27": {
+      "name": "Khulna District"
+    },
+    "28": {
+      "name": "Kurigram District"
+    },
+    "29": {
+      "name": "Khagrachari District"
+    },
+    "30": {
+      "name": "Kushtia District"
+    },
+    "31": {
+      "name": "Lakshmipur District"
+    },
+    "32": {
+      "name": "Lalmonirhat District"
+    },
+    "33": {
+      "name": "Bahadia"
+    },
+    "34": {
+      "name": "Mymensingh District"
+    },
+    "35": {
+      "name": "Munshiganj District"
+    },
+    "36": {
+      "name": "Madaripur District"
+    },
+    "38": {
+      "name": "Moulvibazar District"
+    },
+    "39": {
+      "name": "Meherpur District"
+    },
+    "40": {
+      "name": "Narayanganj District"
+    },
+    "41": {
+      "name": "Netrokona District"
+    },
+    "43": {
+      "name": "Narail District"
+    },
+    "44": {
+      "name": "Natore District"
+    },
+    "45": {
+      "name": "Chapai Nawabganj District"
+    },
+    "46": {
+      "name": "Nilphamari District"
+    },
+    "47": {
+      "name": "Noakhali District"
+    },
+    "48": {
+      "name": "Naogaon District"
+    },
+    "49": {
+      "name": "Pabna District"
+    },
+    "50": {
+      "name": "Pirojpur District"
+    },
+    "51": {
+      "name": "Patuakhali District"
+    },
+    "52": {
+      "name": "Panchagarh District"
+    },
+    "53": {
+      "name": "Rajbari District"
+    },
+    "54": {
+      "name": "Rajshahi District"
+    },
+    "55": {
+      "name": "Rangpur District"
+    },
+    "56": {
+      "name": "Rangamati Hill District"
+    },
+    "57": {
+      "name": "Sherpur District"
+    },
+    "58": {
+      "name": "Satkhira District"
+    },
+    "59": {
+      "name": "Sirajganj District"
+    },
+    "60": {
+      "name": "Sylhet District"
+    },
+    "61": {
+      "name": "Sunamganj District"
+    },
+    "62": {
+      "name": "Shariatpur District"
+    },
+    "63": {
+      "name": "Tangail District"
+    },
+    "64": {
+      "name": "Thakurgaon District"
+    },
+    "05": {
+      "name": "Bagerhat District"
+    },
+    "01": {
+      "name": "Bandarban District"
+    },
+    "02": {
+      "name": "Barguna District"
+    },
+    "06": {
+      "name": "Barisal District"
+    },
+    "A": {
+      "name": "Barisal Division"
+    },
+    "07": {
+      "name": "Bhola District"
+    },
+    "03": {
+      "name": "Bogra District"
+    },
+    "04": {
+      "name": "Brahmanbaria District"
+    },
+    "09": {
+      "name": "Chandpur District"
+    },
+    "B": {
+      "name": "Chittagong Division"
+    },
+    "08": {
+      "name": "Comilla District"
+    },
+    "C": {
+      "name": "Dhaka Division"
+    },
+    "D": {
+      "name": "Khulna Division"
+    },
+    "H": {
+      "name": "Mymensingh Division"
+    },
+    "E": {
+      "name": "Rajshahi Division"
+    },
+    "F": {
+      "name": "Rangpur Division"
+    },
+    "G": {
+      "name": "Sylhet Division"
+    }
+  }
+}

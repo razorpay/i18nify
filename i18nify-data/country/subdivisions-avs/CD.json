@@ -1,0 +1,83 @@
+{
+  "country_name": "Democratic Republic of the Congo",
+  "states": {
+    "BU": {
+      "name": "Bas-Uélé"
+    },
+    "EQ": {
+      "name": "Équateur"
+    },
+    "HK": {
+      "name": "Haut-Katanga"
+    },
+    "HL": {
+      "name": "Haut-Lomami"
+    },
+    "HU": {
+      "name": "Haut-Uélé"
+    },
+    "IT": {
+      "name": "Ituri"
+    },
+    "KS": {
+      "name": "Kasaï"
+    },
+    "KC": {
+      "name": "Kasaï Central"
+    },
+    "KE": {
+      "name": "Kasaï Oriental"
+    },
+    "KN": {
+      "name": "Kinshasa"
+    },
+    "BC": {
+      "name": "Kongo Central"
+    },
+    "KG": {
+      "name": "Kwango"
+    },
+    "KL": {
+      "name": "Kwilu"
+    },
+    "LO": {
+      "name": "Lomami"
+    },
+    "LU": {
+      "name": "Lualaba"
+    },
+    "MN": {
+      "name": "Mai-Ndombe"
+    },
+    "MA": {
+      "name": "Maniema"
+    },
+    "MO": {
+      "name": "Mongala"
+    },
+    "NK": {
+      "name": "Nord-Kivu"
+    },
+    "NU": {
+      "name": "Nord-Ubangi"
+    },
+    "SA": {
+      "name": "Sankuru"
+    },
+    "SK": {
+      "name": "Sud-Kivu"
+    },
+    "SU": {
+      "name": "Sud-Ubangi"
+    },
+    "TA": {
+      "name": "Tanganyika"
+    },
+    "TO": {
+      "name": "Tshopo"
+    },
+    "TU": {
+      "name": "Tshuapa"
+    }
+  }
+}

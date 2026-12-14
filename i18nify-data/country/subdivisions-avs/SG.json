@@ -1,0 +1,23 @@
+{
+  "country_name": "Singapore",
+  "states": {
+    "01": {
+      "name": "Central Singapore Community Development Council"
+    },
+    "02": {
+      "name": "North East Community Development Council"
+    },
+    "03": {
+      "name": "North West Community Development Council"
+    },
+    "04": {
+      "name": "South East Community Development Council"
+    },
+    "05": {
+      "name": "South West Community Development Council"
+    },
+    "nan": {
+      "name": "nan"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "country_name": "Germany",
+  "states": {
+    "BW": {
+      "name": "Baden-Württemberg"
+    },
+    "BY": {
+      "name": "Bavaria"
+    },
+    "BE": {
+      "name": "Berlin"
+    },
+    "BB": {
+      "name": "Brandenburg"
+    },
+    "HB": {
+      "name": "Bremen"
+    },
+    "HH": {
+      "name": "Hamburg"
+    },
+    "HE": {
+      "name": "Hesse"
+    },
+    "NI": {
+      "name": "Lower Saxony"
+    },
+    "MV": {
+      "name": "Mecklenburg-Vorpommern"
+    },
+    "NW": {
+      "name": "North Rhine-Westphalia"
+    },
+    "RP": {
+      "name": "Rhineland-Palatinate"
+    },
+    "SL": {
+      "name": "Saarland"
+    },
+    "SN": {
+      "name": "Saxony"
+    },
+    "ST": {
+      "name": "Saxony-Anhalt"
+    },
+    "SH": {
+      "name": "Schleswig-Holstein"
+    },
+    "TH": {
+      "name": "Thuringia"
+    }
+  }
+}

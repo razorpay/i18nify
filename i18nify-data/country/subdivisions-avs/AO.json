@@ -1,0 +1,56 @@
+{
+  "country_name": "Angola",
+  "states": {
+    "BGO": {
+      "name": "Bengo Province"
+    },
+    "BGU": {
+      "name": "Benguela Province"
+    },
+    "BIE": {
+      "name": "Bié Province"
+    },
+    "CAB": {
+      "name": "Cabinda Province"
+    },
+    "CCU": {
+      "name": "Cuando Cubango Province"
+    },
+    "CNO": {
+      "name": "Cuanza Norte Province"
+    },
+    "CUS": {
+      "name": "Cuanza Sul"
+    },
+    "CNN": {
+      "name": "Cunene Province"
+    },
+    "HUA": {
+      "name": "Huambo Province"
+    },
+    "HUI": {
+      "name": "Huíla Province"
+    },
+    "LUA": {
+      "name": "Luanda Province"
+    },
+    "LNO": {
+      "name": "Lunda Norte Province"
+    },
+    "LSU": {
+      "name": "Lunda Sul Province"
+    },
+    "MAL": {
+      "name": "Malanje Province"
+    },
+    "MOX": {
+      "name": "Moxico Province"
+    },
+    "UIG": {
+      "name": "Uíge Province"
+    },
+    "ZAI": {
+      "name": "Zaire Province"
+    }
+  }
+}

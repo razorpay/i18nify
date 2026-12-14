@@ -1,0 +1,83 @@
+{
+  "country_name": "Egypt",
+  "states": {
+    "ALX": {
+      "name": "Alexandria Governorate"
+    },
+    "ASN": {
+      "name": "Aswan Governorate"
+    },
+    "AST": {
+      "name": "Asyut Governorate"
+    },
+    "BH": {
+      "name": "Beheira Governorate"
+    },
+    "BNS": {
+      "name": "Beni Suef Governorate"
+    },
+    "C": {
+      "name": "Cairo Governorate"
+    },
+    "DK": {
+      "name": "Dakahlia Governorate"
+    },
+    "DT": {
+      "name": "Damietta Governorate"
+    },
+    "FYM": {
+      "name": "Faiyum Governorate"
+    },
+    "GH": {
+      "name": "Gharbia Governorate"
+    },
+    "GZ": {
+      "name": "Giza Governorate"
+    },
+    "IS": {
+      "name": "Ismailia Governorate"
+    },
+    "KFS": {
+      "name": "Kafr el-Sheikh Governorate"
+    },
+    "LX": {
+      "name": "Luxor Governorate"
+    },
+    "MT": {
+      "name": "Matrouh Governorate"
+    },
+    "MN": {
+      "name": "Minya Governorate"
+    },
+    "MNF": {
+      "name": "Monufia Governorate"
+    },
+    "WAD": {
+      "name": "New Valley Governorate"
+    },
+    "SIN": {
+      "name": "North Sinai Governorate"
+    },
+    "PTS": {
+      "name": "Port Said Governorate"
+    },
+    "KB": {
+      "name": "Qalyubia Governorate"
+    },
+    "KN": {
+      "name": "Qena Governorate"
+    },
+    "BA": {
+      "name": "Red Sea Governorate"
+    },
+    "SHG": {
+      "name": "Sohag Governorate"
+    },
+    "JS": {
+      "name": "South Sinai Governorate"
+    },
+    "SUZ": {
+      "name": "Suez Governorate"
+    }
+  }
+}

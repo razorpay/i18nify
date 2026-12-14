@@ -1,0 +1,95 @@
+{
+  "country_name": "Malawi",
+  "states": {
+    "BA": {
+      "name": "Balaka District"
+    },
+    "BL": {
+      "name": "Blantyre District"
+    },
+    "C": {
+      "name": "Central Region"
+    },
+    "CK": {
+      "name": "Chikwawa District"
+    },
+    "CR": {
+      "name": "Chiradzulu District"
+    },
+    "CT": {
+      "name": "Chitipa district"
+    },
+    "DE": {
+      "name": "Dedza District"
+    },
+    "DO": {
+      "name": "Dowa District"
+    },
+    "KR": {
+      "name": "Karonga District"
+    },
+    "KS": {
+      "name": "Kasungu District"
+    },
+    "LK": {
+      "name": "Likoma District"
+    },
+    "LI": {
+      "name": "Lilongwe District"
+    },
+    "MH": {
+      "name": "Machinga District"
+    },
+    "MG": {
+      "name": "Mangochi District"
+    },
+    "MC": {
+      "name": "Mchinji District"
+    },
+    "MU": {
+      "name": "Mulanje District"
+    },
+    "MW": {
+      "name": "Mwanza District"
+    },
+    "MZ": {
+      "name": "Mzimba District"
+    },
+    "NB": {
+      "name": "Nkhata Bay District"
+    },
+    "NK": {
+      "name": "Nkhotakota District"
+    },
+    "N": {
+      "name": "Northern Region"
+    },
+    "NS": {
+      "name": "Nsanje District"
+    },
+    "NU": {
+      "name": "Ntcheu District"
+    },
+    "NI": {
+      "name": "Ntchisi District"
+    },
+    "PH": {
+      "name": "Phalombe District"
+    },
+    "RU": {
+      "name": "Rumphi District"
+    },
+    "SA": {
+      "name": "Salima District"
+    },
+    "S": {
+      "name": "Southern Region"
+    },
+    "TH": {
+      "name": "Thyolo District"
+    },
+    "ZO": {
+      "name": "Zomba District"
+    }
+  }
+}

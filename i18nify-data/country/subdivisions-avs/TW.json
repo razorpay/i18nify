@@ -1,0 +1,71 @@
+{
+  "country_name": "Taiwan",
+  "states": {
+    "CHA": {
+      "name": "Changhua"
+    },
+    "CYI": {
+      "name": "Chiayi"
+    },
+    "CYQ": {
+      "name": "Chiayi"
+    },
+    "HSQ": {
+      "name": "Hsinchu"
+    },
+    "HSZ": {
+      "name": "Hsinchu"
+    },
+    "HUA": {
+      "name": "Hualien"
+    },
+    "KHH": {
+      "name": "Kaohsiung"
+    },
+    "KEE": {
+      "name": "Keelung"
+    },
+    "KIN": {
+      "name": "Kinmen"
+    },
+    "LIE": {
+      "name": "Lienchiang"
+    },
+    "MIA": {
+      "name": "Miaoli"
+    },
+    "NAN": {
+      "name": "Nantou"
+    },
+    "NWT": {
+      "name": "New Taipei"
+    },
+    "PEN": {
+      "name": "Penghu"
+    },
+    "PIF": {
+      "name": "Pingtung"
+    },
+    "TXG": {
+      "name": "Taichung"
+    },
+    "TNN": {
+      "name": "Tainan"
+    },
+    "TPE": {
+      "name": "Taipei"
+    },
+    "TTT": {
+      "name": "Taitung"
+    },
+    "TAO": {
+      "name": "Taoyuan"
+    },
+    "ILA": {
+      "name": "Yilan"
+    },
+    "YUN": {
+      "name": "Yunlin"
+    }
+  }
+}

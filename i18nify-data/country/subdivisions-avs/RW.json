@@ -1,0 +1,20 @@
+{
+  "country_name": "Rwanda",
+  "states": {
+    "02": {
+      "name": "Eastern Province"
+    },
+    "01": {
+      "name": "Kigali district"
+    },
+    "03": {
+      "name": "Northern Province"
+    },
+    "05": {
+      "name": "Southern Province"
+    },
+    "04": {
+      "name": "Western Province"
+    }
+  }
+}

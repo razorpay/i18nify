@@ -1,0 +1,32 @@
+{
+  "country_name": "Kyrgyzstan",
+  "states": {
+    "B": {
+      "name": "Batken Region"
+    },
+    "GB": {
+      "name": "Bishkek"
+    },
+    "C": {
+      "name": "Chuy Region"
+    },
+    "Y": {
+      "name": "Issyk-Kul Region"
+    },
+    "J": {
+      "name": "Jalal-Abad Region"
+    },
+    "N": {
+      "name": "Naryn Region"
+    },
+    "GO": {
+      "name": "Osh"
+    },
+    "O": {
+      "name": "Osh Region"
+    },
+    "T": {
+      "name": "Talas Region"
+    }
+  }
+}

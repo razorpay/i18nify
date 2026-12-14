@@ -1,0 +1,56 @@
+{
+  "country_name": "Nicaragua",
+  "states": {
+    "BO": {
+      "name": "Boaco"
+    },
+    "CA": {
+      "name": "Carazo"
+    },
+    "CI": {
+      "name": "Chinandega"
+    },
+    "CO": {
+      "name": "Chontales"
+    },
+    "ES": {
+      "name": "Estelí"
+    },
+    "GR": {
+      "name": "Granada"
+    },
+    "JI": {
+      "name": "Jinotega"
+    },
+    "LE": {
+      "name": "León"
+    },
+    "MD": {
+      "name": "Madriz"
+    },
+    "MN": {
+      "name": "Managua"
+    },
+    "MS": {
+      "name": "Masaya"
+    },
+    "MT": {
+      "name": "Matagalpa"
+    },
+    "AN": {
+      "name": "North Caribbean Coast"
+    },
+    "NS": {
+      "name": "Nueva Segovia\t"
+    },
+    "SJ": {
+      "name": "Río San Juan"
+    },
+    "RI": {
+      "name": "Rivas"
+    },
+    "AS": {
+      "name": "South Caribbean Coast"
+    }
+  }
+}

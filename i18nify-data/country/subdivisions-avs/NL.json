@@ -1,0 +1,50 @@
+{
+  "country_name": "Netherlands",
+  "states": {
+    "BQ1": {
+      "name": "Bonaire"
+    },
+    "DR": {
+      "name": "Drenthe"
+    },
+    "FL": {
+      "name": "Flevoland"
+    },
+    "FR": {
+      "name": "Friesland"
+    },
+    "GE": {
+      "name": "Gelderland"
+    },
+    "GR": {
+      "name": "Groningen"
+    },
+    "LI": {
+      "name": "Limburg"
+    },
+    "NB": {
+      "name": "North Brabant"
+    },
+    "NH": {
+      "name": "North Holland"
+    },
+    "OV": {
+      "name": "Overijssel"
+    },
+    "BQ2": {
+      "name": "Saba"
+    },
+    "BQ3": {
+      "name": "Sint Eustatius"
+    },
+    "ZH": {
+      "name": "South Holland"
+    },
+    "UT": {
+      "name": "Utrecht"
+    },
+    "ZE": {
+      "name": "Zeeland"
+    }
+  }
+}

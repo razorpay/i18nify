@@ -1,0 +1,98 @@
+{
+  "country_name": "Dominican Republic",
+  "states": {
+    "10": {
+      "name": "Independencia"
+    },
+    "11": {
+      "name": "La Altagracia Province"
+    },
+    "12": {
+      "name": "La Romana Province"
+    },
+    "13": {
+      "name": "La Vega Province"
+    },
+    "14": {
+      "name": "María Trinidad Sánchez Province"
+    },
+    "15": {
+      "name": "Monte Cristi Province"
+    },
+    "16": {
+      "name": "Pedernales Province"
+    },
+    "17": {
+      "name": "Peravia Province"
+    },
+    "18": {
+      "name": "Puerto Plata Province"
+    },
+    "19": {
+      "name": "Hermanas Mirabal Province"
+    },
+    "20": {
+      "name": "Samaná Province"
+    },
+    "21": {
+      "name": "San Cristóbal Province"
+    },
+    "22": {
+      "name": "San Juan Province"
+    },
+    "23": {
+      "name": "San Pedro de Macorís"
+    },
+    "24": {
+      "name": "Sánchez Ramírez Province"
+    },
+    "25": {
+      "name": "Santiago Province"
+    },
+    "26": {
+      "name": "Santiago Rodríguez Province"
+    },
+    "27": {
+      "name": "Valverde Province"
+    },
+    "28": {
+      "name": "Monseñor Nouel Province"
+    },
+    "29": {
+      "name": "Monte Plata Province"
+    },
+    "30": {
+      "name": "Hato Mayor Province"
+    },
+    "31": {
+      "name": "San José de Ocoa Province"
+    },
+    "32": {
+      "name": "Santo Domingo Province"
+    },
+    "02": {
+      "name": "Azua Province"
+    },
+    "03": {
+      "name": "Baoruco Province"
+    },
+    "04": {
+      "name": "Barahona Province"
+    },
+    "05": {
+      "name": "Dajabón Province"
+    },
+    "01": {
+      "name": "Distrito Nacional"
+    },
+    "06": {
+      "name": "Duarte Province"
+    },
+    "08": {
+      "name": "El Seibo Province"
+    },
+    "09": {
+      "name": "Espaillat Province"
+    }
+  }
+}

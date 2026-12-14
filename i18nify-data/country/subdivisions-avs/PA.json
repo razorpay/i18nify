@@ -1,0 +1,44 @@
+{
+  "country_name": "Panama",
+  "states": {
+    "1": {
+      "name": "Bocas del Toro Province"
+    },
+    "2": {
+      "name": "Coclé Province"
+    },
+    "3": {
+      "name": "Colón Province"
+    },
+    "4": {
+      "name": "Chiriquí Province"
+    },
+    "5": {
+      "name": "Darién Province"
+    },
+    "6": {
+      "name": "Herrera Province"
+    },
+    "7": {
+      "name": "Los Santos Province"
+    },
+    "8": {
+      "name": "Panamá Province"
+    },
+    "9": {
+      "name": "Veraguas Province"
+    },
+    "10": {
+      "name": "Panamá Oeste Province"
+    },
+    "EM": {
+      "name": "Emberá-Wounaan Comarca"
+    },
+    "KY": {
+      "name": "Guna Yala"
+    },
+    "NB": {
+      "name": "Ngöbe-Buglé Comarca"
+    }
+  }
+}

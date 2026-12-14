@@ -1,0 +1,26 @@
+{
+  "country_name": "United Arab Emirates",
+  "states": {
+    "AZ": {
+      "name": "Abu Dhabi Emirate"
+    },
+    "AJ": {
+      "name": "Ajman Emirate"
+    },
+    "DU": {
+      "name": "Dubai"
+    },
+    "FU": {
+      "name": "Fujairah"
+    },
+    "RK": {
+      "name": "Ras al-Khaimah"
+    },
+    "SH": {
+      "name": "Sharjah Emirate"
+    },
+    "UQ": {
+      "name": "Umm al-Quwain"
+    }
+  }
+}

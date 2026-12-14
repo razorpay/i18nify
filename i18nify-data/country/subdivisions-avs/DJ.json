@@ -1,0 +1,23 @@
+{
+  "country_name": "Djibouti",
+  "states": {
+    "AS": {
+      "name": "Ali Sabieh Region"
+    },
+    "AR": {
+      "name": "Arta Region"
+    },
+    "DI": {
+      "name": "Dikhil Region"
+    },
+    "DJ": {
+      "name": "Djibouti"
+    },
+    "OB": {
+      "name": "Obock Region"
+    },
+    "TA": {
+      "name": "Tadjourah Region"
+    }
+  }
+}

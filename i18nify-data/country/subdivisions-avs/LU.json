@@ -1,0 +1,50 @@
+{
+  "country_name": "Luxembourg",
+  "states": {
+    "CA": {
+      "name": "Canton of Capellen"
+    },
+    "CL": {
+      "name": "Canton of Clervaux"
+    },
+    "DI": {
+      "name": "Canton of Diekirch"
+    },
+    "EC": {
+      "name": "Canton of Echternach"
+    },
+    "ES": {
+      "name": "Canton of Esch-sur-Alzette"
+    },
+    "GR": {
+      "name": "Canton of Grevenmacher"
+    },
+    "LU": {
+      "name": "Canton of Luxembourg"
+    },
+    "ME": {
+      "name": "Canton of Mersch"
+    },
+    "RD": {
+      "name": "Canton of Redange"
+    },
+    "RM": {
+      "name": "Canton of Remich"
+    },
+    "VD": {
+      "name": "Canton of Vianden"
+    },
+    "WI": {
+      "name": "Canton of Wiltz"
+    },
+    "D": {
+      "name": "Diekirch District"
+    },
+    "G": {
+      "name": "Grevenmacher District"
+    },
+    "L": {
+      "name": "Luxembourg District"
+    }
+  }
+}

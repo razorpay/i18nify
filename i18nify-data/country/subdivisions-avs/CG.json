@@ -1,0 +1,41 @@
+{
+  "country_name": "Congo",
+  "states": {
+    "2": {
+      "name": "Lékoumou Department"
+    },
+    "5": {
+      "name": "Kouilou Department"
+    },
+    "7": {
+      "name": "Likouala Department"
+    },
+    "8": {
+      "name": "Cuvette Department"
+    },
+    "9": {
+      "name": "Niari Department"
+    },
+    "11": {
+      "name": "Bouenza Department"
+    },
+    "12": {
+      "name": "Pool Department"
+    },
+    "13": {
+      "name": "Sangha Department"
+    },
+    "14": {
+      "name": "Plateaux Department"
+    },
+    "15": {
+      "name": "Cuvette-Ouest Department"
+    },
+    "16": {
+      "name": "Pointe-Noire"
+    },
+    "BZV": {
+      "name": "Brazzaville"
+    }
+  }
+}

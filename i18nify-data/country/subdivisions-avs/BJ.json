@@ -1,0 +1,41 @@
+{
+  "country_name": "Benin",
+  "states": {
+    "AL": {
+      "name": "Alibori Department"
+    },
+    "AK": {
+      "name": "Atakora Department"
+    },
+    "AQ": {
+      "name": "Atlantique Department"
+    },
+    "BO": {
+      "name": "Borgou Department"
+    },
+    "CO": {
+      "name": "Collines Department"
+    },
+    "DO": {
+      "name": "Donga Department"
+    },
+    "KO": {
+      "name": "Kouffo Department"
+    },
+    "LI": {
+      "name": "Littoral Department"
+    },
+    "MO": {
+      "name": "Mono Department"
+    },
+    "OU": {
+      "name": "Ouémé Department"
+    },
+    "PL": {
+      "name": "Plateau Department"
+    },
+    "ZO": {
+      "name": "Zou Department"
+    }
+  }
+}

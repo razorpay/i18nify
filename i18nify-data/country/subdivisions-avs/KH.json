@@ -1,0 +1,74 @@
+{
+  "country_name": "Cambodia",
+  "states": {
+    "1": {
+      "name": "Banteay Meanchey Province"
+    },
+    "2": {
+      "name": "Battambang Province"
+    },
+    "3": {
+      "name": "Kampong Cham Province"
+    },
+    "4": {
+      "name": "Kampong Chhnang Province"
+    },
+    "5": {
+      "name": "Kampong Speu Province"
+    },
+    "7": {
+      "name": "Kampot Province"
+    },
+    "8": {
+      "name": "Kandal Province"
+    },
+    "9": {
+      "name": "Koh Kong Province"
+    },
+    "10": {
+      "name": "Kratié Province"
+    },
+    "11": {
+      "name": "Mondulkiri Province"
+    },
+    "12": {
+      "name": "Phnom Penh"
+    },
+    "13": {
+      "name": "Preah Vihear Province"
+    },
+    "14": {
+      "name": "Prey Veng Province"
+    },
+    "15": {
+      "name": "Pursat Province"
+    },
+    "16": {
+      "name": "Ratanakiri Province"
+    },
+    "17": {
+      "name": "Siem Reap Province"
+    },
+    "18": {
+      "name": "Sihanoukville Province"
+    },
+    "19": {
+      "name": "Stung Treng Province"
+    },
+    "20": {
+      "name": "Svay Rieng Province"
+    },
+    "21": {
+      "name": "Takéo Province"
+    },
+    "22": {
+      "name": "Oddar Meanchey Province"
+    },
+    "23": {
+      "name": "Kep Province"
+    },
+    "24": {
+      "name": "Pailin Province"
+    }
+  }
+}

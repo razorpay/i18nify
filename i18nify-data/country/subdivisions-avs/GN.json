@@ -1,0 +1,125 @@
+{
+  "country_name": "Guinea",
+  "states": {
+    "BE": {
+      "name": "Beyla Prefecture"
+    },
+    "BF": {
+      "name": "Boffa Prefecture"
+    },
+    "BK": {
+      "name": "Boké Prefecture"
+    },
+    "B": {
+      "name": "Boké Region"
+    },
+    "C": {
+      "name": "Conakry"
+    },
+    "CO": {
+      "name": "Coyah Prefecture"
+    },
+    "DB": {
+      "name": "Dabola Prefecture"
+    },
+    "DL": {
+      "name": "Dalaba Prefecture"
+    },
+    "DI": {
+      "name": "Dinguiraye Prefecture"
+    },
+    "DU": {
+      "name": "Dubréka Prefecture"
+    },
+    "FA": {
+      "name": "Faranah Prefecture"
+    },
+    "FO": {
+      "name": "Forécariah Prefecture"
+    },
+    "FR": {
+      "name": "Fria Prefecture"
+    },
+    "GA": {
+      "name": "Gaoual Prefecture"
+    },
+    "GU": {
+      "name": "Guéckédou Prefecture"
+    },
+    "KA": {
+      "name": "Kankan Prefecture"
+    },
+    "K": {
+      "name": "Kankan Region"
+    },
+    "KE": {
+      "name": "Kérouané Prefecture"
+    },
+    "KD": {
+      "name": "Kindia Prefecture"
+    },
+    "D": {
+      "name": "Kindia Region"
+    },
+    "KS": {
+      "name": "Kissidougou Prefecture"
+    },
+    "KB": {
+      "name": "Koubia Prefecture"
+    },
+    "KN": {
+      "name": "Koundara Prefecture"
+    },
+    "KO": {
+      "name": "Kouroussa Prefecture"
+    },
+    "LA": {
+      "name": "Labé Prefecture"
+    },
+    "L": {
+      "name": "Labé Region"
+    },
+    "LE": {
+      "name": "Lélouma Prefecture"
+    },
+    "LO": {
+      "name": "Lola Prefecture"
+    },
+    "MC": {
+      "name": "Macenta Prefecture"
+    },
+    "ML": {
+      "name": "Mali Prefecture"
+    },
+    "MM": {
+      "name": "Mamou Prefecture"
+    },
+    "M": {
+      "name": "Mamou Region"
+    },
+    "MD": {
+      "name": "Mandiana Prefecture"
+    },
+    "NZ": {
+      "name": "Nzérékoré Prefecture"
+    },
+    "N": {
+      "name": "Nzérékoré Region"
+    },
+    "PI": {
+      "name": "Pita Prefecture"
+    },
+    "SI": {
+      "name": "Siguiri Prefecture"
+    },
+    "TE": {
+      "name": "Télimélé Prefecture"
+    },
+    "TO": {
+      "name": "Tougué Prefecture"
+    },
+    "YO": {
+      "name": "Yomou Prefecture"
+    }
+  }
+}

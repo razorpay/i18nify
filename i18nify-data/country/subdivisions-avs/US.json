@@ -1,0 +1,173 @@
+{
+  "country_name": "United States",
+  "states": {
+    "NY": {
+      "name": "New York"
+    },
+    "PR": {
+      "name": "Puerto Rico"
+    },
+    "VI": {
+      "name": "United States Virgin Islands"
+    },
+    "MA": {
+      "name": "Massachusetts"
+    },
+    "RI": {
+      "name": "Rhode Island"
+    },
+    "NH": {
+      "name": "New Hampshire"
+    },
+    "ME": {
+      "name": "Maine"
+    },
+    "VT": {
+      "name": "Vermont"
+    },
+    "CT": {
+      "name": "Connecticut"
+    },
+    "NJ": {
+      "name": "New Jersey"
+    },
+    "PA": {
+      "name": "Pennsylvania"
+    },
+    "DE": {
+      "name": "Delaware"
+    },
+    "DC": {
+      "name": "District of Columbia"
+    },
+    "VA": {
+      "name": "Virginia"
+    },
+    "MD": {
+      "name": "Maryland"
+    },
+    "WV": {
+      "name": "West Virginia"
+    },
+    "NC": {
+      "name": "North Carolina"
+    },
+    "SC": {
+      "name": "South Carolina"
+    },
+    "GA": {
+      "name": "Georgia"
+    },
+    "FL": {
+      "name": "Florida"
+    },
+    "AL": {
+      "name": "Alabama"
+    },
+    "TN": {
+      "name": "Tennessee"
+    },
+    "MS": {
+      "name": "Mississippi"
+    },
+    "KY": {
+      "name": "Kentucky"
+    },
+    "OH": {
+      "name": "Ohio"
+    },
+    "IN": {
+      "name": "Indiana"
+    },
+    "MI": {
+      "name": "Michigan"
+    },
+    "IA": {
+      "name": "Iowa"
+    },
+    "WI": {
+      "name": "Wisconsin"
+    },
+    "MN": {
+      "name": "Minnesota"
+    },
+    "SD": {
+      "name": "South Dakota"
+    },
+    "ND": {
+      "name": "North Dakota"
+    },
+    "MT": {
+      "name": "Montana"
+    },
+    "IL": {
+      "name": "Illinois"
+    },
+    "MO": {
+      "name": "Missouri"
+    },
+    "KS": {
+      "name": "Kansas"
+    },
+    "NE": {
+      "name": "Nebraska"
+    },
+    "LA": {
+      "name": "Louisiana"
+    },
+    "AR": {
+      "name": "Arkansas"
+    },
+    "OK": {
+      "name": "Oklahoma"
+    },
+    "TX": {
+      "name": "Texas"
+    },
+    "CO": {
+      "name": "Colorado"
+    },
+    "WY": {
+      "name": "Wyoming"
+    },
+    "ID": {
+      "name": "Idaho"
+    },
+    "UT": {
+      "name": "Utah"
+    },
+    "AZ": {
+      "name": "Arizona"
+    },
+    "NM": {
+      "name": "New Mexico"
+    },
+    "NV": {
+      "name": "Nevada"
+    },
+    "CA": {
+      "name": "California"
+    },
+    "HI": {
+      "name": "Hawaii"
+    },
+    "AS": {
+      "name": "American Samoa"
+    },
+    "GU": {
+      "name": "Guam"
+    },
+    "MP": {
+      "name": "Northern Mariana Islands"
+    },
+    "OR": {
+      "name": "Oregon"
+    },
+    "WA": {
+      "name": "Washington"
+    },
+    "AK": {
+      "name": "Alaska"
+    }
+  }
+}

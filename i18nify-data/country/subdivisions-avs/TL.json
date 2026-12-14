@@ -1,0 +1,41 @@
+{
+  "country_name": "East Timor",
+  "states": {
+    "AL": {
+      "name": "Aileu municipality"
+    },
+    "AN": {
+      "name": "Ainaro Municipality"
+    },
+    "BA": {
+      "name": "Baucau Municipality"
+    },
+    "BO": {
+      "name": "Bobonaro Municipality"
+    },
+    "CO": {
+      "name": "Cova Lima Municipality"
+    },
+    "DI": {
+      "name": "Dili municipality"
+    },
+    "ER": {
+      "name": "Ermera District"
+    },
+    "LA": {
+      "name": "Lautém Municipality"
+    },
+    "LI": {
+      "name": "Liquiçá Municipality"
+    },
+    "MT": {
+      "name": "Manatuto District"
+    },
+    "MF": {
+      "name": "Manufahi Municipality"
+    },
+    "VI": {
+      "name": "Viqueque Municipality"
+    }
+  }
+}

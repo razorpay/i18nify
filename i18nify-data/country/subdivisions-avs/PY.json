@@ -1,0 +1,56 @@
+{
+  "country_name": "Paraguay",
+  "states": {
+    "1": {
+      "name": "Concepción Department"
+    },
+    "2": {
+      "name": "San Pedro Department"
+    },
+    "3": {
+      "name": "Cordillera Department"
+    },
+    "4": {
+      "name": "Guairá Department"
+    },
+    "5": {
+      "name": "Caaguazú"
+    },
+    "6": {
+      "name": "Caazapá"
+    },
+    "7": {
+      "name": "Itapúa"
+    },
+    "8": {
+      "name": "Misiones Department"
+    },
+    "9": {
+      "name": "Paraguarí Department"
+    },
+    "10": {
+      "name": "Alto Paraná Department"
+    },
+    "11": {
+      "name": "Central Department"
+    },
+    "12": {
+      "name": "Ñeembucú Department"
+    },
+    "13": {
+      "name": "Amambay Department"
+    },
+    "14": {
+      "name": "Canindeyú"
+    },
+    "15": {
+      "name": "Presidente Hayes Department"
+    },
+    "16": {
+      "name": "Alto Paraguay Department"
+    },
+    "19": {
+      "name": "Boquerón Department"
+    }
+  }
+}

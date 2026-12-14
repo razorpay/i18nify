@@ -1,0 +1,83 @@
+{
+  "country_name": "Serbia",
+  "states": {
+    "10": {
+      "name": "Podunavlje District"
+    },
+    "11": {
+      "name": "Braničevo District"
+    },
+    "12": {
+      "name": "Šumadija District"
+    },
+    "13": {
+      "name": "Pomoravlje District"
+    },
+    "14": {
+      "name": "Bor District"
+    },
+    "15": {
+      "name": "Zaječar District"
+    },
+    "16": {
+      "name": "Zlatibor District"
+    },
+    "17": {
+      "name": "Moravica District"
+    },
+    "18": {
+      "name": "Raška District"
+    },
+    "19": {
+      "name": "Rasina District"
+    },
+    "20": {
+      "name": "Nišava District"
+    },
+    "21": {
+      "name": "Toplica District"
+    },
+    "22": {
+      "name": "Pirot District"
+    },
+    "23": {
+      "name": "Jablanica District"
+    },
+    "24": {
+      "name": "Pčinja District"
+    },
+    "00": {
+      "name": "Belgrade"
+    },
+    "02": {
+      "name": "Central Banat District"
+    },
+    "09": {
+      "name": "Kolubara District"
+    },
+    "08": {
+      "name": "Mačva District"
+    },
+    "01": {
+      "name": "North Bačka District"
+    },
+    "03": {
+      "name": "North Banat District"
+    },
+    "06": {
+      "name": "South Bačka District"
+    },
+    "04": {
+      "name": "South Banat District"
+    },
+    "07": {
+      "name": "Srem District"
+    },
+    "VO": {
+      "name": "Vojvodina"
+    },
+    "05": {
+      "name": "West Bačka District"
+    }
+  }
+}

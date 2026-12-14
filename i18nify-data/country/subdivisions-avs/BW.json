@@ -1,0 +1,35 @@
+{
+  "country_name": "Botswana",
+  "states": {
+    "CE": {
+      "name": "Central District"
+    },
+    "GH": {
+      "name": "Ghanzi District"
+    },
+    "KG": {
+      "name": "Kgalagadi District"
+    },
+    "KL": {
+      "name": "Kgatleng District"
+    },
+    "KW": {
+      "name": "Kweneng District"
+    },
+    "NG": {
+      "name": "Ngamiland"
+    },
+    "NE": {
+      "name": "North-East District"
+    },
+    "NW": {
+      "name": "North-West District"
+    },
+    "SE": {
+      "name": "South-East District"
+    },
+    "SO": {
+      "name": "Southern District"
+    }
+  }
+}

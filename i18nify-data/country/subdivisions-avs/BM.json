@@ -1,0 +1,38 @@
+{
+  "country_name": "Bermuda",
+  "states": {
+    "DEV": {
+      "name": "Devonshire Parish"
+    },
+    "HAM": {
+      "name": "Hamilton Municipality"
+    },
+    "HA": {
+      "name": "Hamilton Parish"
+    },
+    "PAG": {
+      "name": "Paget Parish"
+    },
+    "PEM": {
+      "name": "Pembroke Parish"
+    },
+    "SG": {
+      "name": "Saint George's Municipality"
+    },
+    "SGE": {
+      "name": "Saint George's Parish"
+    },
+    "SAN": {
+      "name": "Sandys Parish"
+    },
+    "SMI": {
+      "name": "Smith's Parish,"
+    },
+    "SOU": {
+      "name": "Southampton Parish"
+    },
+    "WAR": {
+      "name": "Warwick Parish"
+    }
+  }
+}

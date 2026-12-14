@@ -1,0 +1,59 @@
+{
+  "country_name": "Iraq",
+  "states": {
+    "AN": {
+      "name": "Al Anbar Governorate"
+    },
+    "MU": {
+      "name": "Al Muthanna Governorate"
+    },
+    "QA": {
+      "name": "Al-Qādisiyyah Governorate"
+    },
+    "BB": {
+      "name": "Babylon Governorate"
+    },
+    "BG": {
+      "name": "Baghdad Governorate"
+    },
+    "BA": {
+      "name": "Basra Governorate"
+    },
+    "DQ": {
+      "name": "Dhi Qar Governorate"
+    },
+    "DI": {
+      "name": "Diyala Governorate"
+    },
+    "DA": {
+      "name": "Dohuk Governorate"
+    },
+    "AR": {
+      "name": "Erbil Governorate"
+    },
+    "KA": {
+      "name": "Karbala Governorate"
+    },
+    "KI": {
+      "name": "Kirkuk Governorate"
+    },
+    "MA": {
+      "name": "Maysan Governorate"
+    },
+    "NA": {
+      "name": "Najaf Governorate"
+    },
+    "NI": {
+      "name": "Nineveh Governorate"
+    },
+    "SD": {
+      "name": "Saladin Governorate"
+    },
+    "SU": {
+      "name": "Sulaymaniyah Governorate"
+    },
+    "WA": {
+      "name": "Wasit Governorate"
+    }
+  }
+}

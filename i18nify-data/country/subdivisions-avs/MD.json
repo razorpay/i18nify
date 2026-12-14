@@ -1,0 +1,113 @@
+{
+  "country_name": "Moldova",
+  "states": {
+    "AN": {
+      "name": "Anenii Noi District"
+    },
+    "BA": {
+      "name": "Bălți Municipality"
+    },
+    "BS": {
+      "name": "Basarabeasca District"
+    },
+    "BD": {
+      "name": "Bender Municipality"
+    },
+    "BR": {
+      "name": "Briceni District"
+    },
+    "CA": {
+      "name": "Cahul District"
+    },
+    "CL": {
+      "name": "Călărași District"
+    },
+    "CT": {
+      "name": "Cantemir District"
+    },
+    "CS": {
+      "name": "Căușeni District"
+    },
+    "CU": {
+      "name": "Chișinău Municipality"
+    },
+    "CM": {
+      "name": "Cimișlia District"
+    },
+    "CR": {
+      "name": "Criuleni District"
+    },
+    "DO": {
+      "name": "Dondușeni District"
+    },
+    "DR": {
+      "name": "Drochia District"
+    },
+    "DU": {
+      "name": "Dubăsari District"
+    },
+    "ED": {
+      "name": "Edineț District"
+    },
+    "FA": {
+      "name": "Fălești District"
+    },
+    "FL": {
+      "name": "Florești District"
+    },
+    "GA": {
+      "name": "Gagauzia"
+    },
+    "GL": {
+      "name": "Glodeni District"
+    },
+    "HI": {
+      "name": "Hîncești District"
+    },
+    "IA": {
+      "name": "Ialoveni District"
+    },
+    "NI": {
+      "name": "Nisporeni District"
+    },
+    "OC": {
+      "name": "Ocnița District"
+    },
+    "OR": {
+      "name": "Orhei District"
+    },
+    "RE": {
+      "name": "Rezina District"
+    },
+    "RI": {
+      "name": "Rîșcani District"
+    },
+    "SI": {
+      "name": "Sîngerei District"
+    },
+    "SD": {
+      "name": "Șoldănești District"
+    },
+    "SO": {
+      "name": "Soroca District"
+    },
+    "SV": {
+      "name": "Ștefan Vodă District"
+    },
+    "ST": {
+      "name": "Strășeni District"
+    },
+    "TA": {
+      "name": "Taraclia District"
+    },
+    "TE": {
+      "name": "Telenești District"
+    },
+    "SN": {
+      "name": "Transnistria autonomous territorial unit"
+    },
+    "UN": {
+      "name": "Ungheni District"
+    }
+  }
+}

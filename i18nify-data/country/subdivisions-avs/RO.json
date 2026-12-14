@@ -1,0 +1,131 @@
+{
+  "country_name": "Romania",
+  "states": {
+    "AB": {
+      "name": "Alba"
+    },
+    "AR": {
+      "name": "Arad County"
+    },
+    "AG": {
+      "name": "Arges"
+    },
+    "BC": {
+      "name": "Bacău County"
+    },
+    "BH": {
+      "name": "Bihor County"
+    },
+    "BN": {
+      "name": "Bistrița-Năsăud County"
+    },
+    "BT": {
+      "name": "Botoșani County"
+    },
+    "BR": {
+      "name": "Braila"
+    },
+    "BV": {
+      "name": "Brașov County"
+    },
+    "B": {
+      "name": "Bucharest"
+    },
+    "BZ": {
+      "name": "Buzău County"
+    },
+    "CL": {
+      "name": "Călărași County"
+    },
+    "CS": {
+      "name": "Caraș-Severin County"
+    },
+    "CJ": {
+      "name": "Cluj County"
+    },
+    "CT": {
+      "name": "Constanța County"
+    },
+    "CV": {
+      "name": "Covasna County"
+    },
+    "DB": {
+      "name": "Dâmbovița County"
+    },
+    "DJ": {
+      "name": "Dolj County"
+    },
+    "GL": {
+      "name": "Galați County"
+    },
+    "GR": {
+      "name": "Giurgiu County"
+    },
+    "GJ": {
+      "name": "Gorj County"
+    },
+    "HR": {
+      "name": "Harghita County"
+    },
+    "HD": {
+      "name": "Hunedoara County"
+    },
+    "IL": {
+      "name": "Ialomița County"
+    },
+    "IS": {
+      "name": "Iași County"
+    },
+    "IF": {
+      "name": "Ilfov County"
+    },
+    "MM": {
+      "name": "Maramureș County"
+    },
+    "MH": {
+      "name": "Mehedinți County"
+    },
+    "MS": {
+      "name": "Mureș County"
+    },
+    "NT": {
+      "name": "Neamț County"
+    },
+    "OT": {
+      "name": "Olt County"
+    },
+    "PH": {
+      "name": "Prahova County"
+    },
+    "SJ": {
+      "name": "Sălaj County"
+    },
+    "SM": {
+      "name": "Satu Mare County"
+    },
+    "SB": {
+      "name": "Sibiu County"
+    },
+    "SV": {
+      "name": "Suceava County"
+    },
+    "TR": {
+      "name": "Teleorman County"
+    },
+    "TM": {
+      "name": "Timiș County"
+    },
+    "TL": {
+      "name": "Tulcea County"
+    },
+    "VL": {
+      "name": "Vâlcea County"
+    },
+    "VS": {
+      "name": "Vaslui County"
+    },
+    "VN": {
+      "name": "Vrancea County"
+    }
+  }
+}

@@ -42,9 +42,9 @@ on:
         type: boolean
         default: false
 
+# Read-only by default. Jobs that approve the bot's own PRs ask for more below.
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: auto-generate-go-${{ github.event_name }}-${{ github.ref }}
@@ -58,7 +58,6 @@ jobs:
     outputs:
       packages: ${{ steps.resolve.outputs.packages }}
       branch: ${{ steps.meta.outputs.branch }}
-      pr_number: ${{ steps.meta.outputs.pr_number }}
       is_release: ${{ steps.meta.outputs.is_release }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -72,12 +71,10 @@ jobs:
           INPUT_BRANCH: ${{ github.event.inputs.branch }}
           INPUT_RELEASE: ${{ github.event.inputs.release }}
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
           REF_NAME: ${{ github.ref_name }}
         run: |
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             echo "branch=$INPUT_BRANCH" >> "$GITHUB_OUTPUT"
-            echo "pr_number=" >> "$GITHUB_OUTPUT"
             IS_RELEASE=false
             if [ "$INPUT_RELEASE" = "true" ] && [ "$INPUT_BRANCH" = "master" ]; then
               IS_RELEASE=true
@@ -85,12 +82,10 @@ jobs:
             echo "is_release=$IS_RELEASE" >> "$GITHUB_OUTPUT"
           elif [ "$EVENT_NAME" = "pull_request" ]; then
             echo "branch=$PR_HEAD_REF" >> "$GITHUB_OUTPUT"
-            echo "pr_number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
             echo "is_release=false" >> "$GITHUB_OUTPUT"
           else
             # push to master
             echo "branch=$REF_NAME" >> "$GITHUB_OUTPUT"
-            echo "pr_number=" >> "$GITHUB_OUTPUT"
             echo "is_release=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -133,11 +128,17 @@ jobs:
           echo "packages=$PACKAGES_ONELINE" >> "$GITHUB_OUTPUT"
 
   # ─── Generate each package (matrix from discover output) ───────────────────────
+  # Pull request runs execute the PR's own scripts and data, so they only validate,
+  # generate and test: they get no bot token and push nothing. Generated code is
+  # committed and tagged on release runs (push to master), which run master's scripts.
   generate:
     name: Generate ${{ matrix.package }}
     runs-on: ubuntu-latest
     needs: [discover]
     if: needs.discover.outputs.packages != '[]' && needs.discover.outputs.packages != ''
+    permissions:
+      contents: read
+      pull-requests: write # release runs approve the regeneration PR
     strategy:
       matrix:
         package: ${{ fromJson(needs.discover.outputs.packages) }}
@@ -145,27 +146,27 @@ jobs:
 
     env:
       BRANCH: ${{ needs.discover.outputs.branch }}
-      PR_NUMBER: ${{ needs.discover.outputs.pr_number }}
-      IS_RELEASE: ${{ needs.discover.outputs.is_release }}
-      GH_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
+      IS_RELEASE: ${{ github.event_name != 'pull_request' && needs.discover.outputs.is_release == 'true' }}
+      PACKAGE: ${{ matrix.package }}
 
     steps:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
-          token: ${{ secrets.CI_BOT_TOKEN }}
+          token: ${{ env.IS_RELEASE == 'true' && secrets.CI_BOT_TOKEN || github.token }}
+          persist-credentials: ${{ env.IS_RELEASE == 'true' }}
           ref: ${{ env.BRANCH }}
 
       - name: Check if proto exists
         id: check-proto
         run: |
-          PROTO_DIR="i18nify-data/${{ matrix.package }}/proto"
+          PROTO_DIR="i18nify-data/$PACKAGE/proto"
           if [ -d "$PROTO_DIR" ] && ls "$PROTO_DIR"/*.proto 1> /dev/null 2>&1; then
             echo "has_proto=true" >> $GITHUB_OUTPUT
           else
             echo "has_proto=false" >> $GITHUB_OUTPUT
-            echo "⚠️ No proto found for ${{ matrix.package }} - skipping"
+            echo "⚠️ No proto found for $PACKAGE - skipping"
           fi
 
       - name: Setup Go
@@ -186,21 +187,25 @@ jobs:
         if: steps.check-proto.outputs.has_proto == 'true'
         run: |
           chmod +x .github/scripts/go/validate-package.sh
-          .github/scripts/go/validate-package.sh "${{ matrix.package }}"
+          .github/scripts/go/validate-package.sh "$PACKAGE"
+
+      - name: Clean generated output
+        if: steps.check-proto.outputs.has_proto == 'true'
+        run: rm -rf "i18nify-data/go/$PACKAGE"
 
       - name: Generate package
         if: steps.check-proto.outputs.has_proto == 'true'
         run: |
           chmod +x .github/scripts/go/generate-package.sh
           chmod +x .github/scripts/go/generate-test.sh
-          .github/scripts/go/generate-package.sh "${{ matrix.package }}"
+          .github/scripts/go/generate-package.sh "$PACKAGE"
 
       - name: Verify package (run tests)
         if: steps.check-proto.outputs.has_proto == 'true'
         env:
           GONOSUMDB: github.com/razorpay/i18nify
         run: |
-          cd "i18nify-data/go/${{ matrix.package }}"
+          cd "i18nify-data/go/$PACKAGE"
           echo "Running tests to verify data loads correctly..."
           go test -v ./...
           echo "✅ All tests passed - data is valid and loadable"
@@ -210,7 +215,6 @@ jobs:
         env:
           GONOSUMDB: github.com/razorpay/i18nify
         run: |
-          PACKAGE="${{ matrix.package }}"
           DATA_MODULE_PATH="github.com/razorpay/i18nify/i18nify-data/go/${PACKAGE}"
           CONSUMER_MODULE="packages/i18nify-go"
 
@@ -234,121 +238,95 @@ jobs:
           echo "✅ Consumer package tests passed with new data"
 
       - name: Commit and push generated package
-        if: steps.check-proto.outputs.has_proto == 'true'
+        if: steps.check-proto.outputs.has_proto == 'true' && env.IS_RELEASE == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
         run: |
+          : "${GH_TOKEN:?CI_BOT_TOKEN is not available to this run}"
+
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          git add "i18nify-data/go/${{ matrix.package }}"
+          git add "i18nify-data/go/$PACKAGE"
 
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: auto-regenerate ${{ matrix.package }} Go package"
+            git commit -m "chore: auto-regenerate $PACKAGE Go package"
             git pull --rebase origin "$BRANCH" || true
-            if [ "$IS_RELEASE" == "true" ]; then
-              TEMP_BRANCH="chore/regen-$(echo "${{ matrix.package }}" | tr '/' '-')-$(git rev-parse --short HEAD)"
-              git push origin HEAD:"$TEMP_BRANCH"
-              PR_URL=$(gh pr create \
-                --title "chore: auto-regenerate ${{ matrix.package }} Go package" \
-                --body "Auto-generated by CI after master merge." \
-                --base master \
-                --head "$TEMP_BRANCH")
-              PR_NUMBER=$(echo "$PR_URL" | grep -o '[0-9]*$')
-              GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" gh pr review "$PR_NUMBER" --approve \
-                --body "Auto-approved: bot-generated package regeneration."
-              gh pr merge --auto --squash "$TEMP_BRANCH" \
-                || echo "ℹ️ Auto-merge not enabled — PR created for manual review"
-            else
-              git push origin HEAD:"$BRANCH"
-            fi
+            TEMP_BRANCH="chore/regen-$(echo "$PACKAGE" | tr '/' '-')-$(git rev-parse --short HEAD)"
+            git push origin HEAD:"$TEMP_BRANCH"
+            PR_URL=$(gh pr create \
+              --title "chore: auto-regenerate $PACKAGE Go package" \
+              --body "Auto-generated by CI after master merge." \
+              --base master \
+              --head "$TEMP_BRANCH")
+            PR_NUMBER=$(echo "$PR_URL" | grep -o '[0-9]*$')
+            GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" gh pr review "$PR_NUMBER" --approve \
+              --body "Auto-approved: bot-generated package regeneration."
+            gh pr merge --auto --squash "$TEMP_BRANCH" \
+              || echo "ℹ️ Auto-merge not enabled — PR created for manual review"
           fi
 
       - name: Generate version
-        if: steps.check-proto.outputs.has_proto == 'true'
+        if: steps.check-proto.outputs.has_proto == 'true' && env.IS_RELEASE == 'true'
         id: version
         run: |
-          PACKAGE="${{ matrix.package }}"
           # Tag prefix must match the full module path for Go module resolution
           TAG_PREFIX="i18nify-data/go/$PACKAGE"
 
-          if [ "$IS_RELEASE" == "true" ]; then
-            # For release: get latest tag and bump version
-            git fetch --tags origin
-            LATEST_TAG=$(git tag -l "${TAG_PREFIX}/v*" --sort=-version:refname | head -n 1 || echo "")
+          git fetch --tags origin
+          LATEST_TAG=$(git tag -l "${TAG_PREFIX}/v*" --sort=-version:refname | head -n 1 || echo "")
 
-            if [ -z "$LATEST_TAG" ]; then
-              # No existing tag, start at v1.0.0
-              NEW_VERSION="1.0.0"
-            else
-              # Extract version and bump patch
-              CURRENT_VERSION=$(echo "$LATEST_TAG" | sed "s|${TAG_PREFIX}/v||")
-              IFS='.' read -ra VERSION_PARTS <<< "$CURRENT_VERSION"
-              MAJOR="${VERSION_PARTS[0]}"
-              MINOR="${VERSION_PARTS[1]}"
-              PATCH="${VERSION_PARTS[2]:-0}"
-              NEW_PATCH=$((PATCH + 1))
-              NEW_VERSION="${MAJOR}.${MINOR}.${NEW_PATCH}"
-            fi
-
-            echo "version=v${NEW_VERSION}" >> $GITHUB_OUTPUT
-            echo "tag=${TAG_PREFIX}/v${NEW_VERSION}" >> $GITHUB_OUTPUT
-            echo "is_release=true" >> $GITHUB_OUTPUT
+          if [ -z "$LATEST_TAG" ]; then
+            # No existing tag, start at v1.0.0
+            NEW_VERSION="1.0.0"
           else
-            # For PR/non-release: use pseudo-version
-            COMMIT_SHA=$(git rev-parse HEAD)
-            SHORT_SHA=$(echo "$COMMIT_SHA" | cut -c1-12)
-            TIMESTAMP=$(TZ=UTC git show -s --format=%cd --date=format-local:%Y%m%d%H%M%S "$COMMIT_SHA")
-            VERSION="v0.0.0-${TIMESTAMP}-${SHORT_SHA}"
-
-            echo "version=$VERSION" >> $GITHUB_OUTPUT
-            echo "tag=" >> $GITHUB_OUTPUT
-            echo "is_release=false" >> $GITHUB_OUTPUT
+            # Extract version and bump patch
+            CURRENT_VERSION=$(echo "$LATEST_TAG" | sed "s|${TAG_PREFIX}/v||")
+            IFS='.' read -ra VERSION_PARTS <<< "$CURRENT_VERSION"
+            MAJOR="${VERSION_PARTS[0]}"
+            MINOR="${VERSION_PARTS[1]}"
+            PATCH="${VERSION_PARTS[2]:-0}"
+            NEW_PATCH=$((PATCH + 1))
+            NEW_VERSION="${MAJOR}.${MINOR}.${NEW_PATCH}"
           fi
 
-      - name: Create and push release tag
-        if: steps.check-proto.outputs.has_proto == 'true' && steps.version.outputs.is_release == 'true'
-        id: release-tag
-        run: |
-          TAG="${{ steps.version.outputs.tag }}"
-          PACKAGE="${{ matrix.package }}"
+          echo "version=v${NEW_VERSION}" >> $GITHUB_OUTPUT
+          echo "tag=${TAG_PREFIX}/v${NEW_VERSION}" >> $GITHUB_OUTPUT
 
-          git tag -a "$TAG" -m "Release $PACKAGE ${{ steps.version.outputs.version }}"
+      - name: Create and push release tag
+        if: steps.check-proto.outputs.has_proto == 'true' && env.IS_RELEASE == 'true'
+        id: release-tag
+        env:
+          # The tag embeds the package directory name, so it reaches the shell as
+          # an env var rather than being expanded into the script text.
+          TAG: ${{ steps.version.outputs.tag }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          git tag -a "$TAG" -m "Release $PACKAGE $VERSION"
           git push origin "$TAG"
 
           echo "Released $PACKAGE with tag $TAG"
-          echo "released_packages=${PACKAGE}:${{ steps.version.outputs.version }}" >> $GITHUB_OUTPUT
+          echo "released_packages=${PACKAGE}:${VERSION}" >> $GITHUB_OUTPUT
 
-      - name: Comment on PR
-        if: steps.check-proto.outputs.has_proto == 'true' && env.PR_NUMBER != ''
-        env:
-          GH_TOKEN: ${{ secrets.CI_BOT_TOKEN }}
-        run: |
-          VERSION="${{ steps.version.outputs.version }}"
-          MODULE="github.com/razorpay/i18nify/i18nify-data/go/${{ matrix.package }}"
-
-          gh pr comment "$PR_NUMBER" --body "## 📦 Package Updated
-
-          **Package:** \`${{ matrix.package }}\`
-          **Version:** \`$VERSION\`
-
-          \`\`\`bash
-          go get ${MODULE}@${VERSION}
-          \`\`\`"
-
-  # ─── Update go.mod once after all matrix jobs finish ────────────────────────────
+  # ─── Update go.mod once after all matrix jobs finish (release runs only) ────────
   update-go-mod:
     name: Update go.mod dependencies
     runs-on: ubuntu-latest
     needs: [discover, generate]
     if: |
       always() &&
+      github.event_name != 'pull_request' &&
+      needs.discover.outputs.is_release == 'true' &&
       needs.discover.outputs.packages != '[]' &&
       needs.discover.outputs.packages != '' &&
       needs.generate.result == 'success'
+    permissions:
+      contents: read
+      pull-requests: write # approves the go.mod update PR
     env:
       BRANCH: ${{ needs.discover.outputs.branch }}
-      IS_RELEASE: ${{ needs.discover.outputs.is_release }}
       PACKAGES: ${{ needs.discover.outputs.packages }}
       GONOSUMDB: github.com/razorpay/i18nify
       GOPROXY: direct
@@ -376,8 +354,6 @@ jobs:
           git fetch origin "$BRANCH"
           git reset --hard "origin/$BRANCH"
 
-          chmod +x .github/scripts/go/update-dependencies.sh
-
           PACKAGE_LIST=$(echo "$PACKAGES" | jq -r '.[]' 2>/dev/null || echo "")
 
           for pkg in $PACKAGE_LIST; do
@@ -388,30 +364,24 @@ jobs:
               continue
             fi
 
-            if [ "$IS_RELEASE" == "true" ]; then
-              TAG_PREFIX="i18nify-data/go/$pkg"
-              LATEST_TAG=$(git tag -l "${TAG_PREFIX}/v*" --sort=-version:refname | head -n 1 || echo "")
-              if [ -z "$LATEST_TAG" ]; then
-                echo "No release tag for $pkg, skipping"
-                continue
-              fi
-              VERSION="v$(echo "$LATEST_TAG" | sed "s|${TAG_PREFIX}/v||")"
-
-              (
-                cd packages/i18nify-go
-                if grep -q "replace ${MODULE_PATH}" go.mod; then
-                  go mod edit -dropreplace "${MODULE_PATH}"
-                fi
-                go mod edit -require "${MODULE_PATH}@${VERSION}"
-              )
-            else
-              .github/scripts/go/update-dependencies.sh "$pkg"
+            TAG_PREFIX="i18nify-data/go/$pkg"
+            LATEST_TAG=$(git tag -l "${TAG_PREFIX}/v*" --sort=-version:refname | head -n 1 || echo "")
+            if [ -z "$LATEST_TAG" ]; then
+              echo "No release tag for $pkg, skipping"
+              continue
             fi
+            VERSION="v$(echo "$LATEST_TAG" | sed "s|${TAG_PREFIX}/v||")"
+
+            (
+              cd packages/i18nify-go
+              if grep -q "replace ${MODULE_PATH}" go.mod; then
+                go mod edit -dropreplace "${MODULE_PATH}"
+              fi
+              go mod edit -require "${MODULE_PATH}@${VERSION}"
+            )
           done
 
-          if [ "$IS_RELEASE" == "true" ]; then
-            (cd packages/i18nify-go && go mod tidy)
-          fi
+          (cd packages/i18nify-go && go mod tidy)
 
           git add packages/i18nify-go/go.mod packages/i18nify-go/go.sum
 
@@ -423,22 +393,18 @@ jobs:
           PACKAGES_LABEL=$(echo "$PACKAGES" | jq -r 'join(", ")' 2>/dev/null || echo "data packages")
           git commit -m "chore(go): update go.mod dependencies [${PACKAGES_LABEL}]"
 
-          if [ "$IS_RELEASE" == "true" ]; then
-            TEMP_BRANCH="chore/go-mod-release-$(git rev-parse --short HEAD)"
-            git push origin HEAD:"$TEMP_BRANCH"
-            PR_URL=$(gh pr create \
-              --title "chore(go): update go.mod to release versions [${PACKAGES_LABEL}]" \
-              --body "Auto-generated by CI: updates data package dependencies to released versions after a master merge." \
-              --base master \
-              --head "$TEMP_BRANCH")
-            PR_NUMBER=$(echo "$PR_URL" | grep -o '[0-9]*$')
-            GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" gh pr review "$PR_NUMBER" --approve \
-              --body "Auto-approved: bot-generated go.mod dependency update."
-            gh pr merge --auto --squash "$TEMP_BRANCH" \
-              || echo "ℹ️ Auto-merge not enabled — PR created for manual review"
-          else
-            git push origin HEAD:"$BRANCH"
-          fi
+          TEMP_BRANCH="chore/go-mod-release-$(git rev-parse --short HEAD)"
+          git push origin HEAD:"$TEMP_BRANCH"
+          PR_URL=$(gh pr create \
+            --title "chore(go): update go.mod to release versions [${PACKAGES_LABEL}]" \
+            --body "Auto-generated by CI: updates data package dependencies to released versions after a master merge." \
+            --base master \
+            --head "$TEMP_BRANCH")
+          PR_NUMBER=$(echo "$PR_URL" | grep -o '[0-9]*$')
+          GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" gh pr review "$PR_NUMBER" --approve \
+            --body "Auto-approved: bot-generated go.mod dependency update."
+          gh pr merge --auto --squash "$TEMP_BRANCH" \
+            || echo "ℹ️ Auto-merge not enabled — PR created for manual review"
 
   # ─── Release i18nify-go with updated dependencies (only on master push) ────────
   release-i18nify-go:
@@ -447,6 +413,7 @@ jobs:
     needs: [discover, update-go-mod]
     if: |
       always() &&
+      github.event_name != 'pull_request' &&
       needs.discover.outputs.is_release == 'true' &&
       needs.update-go-mod.result == 'success'
 

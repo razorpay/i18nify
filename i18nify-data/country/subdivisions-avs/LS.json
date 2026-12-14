@@ -1,0 +1,35 @@
+{
+  "country_name": "Lesotho",
+  "states": {
+    "D": {
+      "name": "Berea District"
+    },
+    "B": {
+      "name": "Butha-Buthe District"
+    },
+    "C": {
+      "name": "Leribe District"
+    },
+    "E": {
+      "name": "Mafeteng District"
+    },
+    "A": {
+      "name": "Maseru District"
+    },
+    "F": {
+      "name": "Mohale's Hoek District"
+    },
+    "J": {
+      "name": "Mokhotlong District"
+    },
+    "H": {
+      "name": "Qacha's Nek District"
+    },
+    "G": {
+      "name": "Quthing District"
+    },
+    "K": {
+      "name": "Thaba-Tseka District"
+    }
+  }
+}

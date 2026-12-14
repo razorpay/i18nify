@@ -1,0 +1,56 @@
+{
+  "country_name": "Central African Republic",
+  "states": {
+    "BB": {
+      "name": "Bamingui-Bangoran Prefecture"
+    },
+    "BGF": {
+      "name": "Bangui"
+    },
+    "BK": {
+      "name": "Basse-Kotto Prefecture"
+    },
+    "HM": {
+      "name": "Haut-Mbomou Prefecture"
+    },
+    "HK": {
+      "name": "Haute-Kotto Prefecture"
+    },
+    "KG": {
+      "name": "Kémo Prefecture"
+    },
+    "LB": {
+      "name": "Lobaye Prefecture"
+    },
+    "HS": {
+      "name": "Mambéré-Kadéï"
+    },
+    "MB": {
+      "name": "Mbomou Prefecture"
+    },
+    "KB": {
+      "name": "Nana-Grébizi Economic Prefecture"
+    },
+    "NM": {
+      "name": "Nana-Mambéré Prefecture"
+    },
+    "MP": {
+      "name": "Ombella-M'Poko Prefecture"
+    },
+    "UK": {
+      "name": "Ouaka Prefecture"
+    },
+    "AC": {
+      "name": "Ouham Prefecture"
+    },
+    "OP": {
+      "name": "Ouham-Pendé Prefecture"
+    },
+    "SE": {
+      "name": "Sangha-Mbaéré"
+    },
+    "VK": {
+      "name": "Vakaga Prefecture"
+    }
+  }
+}

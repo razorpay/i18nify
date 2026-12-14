@@ -1,0 +1,56 @@
+{
+  "country_name": "New Zealand",
+  "states": {
+    "AUK": {
+      "name": "Auckland Region"
+    },
+    "BOP": {
+      "name": "Bay of Plenty Region"
+    },
+    "CAN": {
+      "name": "Canterbury Region"
+    },
+    "CIT": {
+      "name": "Chatham Islands"
+    },
+    "GIS": {
+      "name": "Gisborne District"
+    },
+    "HKB": {
+      "name": "Hawke's Bay Region"
+    },
+    "MWT": {
+      "name": "Manawatu-Wanganui Region"
+    },
+    "MBH": {
+      "name": "Marlborough Region"
+    },
+    "NSN": {
+      "name": "Nelson Region"
+    },
+    "NTL": {
+      "name": "Northland Region"
+    },
+    "OTA": {
+      "name": "Otago Region"
+    },
+    "STL": {
+      "name": "Southland Region"
+    },
+    "TKI": {
+      "name": "Taranaki Region"
+    },
+    "TAS": {
+      "name": "Tasman District"
+    },
+    "WKO": {
+      "name": "Waikato Region"
+    },
+    "WGN": {
+      "name": "Wellington Region"
+    },
+    "WTC": {
+      "name": "West Coast Region"
+    }
+  }
+}

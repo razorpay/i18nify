@@ -1,0 +1,56 @@
+{
+  "country_name": "South Korea",
+  "states": {
+    "11": {
+      "name": "Seoul"
+    },
+    "26": {
+      "name": "Busan"
+    },
+    "27": {
+      "name": "Daegu"
+    },
+    "28": {
+      "name": "Incheon"
+    },
+    "29": {
+      "name": "Gwangju"
+    },
+    "30": {
+      "name": "Daejeon"
+    },
+    "31": {
+      "name": "Ulsan"
+    },
+    "41": {
+      "name": "Gyeonggi Province"
+    },
+    "42": {
+      "name": "Gangwon Province"
+    },
+    "43": {
+      "name": "North Chungcheong Province"
+    },
+    "44": {
+      "name": "South Chungcheong Province"
+    },
+    "45": {
+      "name": "North Jeolla Province"
+    },
+    "46": {
+      "name": "South Jeolla Province"
+    },
+    "47": {
+      "name": "North Gyeongsang Province"
+    },
+    "48": {
+      "name": "South Gyeongsang Province"
+    },
+    "49": {
+      "name": "Jeju"
+    },
+    "50": {
+      "name": "Sejong City"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "country_name": "Ireland",
+  "states": {
+    "C": {
+      "name": "Connacht"
+    },
+    "CW": {
+      "name": "County Carlow"
+    },
+    "CN": {
+      "name": "County Cavan"
+    },
+    "CE": {
+      "name": "County Clare"
+    },
+    "CO": {
+      "name": "County Cork"
+    },
+    "DL": {
+      "name": "County Donegal"
+    },
+    "D": {
+      "name": "County Dublin"
+    },
+    "G": {
+      "name": "County Galway"
+    },
+    "KY": {
+      "name": "County Kerry"
+    },
+    "KE": {
+      "name": "County Kildare"
+    },
+    "KK": {
+      "name": "County Kilkenny"
+    },
+    "LS": {
+      "name": "County Laois"
+    },
+    "LK": {
+      "name": "County Limerick"
+    },
+    "LD": {
+      "name": "County Longford"
+    },
+    "LH": {
+      "name": "County Louth"
+    },
+    "MO": {
+      "name": "County Mayo"
+    },
+    "MH": {
+      "name": "County Meath"
+    },
+    "MN": {
+      "name": "County Monaghan"
+    },
+    "OY": {
+      "name": "County Offaly"
+    },
+    "RN": {
+      "name": "County Roscommon"
+    },
+    "SO": {
+      "name": "County Sligo"
+    },
+    "TA": {
+      "name": "County Tipperary"
+    },
+    "WD": {
+      "name": "County Waterford"
+    },
+    "WH": {
+      "name": "County Westmeath"
+    },
+    "WX": {
+      "name": "County Wexford"
+    },
+    "WW": {
+      "name": "County Wicklow"
+    },
+    "L": {
+      "name": "Leinster"
+    },
+    "M": {
+      "name": "Munster"
+    },
+    "U": {
+      "name": "Ulster"
+    }
+  }
+}

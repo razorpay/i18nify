@@ -1,0 +1,32 @@
+{
+  "country_name": "Gabon",
+  "states": {
+    "1": {
+      "name": "Estuaire Province"
+    },
+    "2": {
+      "name": "Haut-Ogooué Province"
+    },
+    "3": {
+      "name": "Moyen-Ogooué Province"
+    },
+    "4": {
+      "name": "Ngounié Province"
+    },
+    "5": {
+      "name": "Nyanga Province"
+    },
+    "6": {
+      "name": "Ogooué-Ivindo Province"
+    },
+    "7": {
+      "name": "Ogooué-Lolo Province"
+    },
+    "8": {
+      "name": "Ogooué-Maritime Province"
+    },
+    "9": {
+      "name": "Woleu-Ntem Province"
+    }
+  }
+}

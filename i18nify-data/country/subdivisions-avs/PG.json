@@ -1,0 +1,68 @@
+{
+  "country_name": "Papua new Guinea",
+  "states": {
+    "NSB": {
+      "name": "Bougainville"
+    },
+    "CPM": {
+      "name": "Central Province"
+    },
+    "CPK": {
+      "name": "Chimbu Province"
+    },
+    "EBR": {
+      "name": "East New Britain"
+    },
+    "EHG": {
+      "name": "Eastern Highlands Province"
+    },
+    "EPW": {
+      "name": "Enga Province"
+    },
+    "GPK": {
+      "name": "Gulf"
+    },
+    "HLA": {
+      "name": "Hela"
+    },
+    "JWK": {
+      "name": "Jiwaka Province"
+    },
+    "MPM": {
+      "name": "Madang Province"
+    },
+    "MRL": {
+      "name": "Manus Province"
+    },
+    "MBA": {
+      "name": "Milne Bay Province"
+    },
+    "MPL": {
+      "name": "Morobe Province"
+    },
+    "NIK": {
+      "name": "New Ireland Province"
+    },
+    "NPP": {
+      "name": "Oro Province"
+    },
+    "NCD": {
+      "name": "Port Moresby"
+    },
+    "SAN": {
+      "name": "Sandaun Province"
+    },
+    "SHM": {
+      "name": "Southern Highlands Province"
+    },
+    "WBK": {
+      "name": "West New Britain Province"
+    },
+    "WHM": {
+      "name": "Western Highlands Province"
+    },
+    "WPD": {
+      "name": "Western Province"
+    }
+  }
+}

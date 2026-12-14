@@ -1,0 +1,29 @@
+{
+  "country_name": "Slovakia",
+  "states": {
+    "BC": {
+      "name": "Banská Bystrica Region"
+    },
+    "BL": {
+      "name": "Bratislava Region"
+    },
+    "KI": {
+      "name": "Košice Region"
+    },
+    "NI": {
+      "name": "Nitra Region"
+    },
+    "PV": {
+      "name": "Prešov Region"
+    },
+    "TC": {
+      "name": "Trenčín Region"
+    },
+    "TA": {
+      "name": "Trnava Region"
+    },
+    "ZI": {
+      "name": "Žilina Region"
+    }
+  }
+}

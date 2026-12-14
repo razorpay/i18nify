@@ -1,0 +1,47 @@
+{
+  "country_name": "El Salvador",
+  "states": {
+    "AH": {
+      "name": "Ahuachapán Department"
+    },
+    "CA": {
+      "name": "Cabañas Department"
+    },
+    "CH": {
+      "name": "Chalatenango Department"
+    },
+    "CU": {
+      "name": "Cuscatlán Department"
+    },
+    "LI": {
+      "name": "La Libertad Department"
+    },
+    "PA": {
+      "name": "La Paz Department"
+    },
+    "UN": {
+      "name": "La Unión Department"
+    },
+    "MO": {
+      "name": "Morazán Department"
+    },
+    "SM": {
+      "name": "San Miguel Department"
+    },
+    "SS": {
+      "name": "San Salvador Department"
+    },
+    "SV": {
+      "name": "San Vicente Department"
+    },
+    "SA": {
+      "name": "Santa Ana Department"
+    },
+    "SO": {
+      "name": "Sonsonate Department"
+    },
+    "US": {
+      "name": "Usulután Department"
+    }
+  }
+}

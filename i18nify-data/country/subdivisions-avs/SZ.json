@@ -1,0 +1,17 @@
+{
+  "country_name": "Swaziland",
+  "states": {
+    "HH": {
+      "name": "Hhohho District"
+    },
+    "LU": {
+      "name": "Lubombo District"
+    },
+    "MA": {
+      "name": "Manzini District"
+    },
+    "SH": {
+      "name": "Shiselweni District"
+    }
+  }
+}

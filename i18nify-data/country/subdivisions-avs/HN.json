@@ -1,0 +1,59 @@
+{
+  "country_name": "Honduras",
+  "states": {
+    "AT": {
+      "name": "Atlántida Department"
+    },
+    "IB": {
+      "name": "Bay Islands Department"
+    },
+    "CH": {
+      "name": "Choluteca Department"
+    },
+    "CL": {
+      "name": "Colón Department"
+    },
+    "CM": {
+      "name": "Comayagua Department"
+    },
+    "CP": {
+      "name": "Copán Department"
+    },
+    "CR": {
+      "name": "Cortés Department"
+    },
+    "EP": {
+      "name": "El Paraíso Department"
+    },
+    "FM": {
+      "name": "Francisco Morazán Department"
+    },
+    "GD": {
+      "name": "Gracias a Dios Department"
+    },
+    "IN": {
+      "name": "Intibucá Department"
+    },
+    "LP": {
+      "name": "La Paz Department"
+    },
+    "LE": {
+      "name": "Lempira Department"
+    },
+    "OC": {
+      "name": "Ocotepeque Department"
+    },
+    "OL": {
+      "name": "Olancho Department"
+    },
+    "SB": {
+      "name": "Santa Bárbara Department"
+    },
+    "VA": {
+      "name": "Valle Department"
+    },
+    "YO": {
+      "name": "Yoro Department"
+    }
+  }
+}

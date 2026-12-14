@@ -1,0 +1,35 @@
+{
+  "country_name": "Suriname",
+  "states": {
+    "BR": {
+      "name": "Brokopondo District"
+    },
+    "CM": {
+      "name": "Commewijne District"
+    },
+    "CR": {
+      "name": "Coronie District"
+    },
+    "MA": {
+      "name": "Marowijne District"
+    },
+    "NI": {
+      "name": "Nickerie District"
+    },
+    "PR": {
+      "name": "Para District"
+    },
+    "PM": {
+      "name": "Paramaribo District"
+    },
+    "SA": {
+      "name": "Saramacca District"
+    },
+    "SI": {
+      "name": "Sipaliwini District"
+    },
+    "WA": {
+      "name": "Wanica District"
+    }
+  }
+}

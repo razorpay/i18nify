@@ -1,0 +1,44 @@
+{
+  "country_name": "Oman",
+  "states": {
+    "DA": {
+      "name": "Ad Dakhiliyah Governorate"
+    },
+    "ZA": {
+      "name": "Ad Dhahirah Governorate"
+    },
+    "BS": {
+      "name": "Al Batinah North Governorate"
+    },
+    "BA": {
+      "name": "Al Batinah Region"
+    },
+    "BJ": {
+      "name": "Al Batinah South Governorate"
+    },
+    "BU": {
+      "name": "Al Buraimi Governorate"
+    },
+    "WU": {
+      "name": "Al Wusta Governorate"
+    },
+    "SS": {
+      "name": "Ash Sharqiyah North Governorate"
+    },
+    "SH": {
+      "name": "Ash Sharqiyah Region"
+    },
+    "SJ": {
+      "name": "Ash Sharqiyah South Governorate"
+    },
+    "ZU": {
+      "name": "Dhofar Governorate"
+    },
+    "MU": {
+      "name": "Musandam Governorate"
+    },
+    "MA": {
+      "name": "Muscat Governorate"
+    }
+  }
+}

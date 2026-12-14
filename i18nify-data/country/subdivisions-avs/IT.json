@@ -1,0 +1,389 @@
+{
+  "country_name": "Italy",
+  "states": {
+    "21": {
+      "name": "Piedmont"
+    },
+    "23": {
+      "name": "Aosta Valley"
+    },
+    "25": {
+      "name": "Lombardy"
+    },
+    "32": {
+      "name": "Trentino-South Tyrol"
+    },
+    "34": {
+      "name": "Veneto"
+    },
+    "36": {
+      "name": "Friuli–Venezia Giulia"
+    },
+    "42": {
+      "name": "Liguria"
+    },
+    "45": {
+      "name": "Emilia-Romagna"
+    },
+    "52": {
+      "name": "Tuscany"
+    },
+    "55": {
+      "name": "Umbria"
+    },
+    "57": {
+      "name": "Marche"
+    },
+    "62": {
+      "name": "Lazio"
+    },
+    "65": {
+      "name": "Abruzzo"
+    },
+    "67": {
+      "name": "Molise"
+    },
+    "72": {
+      "name": "Campania"
+    },
+    "75": {
+      "name": "Apulia"
+    },
+    "77": {
+      "name": "Basilicata"
+    },
+    "78": {
+      "name": "Calabria"
+    },
+    "82": {
+      "name": "Sicily"
+    },
+    "88": {
+      "name": "Sardinia"
+    },
+    "BN": {
+      "name": "Benevento Province"
+    },
+    "AG": {
+      "name": "Libero consorzio comunale di Agrigento"
+    },
+    "CL": {
+      "name": "Libero consorzio comunale di Caltanissetta"
+    },
+    "EN": {
+      "name": "Libero consorzio comunale di Enna"
+    },
+    "RG": {
+      "name": "Libero consorzio comunale di Ragusa"
+    },
+    "SR": {
+      "name": "Libero consorzio comunale di Siracusa"
+    },
+    "TP": {
+      "name": "Libero consorzio comunale di Trapani"
+    },
+    "BA": {
+      "name": "Metropolitan City of Bari"
+    },
+    "BO": {
+      "name": "Metropolitan City of Bologna"
+    },
+    "CA": {
+      "name": "Metropolitan City of Cagliari"
+    },
+    "CT": {
+      "name": "Metropolitan City of Catania"
+    },
+    "FI": {
+      "name": "Metropolitan City of Florence"
+    },
+    "GE": {
+      "name": "Metropolitan City of Genoa"
+    },
+    "ME": {
+      "name": "Metropolitan City of Messina"
+    },
+    "MI": {
+      "name": "Metropolitan City of Milan"
+    },
+    "NA": {
+      "name": "Metropolitan City of Naples"
+    },
+    "PA": {
+      "name": "Metropolitan City of Palermo"
+    },
+    "RC": {
+      "name": "Metropolitan City of Reggio Calabria"
+    },
+    "RM": {
+      "name": "Metropolitan City of Rome"
+    },
+    "TO": {
+      "name": "Metropolitan City of Turin"
+    },
+    "VE": {
+      "name": "Metropolitan City of Venice"
+    },
+    "PU": {
+      "name": "Pesaro and Urbino Province"
+    },
+    "AL": {
+      "name": "Province of Alessandria"
+    },
+    "AN": {
+      "name": "Province of Ancona"
+    },
+    "AP": {
+      "name": "Province of Ascoli Piceno"
+    },
+    "AT": {
+      "name": "Province of Asti"
+    },
+    "AV": {
+      "name": "Province of Avellino"
+    },
+    "BT": {
+      "name": "Province of Barletta-Andria-Trani"
+    },
+    "BL": {
+      "name": "Province of Belluno"
+    },
+    "BG": {
+      "name": "Province of Bergamo"
+    },
+    "BI": {
+      "name": "Province of Biella"
+    },
+    "BS": {
+      "name": "Province of Brescia"
+    },
+    "BR": {
+      "name": "Province of Brindisi"
+    },
+    "CB": {
+      "name": "Province of Campobasso"
+    },
+    "CI": {
+      "name": "Province of Carbonia-Iglesias"
+    },
+    "CE": {
+      "name": "Province of Caserta"
+    },
+    "CZ": {
+      "name": "Province of Catanzaro"
+    },
+    "CH": {
+      "name": "Province of Chieti"
+    },
+    "CO": {
+      "name": "Province of Como"
+    },
+    "CS": {
+      "name": "Province of Cosenza"
+    },
+    "CR": {
+      "name": "Province of Cremona"
+    },
+    "KR": {
+      "name": "Province of Crotone"
+    },
+    "CN": {
+      "name": "Province of Cuneo"
+    },
+    "FM": {
+      "name": "Province of Fermo"
+    },
+    "FE": {
+      "name": "Province of Ferrara"
+    },
+    "FG": {
+      "name": "Province of Foggia"
+    },
+    "FC": {
+      "name": "Province of Forlì-Cesena"
+    },
+    "FR": {
+      "name": "Province of Frosinone"
+    },
+    "GO": {
+      "name": "Province of Gorizia"
+    },
+    "GR": {
+      "name": "Province of Grosseto"
+    },
+    "IM": {
+      "name": "Province of Imperia"
+    },
+    "IS": {
+      "name": "Province of Isernia"
+    },
+    "AQ": {
+      "name": "Province of L'Aquila"
+    },
+    "SP": {
+      "name": "Province of La Spezia"
+    },
+    "LT": {
+      "name": "Province of Latina"
+    },
+    "LE": {
+      "name": "Province of Lecce"
+    },
+    "LC": {
+      "name": "Province of Lecco"
+    },
+    "LI": {
+      "name": "Province of Livorno"
+    },
+    "LO": {
+      "name": "Province of Lodi"
+    },
+    "LU": {
+      "name": "Province of Lucca"
+    },
+    "MC": {
+      "name": "Province of Macerata"
+    },
+    "MN": {
+      "name": "Province of Mantua"
+    },
+    "MS": {
+      "name": "Province of Massa and Carrara"
+    },
+    "MT": {
+      "name": "Province of Matera"
+    },
+    "VS": {
+      "name": "Province of Medio Campidano"
+    },
+    "MO": {
+      "name": "Province of Modena"
+    },
+    "MB": {
+      "name": "Province of Monza and Brianza"
+    },
+    "NO": {
+      "name": "Province of Novara"
+    },
+    "NU": {
+      "name": "Province of Nuoro"
+    },
+    "OG": {
+      "name": "Province of Ogliastra"
+    },
+    "OT": {
+      "name": "Province of Olbia-Tempio"
+    },
+    "OR": {
+      "name": "Province of Oristano"
+    },
+    "PD": {
+      "name": "Province of Padua"
+    },
+    "PR": {
+      "name": "Province of Parma"
+    },
+    "PV": {
+      "name": "Province of Pavia"
+    },
+    "PG": {
+      "name": "Province of Perugia"
+    },
+    "PE": {
+      "name": "Province of Pescara"
+    },
+    "PC": {
+      "name": "Province of Piacenza"
+    },
+    "PI": {
+      "name": "Province of Pisa"
+    },
+    "PT": {
+      "name": "Province of Pistoia"
+    },
+    "PN": {
+      "name": "Province of Pordenone"
+    },
+    "PZ": {
+      "name": "Province of Potenza"
+    },
+    "PO": {
+      "name": "Province of Prato"
+    },
+    "RA": {
+      "name": "Province of Ravenna"
+    },
+    "RE": {
+      "name": "Province of Reggio Emilia"
+    },
+    "RI": {
+      "name": "Province of Rieti"
+    },
+    "RN": {
+      "name": "Province of Rimini"
+    },
+    "RO": {
+      "name": "Province of Rovigo"
+    },
+    "SA": {
+      "name": "Province of Salerno"
+    },
+    "SS": {
+      "name": "Province of Sassari"
+    },
+    "SV": {
+      "name": "Province of Savona"
+    },
+    "SI": {
+      "name": "Province of Siena"
+    },
+    "SO": {
+      "name": "Province of Sondrio"
+    },
+    "TA": {
+      "name": "Province of Taranto"
+    },
+    "TE": {
+      "name": "Province of Teramo"
+    },
+    "TR": {
+      "name": "Province of Terni"
+    },
+    "TV": {
+      "name": "Province of Treviso"
+    },
+    "TS": {
+      "name": "Province of Trieste"
+    },
+    "UD": {
+      "name": "Province of Udine"
+    },
+    "VA": {
+      "name": "Province of Varese"
+    },
+    "VB": {
+      "name": "Province of Verbano-Cusio-Ossola"
+    },
+    "VC": {
+      "name": "Province of Vercelli"
+    },
+    "VR": {
+      "name": "Province of Verona"
+    },
+    "VV": {
+      "name": "Province of Vibo Valentia"
+    },
+    "VI": {
+      "name": "Province of Vicenza"
+    },
+    "VT": {
+      "name": "Province of Viterbo"
+    },
+    "BZ": {
+      "name": "South Tyrol"
+    },
+    "TN": {
+      "name": "Trentino"
+    }
+  }
+}

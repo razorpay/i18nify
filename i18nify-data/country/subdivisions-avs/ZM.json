@@ -1,0 +1,35 @@
+{
+  "country_name": "Zambia",
+  "states": {
+    "10": {
+      "name": "Muchinga Province"
+    },
+    "02": {
+      "name": "Central Province"
+    },
+    "08": {
+      "name": "Copperbelt Province"
+    },
+    "03": {
+      "name": "Eastern Province"
+    },
+    "04": {
+      "name": "Luapula Province"
+    },
+    "09": {
+      "name": "Lusaka Province"
+    },
+    "05": {
+      "name": "Northern Province"
+    },
+    "06": {
+      "name": "Northwestern Province"
+    },
+    "07": {
+      "name": "Southern Province"
+    },
+    "01": {
+      "name": "Western Province"
+    }
+  }
+}

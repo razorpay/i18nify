@@ -1,0 +1,44 @@
+{
+  "country_name": "Bosnia and Herzegovina",
+  "states": {
+    "10": {
+      "name": "Canton 10"
+    },
+    "05": {
+      "name": "Bosnian Podrinje Canton"
+    },
+    "BRC": {
+      "name": "Brčko District"
+    },
+    "06": {
+      "name": "Central Bosnia Canton"
+    },
+    "BIH": {
+      "name": "Federation of Bosnia and Herzegovina"
+    },
+    "07": {
+      "name": "Herzegovina-Neretva Canton"
+    },
+    "02": {
+      "name": "Posavina Canton"
+    },
+    "SRP": {
+      "name": "Republika Srpska"
+    },
+    "09": {
+      "name": "Sarajevo Canton"
+    },
+    "03": {
+      "name": "Tuzla Canton"
+    },
+    "01": {
+      "name": "Una-Sana Canton"
+    },
+    "08": {
+      "name": "West Herzegovina Canton"
+    },
+    "04": {
+      "name": "Zenica-Doboj Canton"
+    }
+  }
+}
