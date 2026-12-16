@@ -22,11 +22,27 @@ describe('toMetadataAvs (Razorpay country AVS reconciliation)', () => {
     expect(info.TL).toEqual({ country_name: 'East Timor' });
   });
 
-  test('reproduces quirky monolith strings exactly', () => {
+  test('reproduces quirky /v1/countries strings exactly', () => {
     expect(info.PG).toEqual({ country_name: 'Papua new Guinea' });
-    expect(info.BS).toEqual({ country_name: 'Bahamas The' });
-    expect(info.MO).toEqual({ country_name: 'Macau S.A.R.' });
-    expect(info.CI).toEqual({ country_name: "Cote D'Ivoire (Ivory Coast)" });
+    expect(info.MK).toEqual({ country_name: 'Macedonia' });
+    expect(info.CZ).toEqual({ country_name: 'Czech Republic' });
+  });
+
+  test('corrects names that diverged from /v1/countries (were MCS forms)', () => {
+    // These were reconciled to MCS states_by_country.json, not /v1/countries, so
+    // the dropdown name / search broke. Corrected to the /v1/countries words.
+    expect(info.BS).toEqual({ country_name: 'Bahamas' });
+    expect(info.IM).toEqual({ country_name: 'Isle of Man' });
+    expect(info.MO).toEqual({ country_name: 'Macao' });
+    expect(info.CI).toEqual({ country_name: 'Ivory Coast' });
+    expect(info.CG).toEqual({ country_name: 'Republic of the Congo' });
+    expect(info.VA).toEqual({ country_name: 'Vatican' });
+    expect(info.HK).toEqual({ country_name: 'Hong Kong' });
+    expect(info.VG).toEqual({ country_name: 'British Virgin Islands' });
+    expect(info.VI).toEqual({ country_name: 'US Virgin Islands' });
+    expect(info.GS).toEqual({
+      country_name: 'South Georgia and the South Sandwich Islands',
+    });
   });
 
   test('passes through names that match (no rename)', () => {
@@ -54,8 +70,8 @@ describe('toMetadataAvs (Razorpay country AVS reconciliation)', () => {
     );
   });
 
-  test('config: 69 renames and XK the only addition', () => {
-    expect(Object.keys(COUNTRY_RECONCILIATION.renames ?? {})).toHaveLength(69);
+  test('config: 71 renames and XK the only addition', () => {
+    expect(Object.keys(COUNTRY_RECONCILIATION.renames ?? {})).toHaveLength(71);
     expect(Object.keys(COUNTRY_RECONCILIATION.additions ?? {})).toEqual(['XK']);
   });
 
