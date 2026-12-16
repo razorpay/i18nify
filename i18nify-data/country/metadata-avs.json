@@ -49,7 +49,7 @@
       "country_name": "Azerbaijan"
     },
     "BS": {
-      "country_name": "Bahamas The"
+      "country_name": "Bahamas"
     },
     "BH": {
       "country_name": "Bahrain"
@@ -82,7 +82,7 @@
       "country_name": "Bolivia"
     },
     "BQ": {
-      "country_name": "Bonaire, Sint Eustatius and Saba"
+      "country_name": "Bonaire Saint Eustatius and Saba"
     },
     "BA": {
       "country_name": "Bosnia and Herzegovina"
@@ -142,7 +142,7 @@
       "country_name": "Christmas Island"
     },
     "CC": {
-      "country_name": "Cocos (Keeling) Islands"
+      "country_name": "Cocos Islands"
     },
     "CO": {
       "country_name": "Colombia"
@@ -154,7 +154,7 @@
       "country_name": "Democratic Republic of the Congo"
     },
     "CG": {
-      "country_name": "Congo"
+      "country_name": "Republic of the Congo"
     },
     "CK": {
       "country_name": "Cook Islands"
@@ -163,7 +163,7 @@
       "country_name": "Costa Rica"
     },
     "CI": {
-      "country_name": "Cote D'Ivoire (Ivory Coast)"
+      "country_name": "Ivory Coast"
     },
     "HR": {
       "country_name": "Croatia"
@@ -223,7 +223,7 @@
       "country_name": "Faroe Islands"
     },
     "FJ": {
-      "country_name": "Fiji Islands"
+      "country_name": "Fiji"
     },
     "FI": {
       "country_name": "Finland"
@@ -244,7 +244,7 @@
       "country_name": "Gabon"
     },
     "GM": {
-      "country_name": "Gambia The"
+      "country_name": "Gambia"
     },
     "GE": {
       "country_name": "Georgia"
@@ -277,7 +277,7 @@
       "country_name": "Guatemala"
     },
     "GG": {
-      "country_name": "Guernsey and Alderney"
+      "country_name": "Guernsey"
     },
     "GN": {
       "country_name": "Guinea"
@@ -295,13 +295,13 @@
       "country_name": "Heard Island and McDonald Islands"
     },
     "VA": {
-      "country_name": "Vatican City State (Holy See)"
+      "country_name": "Vatican"
     },
     "HN": {
       "country_name": "Honduras"
     },
     "HK": {
-      "country_name": "Hong Kong S.A.R."
+      "country_name": "Hong Kong"
     },
     "HU": {
       "country_name": "Hungary"
@@ -325,7 +325,7 @@
       "country_name": "Ireland"
     },
     "IM": {
-      "country_name": "Man (Isle of)"
+      "country_name": "Isle of Man"
     },
     "IL": {
       "country_name": "Israel"
@@ -394,7 +394,7 @@
       "country_name": "Luxembourg"
     },
     "MO": {
-      "country_name": "Macau S.A.R."
+      "country_name": "Macao"
     },
     "MG": {
       "country_name": "Madagascar"
@@ -511,7 +511,7 @@
       "country_name": "Palau"
     },
     "PS": {
-      "country_name": "Palestinian Territory Occupied"
+      "country_name": "Palestinian Territory"
     },
     "PA": {
       "country_name": "Panama"
@@ -529,7 +529,7 @@
       "country_name": "Philippines"
     },
     "PN": {
-      "country_name": "Pitcairn Island"
+      "country_name": "Pitcairn"
     },
     "PL": {
       "country_name": "Poland"
@@ -568,7 +568,7 @@
       "country_name": "Saint Lucia"
     },
     "MF": {
-      "country_name": "Saint-Martin (French part)"
+      "country_name": "Saint Martin"
     },
     "PM": {
       "country_name": "Saint Pierre and Miquelon"
@@ -604,7 +604,7 @@
       "country_name": "Singapore"
     },
     "SX": {
-      "country_name": "Sint Maarten (Dutch part)"
+      "country_name": "Sint Maarten"
     },
     "SK": {
       "country_name": "Slovakia"
@@ -622,7 +622,7 @@
       "country_name": "South Africa"
     },
     "GS": {
-      "country_name": "South Georgia"
+      "country_name": "South Georgia and the South Sandwich Islands"
     },
     "SS": {
       "country_name": "South Sudan"
@@ -640,7 +640,7 @@
       "country_name": "Suriname"
     },
     "SJ": {
-      "country_name": "Svalbard And Jan Mayen Islands"
+      "country_name": "Svalbard and Jan Mayen"
     },
     "SE": {
       "country_name": "Sweden"
@@ -727,13 +727,13 @@
       "country_name": "Vietnam"
     },
     "VG": {
-      "country_name": "Virgin Islands (British)"
+      "country_name": "British Virgin Islands"
     },
     "VI": {
-      "country_name": "Virgin Islands (US)"
+      "country_name": "US Virgin Islands"
     },
     "WF": {
-      "country_name": "Wallis And Futuna Islands"
+      "country_name": "Wallis and Futuna"
     },
     "EH": {
       "country_name": "Western Sahara"

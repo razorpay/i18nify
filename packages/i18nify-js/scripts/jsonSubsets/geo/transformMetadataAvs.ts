@@ -20,19 +20,23 @@ import path from 'path';
  *
  * Provenance
  * ----------
- * The reconciliation below was computed by diffing i18nify's
- * `country/metadata/data.json` `country_name` against the Razorpay monolith's
- * country names in `api/resources/json/states_by_country.json` (keyed by
- * `country_code`). For every code whose names differ, the variant takes the
- * MONOLITH's name. Kosovo (XK) has no i18nify metadata entry and is added
- * explicitly. The resolved config is committed in full below so it is reviewable
- * and stable; regenerate + diff (see `check:generated`) guards against drift.
+ * The reconciliation below targets the Razorpay monolith's `/v1/countries` names
+ * (`RZP\Constants\Country::$countryCodeNameMap`) — the list checkout's AVS
+ * country dropdown must match for display and search. For every code whose
+ * i18nify `country_name` differs from `/v1/countries` (word-wise), the variant
+ * takes the `/v1/countries` name. Kosovo (XK) has no i18nify metadata entry and
+ * is added explicitly. The resolved config is committed in full below so it is
+ * reviewable and stable; regenerate + diff (see `check:generated`) guards drift.
  *
- * NOTE: several monolith names are intentionally quirky / legacy strings
- * ("Papua new Guinea" with a lowercase "new", "Bahamas The", "Gambia The",
- * "Macau S.A.R.", "Hong Kong S.A.R.", "Cote D'Ivoire (Ivory Coast)", etc.).
- * These are reproduced EXACTLY on purpose — they mirror the monolith's legacy
- * strings so AVS parity is preserved. Do not "fix" the casing/spelling here.
+ * An earlier revision reconciled against `api/resources/json/states_by_country.json`
+ * (MCS) instead, which diverges from `/v1/countries` for ~21 codes (e.g. BS, IM,
+ * MO, CG, VA, VG) — those are corrected here to the `/v1/countries` form.
+ *
+ * NOTE: some `/v1/countries` names are still intentionally quirky / legacy
+ * strings ("Papua new Guinea" with a lowercase "new", "Czech Republic",
+ * "Macedonia", etc.). These are reproduced to match `/v1/countries`. Only change
+ * a value here to match `/v1/countries` (`$countryCodeNameMap`). Casing is
+ * normalised for display; parity is on the words.
  */
 
 // scripts/jsonSubsets/geo -> repo root is five levels up.
@@ -57,9 +61,9 @@ type CountryRule = {
 
 /**
  * Resolved, committed country reconciliation config, keyed by STABLE ISO country
- * CODES. `renames` are the 69 codes where the monolith name differs from
+ * CODES. `renames` are the 71 codes where the `/v1/countries` name differs from
  * i18nify's; `additions` are codes i18nify is missing. See the provenance note
- * above — the quirky monolith strings are intentional for AVS parity.
+ * above — names mirror `/v1/countries` for AVS parity.
  */
 export const COUNTRY_RECONCILIATION: CountryRule = {
   renames: {
@@ -68,28 +72,28 @@ export const COUNTRY_RECONCILIATION: CountryRule = {
     "AX": "Aland Islands",
     "BL": "Saint-Barthelemy",
     "BN": "Brunei",
-    "BQ": "Bonaire, Sint Eustatius and Saba",
-    "BS": "Bahamas The",
-    "CC": "Cocos (Keeling) Islands",
+    "BQ": "Bonaire Saint Eustatius and Saba",
+    "BS": "Bahamas",
+    "CC": "Cocos Islands",
     "CD": "Democratic Republic of the Congo",
     "CF": "Central African Republic",
-    "CG": "Congo",
-    "CI": "Cote D'Ivoire (Ivory Coast)",
+    "CG": "Republic of the Congo",
+    "CI": "Ivory Coast",
     "CK": "Cook Islands",
     "CV": "Cape Verde",
     "CZ": "Czech Republic",
     "DO": "Dominican Republic",
-    "FJ": "Fiji Islands",
+    "FJ": "Fiji",
     "FK": "Falkland Islands",
     "FM": "Micronesia",
     "FO": "Faroe Islands",
     "FR": "France",
     "GB": "United Kingdom",
-    "GG": "Guernsey and Alderney",
-    "GM": "Gambia The",
-    "GS": "South Georgia",
-    "HK": "Hong Kong S.A.R.",
-    "IM": "Man (Isle of)",
+    "GG": "Guernsey",
+    "GM": "Gambia",
+    "GS": "South Georgia and the South Sandwich Islands",
+    "HK": "Hong Kong",
+    "IM": "Isle of Man",
     "IO": "British Indian Ocean Territory",
     "IR": "Iran",
     "KM": "Comoros",
@@ -99,22 +103,23 @@ export const COUNTRY_RECONCILIATION: CountryRule = {
     "KY": "Cayman Islands",
     "LA": "Laos",
     "MD": "Moldova",
-    "MF": "Saint-Martin (French part)",
+    "MF": "Saint Martin",
     "MH": "Marshall Islands",
     "MK": "Macedonia",
-    "MO": "Macau S.A.R.",
+    "MO": "Macao",
     "MP": "Northern Mariana Islands",
     "NE": "Niger",
     "NL": "Netherlands",
     "PG": "Papua new Guinea",
     "PH": "Philippines",
-    "PN": "Pitcairn Island",
-    "PS": "Palestinian Territory Occupied",
+    "PN": "Pitcairn",
+    "PS": "Palestinian Territory",
     "RE": "Reunion",
     "RU": "Russia",
     "SD": "Sudan",
     "SH": "Saint Helena",
-    "SJ": "Svalbard And Jan Mayen Islands",
+    "SJ": "Svalbard and Jan Mayen",
+    "SX": "Sint Maarten",
     "SY": "Syria",
     "SZ": "Swaziland",
     "TC": "Turks And Caicos Islands",
@@ -126,12 +131,13 @@ export const COUNTRY_RECONCILIATION: CountryRule = {
     "TZ": "Tanzania",
     "UM": "United States Minor Outlying Islands",
     "US": "United States",
-    "VA": "Vatican City State (Holy See)",
+    "VA": "Vatican",
     "VC": "Saint Vincent And The Grenadines",
     "VE": "Venezuela",
-    "VI": "Virgin Islands (US)",
+    "VG": "British Virgin Islands",
+    "VI": "US Virgin Islands",
     "VN": "Vietnam",
-    "WF": "Wallis And Futuna Islands",
+    "WF": "Wallis and Futuna",
   },
   additions: {
     // Kosovo has no i18nify metadata entry; the monolith carries it, so AVS
