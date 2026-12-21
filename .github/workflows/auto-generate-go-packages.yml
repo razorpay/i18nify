@@ -191,7 +191,15 @@ jobs:
 
       - name: Clean generated output
         if: steps.check-proto.outputs.has_proto == 'true'
-        run: rm -rf "i18nify-data/go/$PACKAGE"
+        # Remove only what the generator writes (top-level files and data/), so a
+        # nested package's module (e.g. bankcodes/network-codes inside bankcodes)
+        # survives regenerating its parent.
+        run: |
+          OUT="i18nify-data/go/$PACKAGE"
+          if [ -d "$OUT" ]; then
+            find "$OUT" -mindepth 1 -maxdepth 1 -type f -delete
+            rm -rf "$OUT/data"
+          fi
 
       - name: Generate package
         if: steps.check-proto.outputs.has_proto == 'true'
@@ -374,7 +382,9 @@ jobs:
 
             (
               cd packages/i18nify-go
-              if grep -q "replace ${MODULE_PATH}" go.mod; then
+              # Trailing space: "replace .../bankcodes" must not match a nested
+              # module's "replace .../bankcodes/network-codes".
+              if grep -q "replace ${MODULE_PATH} " go.mod; then
                 go mod edit -dropreplace "${MODULE_PATH}"
               fi
               go mod edit -require "${MODULE_PATH}@${VERSION}"
