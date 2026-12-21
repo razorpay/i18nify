@@ -18,7 +18,6 @@ This package uses an **externalized data architecture**. All data lives in dedic
 ```
 i18nify-data/go/
 ├── bankcodes/                          # Bank codes data package
-│   └── network-codes/                  # Payment network bank ids (e.g. MY PayNet) data package
 ├── currency/                           # Currency data package
 ├── country/
 │   ├── metadata/                       # Country metadata data package
@@ -112,11 +111,6 @@ code, _ := currency.GetCurrencyCodeByISONumericCode("840") // USD
 
 // Format amounts
 formatted, _ := info.FormatCurrency(1500000, "en-IN") // 15,00,000.00
-
-// Exact major <-> minor conversion on strings (no float64)
-sen, _ := currency.ConvertToMinorUnitString("MYR", "1234.5")    // "123450"
-_, err := currency.ConvertToMinorUnitString("MYR", "1.005")     // errors.Is(err, currency.ErrAmountTooPrecise)
-rm, _ := currency.ConvertToMajorUnitString("MYR", "123450")     // "1234.50"
 ```
 
 ### 3. Phone Numbers
@@ -206,19 +200,6 @@ banks, _ := bankcodes.GetAllBanksWithShortCodes("IN") // map[shortCode]bankName
 ```
 
 **Supported countries:** IN (India), MY (Malaysia), SG (Singapore), US (United States)
-
-### 5a. Bank Network Codes
-- Maps the bank ids a payment network uses to Razorpay's bank code and segment (retail / corporate)
-- Currently MY PayNet: the FPX / Direct Debit (FPX recurring) buyer bank ids, as FPX messages and bank files name the payer's bank
-
-```go
-import "github.com/razorpay/i18nify/packages/i18nify-go/modules/banknetworkcodes"
-
-bank, _ := banknetworkcodes.Lookup("MY", banknetworkcodes.NetworkPayNet, "MBB0228") // {Code: MBBE, Segment: retail}
-bank, _ = banknetworkcodes.Lookup("MY", "paynet", "PBB0234")                       // {Code: PBBN_C, Segment: corporate}
-_, err := banknetworkcodes.Lookup("MY", "paynet", "XYZ0001")                       // errors.Is(err, banknetworkcodes.ErrUnknownBank)
-ids, _ := banknetworkcodes.NetworkBankIDs("MY", "paynet")                          // sorted PayNet bank ids
-```
 
 ### 6. Identity Types
 - Identity document types per country (code, name, holder, format, regex, example)
