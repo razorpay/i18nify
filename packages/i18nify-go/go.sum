@@ -7,8 +7,8 @@ github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZb
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/razorpay/i18nify/i18nify-data/go/bankcodes v1.0.3 h1:buNThlDg9YE1aHhUegIU/4AgX5/p+6o0Xg7fdlpfyFs=
 github.com/razorpay/i18nify/i18nify-data/go/bankcodes v1.0.3/go.mod h1:IIGgMZsudL2XeV/k2wJzNvne80aU5n7FLK+Eybq+Jeg=
-github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes v1.0.0 h1:PCM8jJ9Z28sr0OhcphbEwLbEK5Rz7dDZm9CHcV3Wl6c=
-github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes v1.0.0/go.mod h1:p5VdoSt8bURISK3zI+m+ET+CyYSaTjAWcXLic3x/k5s=
+github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes v1.1.0 h1:oHStcOv3d5atNH+LAwr30FE/P2v7fAwtXvtXSbq0Pag=
+github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes v1.1.0/go.mod h1:p5VdoSt8bURISK3zI+m+ET+CyYSaTjAWcXLic3x/k5s=
 github.com/razorpay/i18nify/i18nify-data/go/business_entity v1.0.0 h1:getU+WYvN0Zz5uy+eDOHXtUQib83J1tb43caLRFArGc=
 github.com/razorpay/i18nify/i18nify-data/go/business_entity v1.0.0/go.mod h1:tULF2+5sG1ea9dthj+EP7fIETGaR6s+wY0MIIfjQ3wo=
 github.com/razorpay/i18nify/i18nify-data/go/country/metadata v1.0.6 h1:HOJ68S+j+f/WqOOYDstY1gi6nMx4v8B6Fd2mKYKXPOI=

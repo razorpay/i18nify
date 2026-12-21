@@ -21,6 +21,7 @@ func TestLookup(t *testing.T) {
 		{"my", "PayNet", " mbb0228 ", banknetworkcodes.Bank{Code: "MBBE", Segment: banknetworkcodes.SegmentRetail}},
 		{"MY", banknetworkcodes.NetworkPayNet, "BCBB0235", banknetworkcodes.Bank{Code: "CIBB", Segment: banknetworkcodes.SegmentRetail}},
 		{"MY", banknetworkcodes.NetworkPayNet, "PBB0234", banknetworkcodes.Bank{Code: "PBBN_C", Segment: banknetworkcodes.SegmentCorporate}},
+		{"MY", banknetworkcodes.NetworkPayNet, "MB2U0227", banknetworkcodes.Bank{Code: "MB2U", Segment: banknetworkcodes.SegmentRetail}},
 	}
 	for _, c := range cases {
 		got, err := banknetworkcodes.Lookup(c.country, c.network, c.id)
