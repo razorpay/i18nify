@@ -1,8 +1,8 @@
 syntax = "proto3";
 
-package bank_network_codes;
+package bankcodes_network_codes;
 
-option go_package = "github.com/razorpay/i18nify/i18nify-data/go/bank-network-codes;bank_network_codes";
+option go_package = "github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes;bankcodes_network_codes";
 
 // BankNetworks maps a country's payment networks' bank ids to Razorpay's code for each bank. A network names the
 // payer's or payee's bank by its own id in its messages and files (for example PayNet's buyer bank id MBB0228 in

@@ -85,8 +85,9 @@ export const PACKAGE_CONFIGS: Record<string, ProtoConfig> = {
     dataPattern: 'single',
     rootMessageName: 'IdentityTypesData',
   },
-  'bank-network-codes': {
-    protoPath: 'i18nify-data/bank-network-codes/proto/bank_network_codes.proto',
+  'bankcodes/network-codes': {
+    protoPath:
+      'i18nify-data/bankcodes/network-codes/proto/bank_network_codes.proto',
     dataPattern: 'multiple',
     rootMessageName: 'BankNetworks',
   },
@@ -161,7 +162,7 @@ export const DATA_RULES: Record<string, (data: any) => string[]> = {
     }
     return errors;
   },
-  'bank-network-codes': (data) => {
+  'bankcodes/network-codes': (data) => {
     const errors: string[] = [];
     for (const [network, n] of Object.entries<any>(data?.networks ?? {})) {
       for (const [id, bank] of Object.entries<any>(n?.banks ?? {})) {
@@ -200,23 +201,29 @@ export function getPackagesToValidate(
   const packagesToValidate = new Set<string>();
 
   for (const file of changedFiles) {
+    let match: string | undefined;
     for (const packageName of Object.keys(configs)) {
       const config = configs[packageName];
       // Single named-file packages (e.g. `country/metadata-avs`) match the exact
       // file; the path-segment rule below would miss them (and must, so that
       // `country/metadata-avs.json` is never attributed to `country/metadata`).
       if (config.dataFile && file === config.dataFile) {
-        packagesToValidate.add(packageName);
+        match = packageName;
         break;
       }
       const packageDir = `i18nify-data/${packageName}`;
       // Match on a full path segment so that e.g. `country/subdivisions-avs`
-      // files are not misattributed to the `country/subdivisions` package.
-      if (file === packageDir || file.startsWith(`${packageDir}/`)) {
-        packagesToValidate.add(packageName);
-        break;
+      // files are not misattributed to the `country/subdivisions` package, and
+      // keep the deepest match so that a nested package's files (e.g.
+      // `bankcodes/network-codes`) are validated as that package, not its parent.
+      if (
+        (file === packageDir || file.startsWith(`${packageDir}/`)) &&
+        (!match || packageName.length > match.length)
+      ) {
+        match = packageName;
       }
     }
+    if (match) packagesToValidate.add(match);
   }
 
   return packagesToValidate;

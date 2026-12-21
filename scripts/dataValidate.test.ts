@@ -69,6 +69,20 @@ describe('dataValidate', () => {
       expect(packages.has('currency')).toBe(true);
     });
 
+    test('attributes a nested package to itself, not its parent', () => {
+      const nested = getPackagesToValidate([
+        'i18nify-data/bankcodes/network-codes/MY.json',
+        'i18nify-data/bankcodes/network-codes/proto/bank_network_codes.proto',
+      ]);
+      expect([...nested]).toEqual(['bankcodes/network-codes']);
+
+      const both = getPackagesToValidate([
+        'i18nify-data/bankcodes/MY.json',
+        'i18nify-data/bankcodes/network-codes/MY.json',
+      ]);
+      expect(both).toEqual(new Set(['bankcodes', 'bankcodes/network-codes']));
+    });
+
     test('identifies business entity files', () => {
       const changedFiles = [
         'i18nify-data/business_entity/data.json',
@@ -301,6 +315,28 @@ describe('dataValidate', () => {
         path.join(TEST_DIR, 'identity_types/data.json'),
       );
       expect(result).toEqual({ valid: true });
+    });
+
+    test('bankcodes/network-codes/MY.json validates', async () => {
+      const config = PACKAGE_CONFIGS['bankcodes/network-codes'];
+      const file = path.join(TEST_DIR, 'bankcodes/network-codes/MY.json');
+      const result = await validateWithProto(
+        config.protoPath,
+        config.rootMessageName,
+        file,
+      );
+      expect(result.valid).toBe(true);
+      expect(validateDataRules('bankcodes/network-codes', file)).toEqual({
+        valid: true,
+      });
+    });
+
+    test('bankcodes data files do not include the nested network-codes files', () => {
+      const files = getDataFiles('bankcodes', 'multiple');
+      expect(files.length).toBeGreaterThan(0);
+      for (const f of files) {
+        expect(f).not.toContain('network-codes');
+      }
     });
   });
 });

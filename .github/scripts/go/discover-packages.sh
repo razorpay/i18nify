@@ -86,15 +86,41 @@ discover_changed_packages() {
         return
     fi
 
-    # For each valid package, check if any changed file falls under its path
-    local matched=()
+    # Attribute each changed file to the deepest package that contains it, so a
+    # change in a nested package (e.g. "bankcodes/network-codes") does not also
+    # regenerate and release its parent ("bankcodes").
+    local packages=()
     while IFS= read -r pkg; do
-        # pkg is e.g. "currency" or "country/subdivisions"
-        local pkg_prefix="i18nify-data/${pkg}/"
-        if echo "$changed_files" | grep -q "^${pkg_prefix}"; then
-            matched+=("$pkg")
-        fi
+        packages+=("$pkg")
     done < <(echo "$all_valid" | jq -r '.[]')
+
+    local matched=()
+    while IFS= read -r file; do
+        [ -z "$file" ] && continue
+        local best=""
+        for pkg in "${packages[@]:-}"; do
+            # pkg is e.g. "currency" or "country/subdivisions"
+            [ -z "$pkg" ] && continue
+            case "$file" in
+                "i18nify-data/${pkg}/"*)
+                    if [ ${#pkg} -gt ${#best} ]; then
+                        best="$pkg"
+                    fi
+                    ;;
+            esac
+        done
+        [ -z "$best" ] && continue
+        local already_added=false
+        for p in "${matched[@]:-}"; do
+            if [ "$p" = "$best" ]; then
+                already_added=true
+                break
+            fi
+        done
+        if [ "$already_added" = false ]; then
+            matched+=("$best")
+        fi
+    done <<< "$changed_files"
 
     to_json_array "${matched[@]:-}"
 }

@@ -17,8 +17,8 @@ This package uses an **externalized data architecture**. All data lives in dedic
 
 ```
 i18nify-data/go/
-├── bank-network-codes/                 # Payment network bank ids (e.g. PayNet) data package
 ├── bankcodes/                          # Bank codes data package
+│   └── network-codes/                  # Payment network bank ids (e.g. MY PayNet) data package
 ├── currency/                           # Currency data package
 ├── country/
 │   ├── metadata/                       # Country metadata data package

@@ -1,7 +1,7 @@
 // Package banknetworkcodes maps the bank ids a payment network uses to name a
 // bank (e.g. PayNet's FPX buyer bank ids such as "MBB0228") to Razorpay's bank
 // code for that bank and segment (e.g. "MBBE", or "PBBN_C" for a corporate id),
-// from the i18nify bank-network-codes data package (one file per country, e.g.
+// from the i18nify bankcodes/network-codes data (one file per country, e.g.
 // MY.json). For SWIFT, IFSC or routing numbers use the bankcodes module.
 package banknetworkcodes
 
@@ -12,7 +12,7 @@ import (
 	"strings"
 	"sync"
 
-	dataSource "github.com/razorpay/i18nify/i18nify-data/go/bank-network-codes"
+	dataSource "github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes"
 )
 
 // Segments a network bank id can belong to.
