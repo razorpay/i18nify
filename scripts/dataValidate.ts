@@ -85,6 +85,11 @@ export const PACKAGE_CONFIGS: Record<string, ProtoConfig> = {
     dataPattern: 'single',
     rootMessageName: 'IdentityTypesData',
   },
+  'bank-network-codes': {
+    protoPath: 'i18nify-data/bank-network-codes/proto/bank_network_codes.proto',
+    dataPattern: 'single',
+    rootMessageName: 'BankNetworkCodesData',
+  },
 };
 
 export function fileExists(filePath: string): boolean {
@@ -151,6 +156,25 @@ export const DATA_RULES: Record<string, (data: any) => string[]> = {
       for (const type of entry?.identity_types ?? []) {
         if (typeof type?.regex !== 'string' || type.regex === '') {
           errors.push(`${cc}/${type?.code}: regex is required`);
+        }
+      }
+    }
+    return errors;
+  },
+  'bank-network-codes': (data) => {
+    const errors: string[] = [];
+    const countries = data?.country_bank_networks ?? {};
+    for (const [cc, entry] of Object.entries<any>(countries)) {
+      for (const [network, n] of Object.entries<any>(entry?.networks ?? {})) {
+        for (const [id, bank] of Object.entries<any>(n?.banks ?? {})) {
+          if (typeof bank?.bank_code !== 'string' || bank.bank_code === '') {
+            errors.push(`${cc}/${network}/${id}: bank_code is required`);
+          }
+          if (!['retail', 'corporate'].includes(bank?.segment)) {
+            errors.push(
+              `${cc}/${network}/${id}: segment must be retail or corporate`,
+            );
+          }
         }
       }
     }

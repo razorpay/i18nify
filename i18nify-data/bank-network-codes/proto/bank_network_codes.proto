@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package bank_network_codes;
+
+option go_package = "github.com/razorpay/i18nify/i18nify-data/go/bank-network-codes;bank_network_codes";
+
+// BankNetworkCodesData maps, per country and payment network, the id a network gives a bank to Razorpay's code for
+// that bank. A network names the payer's or payee's bank by its own id in its messages and files (for example
+// PayNet's buyer bank id MBB0228 in Malaysia); Razorpay's code is the one its payment and token records carry (for
+// example the FPX bank code MBBE).
+// Data files: data.json
+message BankNetworkCodesData {
+  // Keyed by ISO 3166-1 alpha-2 country code (e.g. MY).
+  map<string, CountryBankNetworks> country_bank_networks = 1;
+}
+
+// CountryBankNetworks lists the country's payment networks, keyed by lowercase network code (e.g. paynet).
+message CountryBankNetworks {
+  map<string, BankNetwork> networks = 1;
+}
+
+// BankNetwork maps the network's bank ids to Razorpay's bank codes.
+message BankNetwork {
+  // Human-readable summary of the network and of where its bank ids appear.
+  string description = 1;
+  // Keyed by the network's bank id, as the network writes it (uppercase, e.g. MBB0228).
+  map<string, NetworkBank> banks = 2;
+}
+
+// NetworkBank is the bank a network id names.
+message NetworkBank {
+  // Razorpay's code for the bank and service (e.g. MBBE, or CIBB_C for CIMB's corporate service). Several network
+  // ids can name one code.
+  string bank_code = 1;
+  // retail or corporate: the bank service the id names. An id that a bank uses for both services names the retail
+  // one.
+  string segment = 2;
+}
