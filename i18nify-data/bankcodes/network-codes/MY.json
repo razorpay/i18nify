@@ -143,6 +143,10 @@
           "bank_code": "KFHO",
           "segment": "retail"
         },
+        "MB2U0227": {
+          "bank_code": "MB2U",
+          "segment": "retail"
+        },
         "MBB0227": {
           "bank_code": "MBBE",
           "segment": "retail"

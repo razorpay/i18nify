@@ -7,6 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
+	dataSource "github.com/razorpay/i18nify/i18nify-data/go/bankcodes/network-codes"
+
 	"github.com/razorpay/i18nify/packages/i18nify-go/modules/banknetworkcodes"
 )
 
@@ -19,6 +21,7 @@ func TestLookup(t *testing.T) {
 		{"my", "PayNet", " mbb0228 ", banknetworkcodes.Bank{Code: "MBBE", Segment: banknetworkcodes.SegmentRetail}},
 		{"MY", banknetworkcodes.NetworkPayNet, "BCBB0235", banknetworkcodes.Bank{Code: "CIBB", Segment: banknetworkcodes.SegmentRetail}},
 		{"MY", banknetworkcodes.NetworkPayNet, "PBB0234", banknetworkcodes.Bank{Code: "PBBN_C", Segment: banknetworkcodes.SegmentCorporate}},
+		{"MY", banknetworkcodes.NetworkPayNet, "MB2U0227", banknetworkcodes.Bank{Code: "MB2U", Segment: banknetworkcodes.SegmentRetail}},
 	}
 	for _, c := range cases {
 		got, err := banknetworkcodes.Lookup(c.country, c.network, c.id)
@@ -43,7 +46,9 @@ func TestLookupErrors(t *testing.T) {
 func TestEveryPayNetBankHasACodeAndSegment(t *testing.T) {
 	ids, err := banknetworkcodes.NetworkBankIDs("MY", "paynet")
 	require.NoError(t, err)
-	assert.Len(t, ids, 49)
+	src, err := dataSource.GetBankNetworks("MY")
+	require.NoError(t, err)
+	assert.Len(t, ids, len(src.GetNetworks()["paynet"].GetBanks()), "every id in the data is listed")
 	assert.IsIncreasing(t, ids)
 	for _, id := range ids {
 		b, err := banknetworkcodes.Lookup("MY", "paynet", id)
