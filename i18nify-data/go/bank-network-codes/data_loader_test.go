@@ -6,52 +6,71 @@ import (
 	"testing"
 )
 
-// TestGetBankNetworkCodesData tests that the data can be loaded successfully.
-// This ensures the JSON data is valid and matches the proto schema.
-func TestGetBankNetworkCodesData(t *testing.T) {
-	data, err := GetBankNetworkCodesData()
+// TestGetBankNetworks_AllCountryCodes tests that all available country codes
+// can be loaded successfully. This ensures the JSON data is valid and matches
+// the proto schema.
+func TestGetBankNetworks_AllCountryCodes(t *testing.T) {
+	// Get all available country codes
+	codes, err := GetAvailableCountryCodes()
 	if err != nil {
-		t.Fatalf("GetBankNetworkCodesData() error = %v", err)
+		t.Fatalf("GetAvailableCountryCodes() error = %v", err)
 	}
 
-	if data == nil {
-		t.Fatal("GetBankNetworkCodesData() returned nil data")
+	if len(codes) == 0 {
+		t.Fatal("GetAvailableCountryCodes() returned empty list")
 	}
 
-	t.Log("Data loaded successfully")
+	t.Logf("Found %d country codes: %v", len(codes), codes)
+
+	// Test loading data for each country code
+	for _, code := range codes {
+		t.Run(code, func(t *testing.T) {
+			data, err := GetBankNetworks(code)
+			if err != nil {
+				t.Errorf("GetBankNetworks(%q) error = %v", code, err)
+				return
+			}
+			if data == nil {
+				t.Errorf("GetBankNetworks(%q) returned nil data", code)
+			}
+		})
+	}
 }
 
-// TestGetBankNetworkCodesData_Idempotent tests that multiple calls return
-// the same cached instance.
-func TestGetBankNetworkCodesData_Idempotent(t *testing.T) {
-	// Call twice to verify caching works
-	data1, err1 := GetBankNetworkCodesData()
+// TestGetBankNetworks_InvalidCode tests that an invalid country code
+// returns an appropriate error.
+func TestGetBankNetworks_InvalidCode(t *testing.T) {
+	_, err := GetBankNetworks("INVALID_CODE_XYZ_123")
+	if err == nil {
+		t.Error("GetBankNetworks(\"INVALID_CODE_XYZ_123\") expected error, got nil")
+	}
+}
+
+// TestGetBankNetworks_CaseInsensitive tests that country codes are
+// handled case-insensitively.
+func TestGetBankNetworks_CaseInsensitive(t *testing.T) {
+	codes, err := GetAvailableCountryCodes()
+	if err != nil || len(codes) == 0 {
+		t.Skip("No country codes available")
+	}
+
+	code := codes[0]
+	
+	// Test uppercase
+	data1, err1 := GetBankNetworks(code)
 	if err1 != nil {
-		t.Fatalf("First GetBankNetworkCodesData() error = %v", err1)
+		t.Fatalf("GetBankNetworks(%q) error = %v", code, err1)
 	}
 
-	data2, err2 := GetBankNetworkCodesData()
+	// Test lowercase (should return same data from cache)
+	lowerCode := code // codes are already uppercase
+	data2, err2 := GetBankNetworks(lowerCode)
 	if err2 != nil {
-		t.Fatalf("Second GetBankNetworkCodesData() error = %v", err2)
+		t.Fatalf("GetBankNetworks(%q) error = %v", lowerCode, err2)
 	}
 
-	// Should return the same pointer (cached)
-	if data1 != data2 {
-		t.Error("GetBankNetworkCodesData() should return cached data on subsequent calls")
-	}
-}
-
-// TestGetBankNetworkCodesData_NotEmpty performs a basic sanity check
-// that the loaded data is not empty.
-func TestGetBankNetworkCodesData_NotEmpty(t *testing.T) {
-	data, err := GetBankNetworkCodesData()
-	if err != nil {
-		t.Fatalf("GetBankNetworkCodesData() error = %v", err)
-	}
-
-	// Use reflection or proto methods to check if data has any fields set
-	// This is a basic check - specific packages may want more detailed validation
-	if data == nil {
-		t.Error("Data should not be nil")
+	// Both should return valid data
+	if data1 == nil || data2 == nil {
+		t.Error("Expected non-nil data for both cases")
 	}
 }

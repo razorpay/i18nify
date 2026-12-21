@@ -1,8 +1,8 @@
 // Package banknetworkcodes maps the bank ids a payment network uses to name a
 // bank (e.g. PayNet's FPX buyer bank ids such as "MBB0228") to Razorpay's bank
 // code for that bank and segment (e.g. "MBBE", or "PBBN_C" for a corporate id),
-// from the i18nify bank-network-codes data package. For SWIFT, IFSC or routing
-// numbers use the bankcodes module.
+// from the i18nify bank-network-codes data package (one file per country, e.g.
+// MY.json). For SWIFT, IFSC or routing numbers use the bankcodes module.
 package banknetworkcodes
 
 import (
@@ -46,43 +46,66 @@ type Bank struct {
 type networkBanks = map[string]Bank
 
 var (
-	byCountry map[string]map[string]networkBanks
-	loadOnce  sync.Once
-	loadErr   error
+	countriesOnce sync.Once
+	countries     map[string]bool
+	countriesErr  error
+
+	mu        sync.Mutex
+	byCountry = map[string]map[string]networkBanks{}
 )
 
-func load() (map[string]map[string]networkBanks, error) {
-	loadOnce.Do(func() {
-		src, err := dataSource.GetBankNetworkCodesData()
+// supported reports whether the data has a file for the (uppercase) country.
+func supported(code string) (bool, error) {
+	countriesOnce.Do(func() {
+		codes, err := dataSource.GetAvailableCountryCodes()
 		if err != nil {
-			loadErr = fmt.Errorf("banknetworkcodes: failed to load bank network codes data: %w", err)
+			countriesErr = fmt.Errorf("banknetworkcodes: failed to list countries: %w", err)
 			return
 		}
-		out := make(map[string]map[string]networkBanks, len(src.GetCountryBankNetworks()))
-		for cc, c := range src.GetCountryBankNetworks() {
-			networks := make(map[string]networkBanks, len(c.GetNetworks()))
-			for name, n := range c.GetNetworks() {
-				banks := make(networkBanks, len(n.GetBanks()))
-				for id, b := range n.GetBanks() {
-					banks[strings.ToUpper(id)] = Bank{Code: b.GetBankCode(), Segment: b.GetSegment()}
-				}
-				networks[strings.ToLower(name)] = banks
-			}
-			out[strings.ToUpper(cc)] = networks
+		countries = make(map[string]bool, len(codes))
+		for _, c := range codes {
+			countries[strings.ToUpper(c)] = true
 		}
-		byCountry = out
 	})
-	return byCountry, loadErr
+	return countries[code], countriesErr
 }
 
-func network(countryCode, networkName string) (networkBanks, error) {
-	all, err := load()
+// load returns the country's networks, keyed by lowercase network code, built
+// once per country from its data file.
+func load(countryCode string) (map[string]networkBanks, error) {
+	code := strings.ToUpper(strings.TrimSpace(countryCode))
+	ok, err := supported(code)
 	if err != nil {
 		return nil, err
 	}
-	networks, ok := all[strings.ToUpper(strings.TrimSpace(countryCode))]
 	if !ok {
 		return nil, fmt.Errorf("%w: %q", ErrUnsupportedCountry, countryCode)
+	}
+	mu.Lock()
+	defer mu.Unlock()
+	if networks, ok := byCountry[code]; ok {
+		return networks, nil
+	}
+	src, err := dataSource.GetBankNetworks(code)
+	if err != nil {
+		return nil, fmt.Errorf("banknetworkcodes: failed to load %s data: %w", code, err)
+	}
+	networks := make(map[string]networkBanks, len(src.GetNetworks()))
+	for name, n := range src.GetNetworks() {
+		banks := make(networkBanks, len(n.GetBanks()))
+		for id, b := range n.GetBanks() {
+			banks[strings.ToUpper(id)] = Bank{Code: b.GetBankCode(), Segment: b.GetSegment()}
+		}
+		networks[strings.ToLower(name)] = banks
+	}
+	byCountry[code] = networks
+	return networks, nil
+}
+
+func network(countryCode, networkName string) (networkBanks, error) {
+	networks, err := load(countryCode)
+	if err != nil {
+		return nil, err
 	}
 	banks, ok := networks[strings.ToLower(strings.TrimSpace(networkName))]
 	if !ok {

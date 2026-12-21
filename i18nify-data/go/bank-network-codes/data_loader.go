@@ -3,27 +3,70 @@
 package bank_network_codes
 
 import (
-	_ "embed"
+	"embed"
+	"fmt"
+	"path/filepath"
+	"strings"
 	"sync"
 
 	"google.golang.org/protobuf/encoding/protojson"
 )
 
-//go:embed data/data.json
-var dataJSON []byte
+//go:embed data/*.json
+var dataFS embed.FS
 
 var (
-	data     *BankNetworkCodesData
-	dataOnce sync.Once
-	dataErr  error
+	cache     = make(map[string]*BankNetworks)
+	cacheLock sync.RWMutex
 )
 
-// GetBankNetworkCodesData retrieves the data.
-func GetBankNetworkCodesData() (*BankNetworkCodesData, error) {
-	dataOnce.Do(func() {
-		data = &BankNetworkCodesData{}
-		unmarshaler := protojson.UnmarshalOptions{DiscardUnknown: true}
-		dataErr = unmarshaler.Unmarshal(dataJSON, data)
-	})
-	return data, dataErr
+// GetBankNetworks retrieves data for a specific country code.
+// The country code is case-insensitive and will be converted to uppercase.
+func GetBankNetworks(countryCode string) (*BankNetworks, error) {
+	code := strings.ToUpper(countryCode)
+
+	// Check cache first
+	cacheLock.RLock()
+	if data, ok := cache[code]; ok {
+		cacheLock.RUnlock()
+		return data, nil
+	}
+	cacheLock.RUnlock()
+
+	// Load from embedded filesystem
+	filePath := filepath.Join("data", code+".json")
+	content, err := dataFS.ReadFile(filePath)
+	if err != nil {
+		return nil, fmt.Errorf("failed to read data for country %s: %w", code, err)
+	}
+
+	var data BankNetworks
+	unmarshaler := protojson.UnmarshalOptions{DiscardUnknown: true}
+	if err := unmarshaler.Unmarshal(content, &data); err != nil {
+		return nil, fmt.Errorf("failed to parse data for country %s: %w", code, err)
+	}
+
+	// Store in cache
+	cacheLock.Lock()
+	cache[code] = &data
+	cacheLock.Unlock()
+
+	return &data, nil
+}
+
+// GetAvailableCountryCodes returns a list of available country codes.
+func GetAvailableCountryCodes() ([]string, error) {
+	entries, err := dataFS.ReadDir("data")
+	if err != nil {
+		return nil, fmt.Errorf("failed to read data directory: %w", err)
+	}
+
+	var codes []string
+	for _, entry := range entries {
+		if !entry.IsDir() && strings.HasSuffix(entry.Name(), ".json") {
+			code := strings.TrimSuffix(entry.Name(), ".json")
+			codes = append(codes, code)
+		}
+	}
+	return codes, nil
 }

@@ -1,6 +1,7 @@
 package banknetworkcodes_test
 
 import (
+	"sync"
 	"testing"
 
 	"github.com/stretchr/testify/assert"
@@ -50,4 +51,25 @@ func TestEveryPayNetBankHasACodeAndSegment(t *testing.T) {
 		assert.NotEmpty(t, b.Code, id)
 		assert.Contains(t, []string{banknetworkcodes.SegmentRetail, banknetworkcodes.SegmentCorporate}, b.Segment, id)
 	}
+}
+
+func TestLookupRejectsCountryCodesThatAreNotFiles(t *testing.T) {
+	for _, cc := range []string{"", "IN", "../MY", "MY.json", "data/MY"} {
+		_, err := banknetworkcodes.Lookup(cc, "paynet", "MBB0228")
+		assert.ErrorIs(t, err, banknetworkcodes.ErrUnsupportedCountry, cc)
+	}
+}
+
+func TestLookupIsSafeConcurrently(t *testing.T) {
+	var wg sync.WaitGroup
+	for i := 0; i < 16; i++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			b, err := banknetworkcodes.Lookup("MY", "paynet", "MBB0228")
+			assert.NoError(t, err)
+			assert.Equal(t, "MBBE", b.Code)
+		}()
+	}
+	wg.Wait()
 }
